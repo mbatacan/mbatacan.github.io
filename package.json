@@ -13,13 +13,15 @@
     "dev": "astro dev",
     "start": "astro dev",
     "build": "astro build",
+    "fetch:kai": "node scripts/fetch-kai-results.mjs",
     "preview": "astro preview",
     "astro": "astro",
     "test": "vitest run"
   },
   "dependencies": {
     "astro": "^7.4.14",
-    "three": "^0.187.0"
+    "three": "^0.187.0",
+    "zod": "^4.6.5"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",

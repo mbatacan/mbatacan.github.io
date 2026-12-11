@@ -501,10 +501,48 @@ footer {
   border-bottom: 1px solid rgba(255, 255, 255, 0.3);
 }
 
-.kai-table--num td:nth-child(3),
-.kai-table--num td:nth-child(4),
-.kai-table--num td:nth-child(5) {
+.kai-table--results td:first-child {
+  min-width: 9rem;
+}
+
+.kai-table--results td:nth-child(2),
+.kai-table--results td:nth-child(3),
+.kai-table--results td:nth-child(5) {
   white-space: nowrap;
+}
+
+.kai-stats {
+  list-style: none;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  font-size: 0.85rem;
+  line-height: 1.4;
+}
+
+.kai-stats li {
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 6px;
+  padding: 10px 12px;
+}
+
+.kai-stats strong {
+  display: block;
+  font-size: 1.05rem;
+}
+
+.kai-sub {
+  display: block;
+  font-size: 0.75rem;
+  opacity: 0.7;
+}
+
+.kai-row--goal td:first-child {
+  color: #8b8bff;
+}
+
+.kai-subtitle {
+  font-size: 1.05rem;
 }
 
 .kai-note {
@@ -513,6 +551,10 @@ footer {
 }
 
 @media (max-width: 500px) {
+  .kai-stats {
+    grid-template-columns: 1fr;
+  }
+
   .kai {
     overflow-x: hidden;
   }

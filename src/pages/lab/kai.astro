@@ -7,9 +7,18 @@ import {
   KAI_ROUNDS,
   KAI_SUBMISSIONS,
   topPercent,
-  type KaiCompetition,
-  type KaiSubmission,
 } from '../../data/kai-results';
+import latest from '../../data/kai-latest.json';
+import {
+  competitionTitle,
+  formatModel,
+  formatPlacement,
+  formatScore,
+  isLowerBetter,
+  parseKaiRows,
+  sortByPlacement,
+  summarize,
+} from '../../lib/kai/results';
 
 interface Stage {
   name: string;
@@ -35,14 +44,11 @@ const stageX = (i: number) => 56 + (i % 4) * 124;
 const stageY = (i: number) => (i < 4 ? 108 : 182);
 const LLM_LABEL = { claude: 'Claude', ollama: 'Ollama · qwen', none: 'no LLM' };
 
-// Best submission per competition: best public score, in the metric's own direction.
-function best(comp: KaiCompetition): KaiSubmission {
-  const rows = KAI_SUBMISSIONS.filter((s) => s.competition === comp.id);
-  return rows.reduce((a, b) => ((comp.higherIsBetter ? b.publicScore > a.publicScore : b.publicScore < a.publicScore) ? b : a));
-}
-const bests = KAI_COMPETITIONS.map((comp) => ({ comp, row: best(comp) }));
+// Latest result per competition, from workspace.kai.latest_results (refreshed in CI before the build).
+const rows = sortByPlacement(parseKaiRows(latest));
+const summary = summarize(rows);
+const goalLabel = summary.targetPercent === null ? 'placement goal' : `top-${summary.targetPercent}% goal`;
 
-const fmtScore = (n: number) => (n >= 100 ? n.toLocaleString('en-US', { maximumFractionDigits: 1 }) : String(n));
 const fmtPct = (n: number) => `${n.toFixed(1)}%`;
 
 // Progression chart: top-% per round, one line per competition (lower is better).
@@ -217,29 +223,49 @@ const series = KAI_COMPETITIONS.map((comp) => {
 
     <h2>Results</h2>
     <p>
-      Best public-leaderboard result per competition, from five benchmark rounds on three
-      Getting-Started competitions. The submissions themselves are on my{' '}<a
+      The latest result for every competition KAI has entered, read from a Databricks table when
+      the site is built. The submissions themselves are on my{' '}<a
         href="https://www.kaggle.com/mcbatacan"
         target="_blank"
         rel="noopener">Kaggle profile</a>.
     </p>
-    <table class="kai-table kai-table--num">
+
+    <ul class="kai-stats">
+      <li><strong>{summary.entered}</strong> competitions entered</li>
+      <li><strong>{summary.goalMet} of {summary.entered}</strong> meet the {goalLabel}</li>
+      {summary.best && (
+        <li><strong>{formatPlacement(summary.best).split(' (')[0]}</strong> best placement, {competitionTitle(summary.best.competition)}</li>
+      )}
+    </ul>
+
+    <table class="kai-table kai-table--results">
       <thead>
-        <tr><th>Competition</th><th>Metric</th><th>Public score</th><th>Rank</th><th>Top</th><th>Model</th></tr>
+        <tr><th>Competition</th><th>Public score</th><th>Placement</th><th>Model</th><th>Ran</th></tr>
       </thead>
       <tbody>
-        {bests.map(({ comp, row }) => (
-          <tr>
-            <td>{comp.name}</td>
-            <td>{comp.metric}</td>
-            <td>{fmtScore(row.publicScore)}</td>
-            <td>{row.rank} / {row.teams}</td>
-            <td>{fmtPct(topPercent(row))}</td>
-            <td>{row.model}</td>
+        {rows.map((r) => (
+          <tr class={r.meets_target ? 'kai-row--goal' : undefined}>
+            <td>
+              {competitionTitle(r.competition)}
+              <span class="kai-sub">{r.task_type} · {r.metric} {isLowerBetter(r.metric) ? '↓' : '↑'}</span>
+            </td>
+            <td>{r.public_score === null ? 'scoring' : formatScore(r.metric, r.public_score)}</td>
+            <td>{formatPlacement(r)}{r.meets_target && <span class="kai-sub">goal met</span>}</td>
+            <td>{formatModel(r.model)}</td>
+            <td>{r.ran_at.slice(0, 10)}</td>
           </tr>
         ))}
       </tbody>
     </table>
+    <p class="kai-note">
+      Updated {summary.updated.slice(0, 10)}. Scores come from Kaggle's public leaderboards, and ↓ marks
+      metrics where lower is better. Playground competitions are closed, so their placement is an
+      estimate of where the score would sit (est.). A gap between cross-validation and public score is
+      normal.
+    </p>
+
+    <h3 class="kai-subtitle">Benchmark history</h3>
+    <p class="kai-note">Position over the first five benchmark rounds, for the first three competitions. Hand-recorded, not read from the table.</p>
 
     <svg
       class="kai-chart"
@@ -283,17 +309,10 @@ const series = KAI_COMPETITIONS.map((comp) => {
     </svg>
     <p class="kai-note">Leaderboard position as a share of teams, lower is better.</p>
 
-    <p>
-      The top-10% goal is met on one of three: home-data. Spaceship-titanic is stuck around the top
-      37%, and its cross-validation score runs about 0.015–0.018 above its public score. These are
-      public-leaderboard numbers only, and the first home-data baseline and the candidate-pool round
-      were tuned on RMSLE instead of the competition's MAE.
-    </p>
-
     <h2>What's next</h2>
     <p>
-      Running the Playground competitions, a Critic that iterates on its own without waiting for a
-      reply, and non-tabular tasks (text, vision, time series).
+      A Critic that iterates on its own without waiting for a reply, and non-tabular tasks (text,
+      vision, time series).
     </p>
   </div>
 
