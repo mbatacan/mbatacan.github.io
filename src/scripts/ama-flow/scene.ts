@@ -23,11 +23,20 @@ import { defaultSwell, waveHeight, waveSlope, type WaveComponent } from '../../l
 export type CameraMode = 'chase' | 'top';
 export type BoatId = 'player' | 'opponent';
 
+interface Arm {
+  upper: THREE.Mesh;
+  fore: THREE.Mesh;
+  hand: THREE.Mesh;
+  sign: number; // -1 port, +1 starboard (figure-frame z)
+}
+
 interface CrewFigure {
   group: THREE.Group;
   paddle: THREE.Group;
   torso: THREE.Mesh;
   head: THREE.Mesh;
+  neck: THREE.Mesh;
+  arms: [Arm, Arm]; // port, starboard
 }
 
 interface BoatVisual {
@@ -44,6 +53,7 @@ interface BoatVisual {
 const SEAT_X_POSITIONS = PRESETS.crew.seat_sides.length === 0 ? [0] : [5, 3, 1, -1, -3, -5];
 const CREW_SHIRT_COLOR = 0xff8c00;
 const CREW_SKIN_COLOR = 0xc98f62;
+const CREW_SHORTS_COLOR = 0x23304f;
 const CREW_HAIR_COLOR = 0x161b2c;
 const SEAT_HEIGHT_M = 0.85;
 
@@ -210,16 +220,21 @@ export function forwardStrokePose(phase: number): { sweep: number; lift: number 
 const SHAFT_HALF_LENGTH_M = 0.7; // buildPaddleMesh's shaft is 1.4 m, centered on the paddle group
 export const BLADE_CENTER_OFFSET_M = -0.9; // blade center below the paddle group's origin
 const TOP_HAND_TO_BLADE_M = SHAFT_HALF_LENGTH_M - BLADE_CENTER_OFFSET_M;
-const TORSO_CENTER_M = 0.35; // torso capsule center above the hip
-const HEAD_CENTER_M = 0.75;
+const TORSO_CENTER_M = 0.3; // torso capsule center above the hip
+const HEAD_CENTER_M = 0.84; // clear of the torso's top (0.66 m), with a neck between
+const SHOULDER_HEIGHT_M = 0.6; // along the torso from the hip
+const SHOULDER_HALF_WIDTH_M = 0.2;
+const UPPER_ARM_M = 0.34;
+const FOREARM_M = 0.34;
+const LOWER_HAND_BELOW_TOP_HAND_M = 0.5; // where the lower hand grips the shaft
 const BLADE_PLANTED_Y_M = -0.75; // blade center height while pulling: half under the surface
-const BLADE_RECOVERY_LIFT_M = 0.45; // how far the blade rises at mid-recovery
+const BLADE_RECOVERY_LIFT_M = 0.35; // how far the blade rises at mid-recovery
 const SHAFT_SWING_RAD = 0.42; // shaft angle from vertical at the catch (forward) and exit (aft)
 const SHAFT_CANT_RAD = 0.19; // the blade sits outboard of the top hand, as on a real paddle
 const TORSO_PITCH_CATCH_RAD = 0.4; // leaning forward into the reach
 const TORSO_PITCH_EXIT_RAD = -0.1; // finishing slightly upright/back
 const TOP_HAND_AHEAD_OF_HEAD_M = 0.15;
-const TOP_HAND_LATERAL_M = 0.25; // top hand's distance from the centerline
+const TOP_HAND_LATERAL_M = 0.1; // top hand's distance from the centerline, so the far arm doesn't cross the face
 
 export interface PaddlePose {
   /** Where to put the paddle group, in the figure frame. */
@@ -260,11 +275,68 @@ export function paddlePose(side: number, sweep: number, lift: number): PaddlePos
   return { position: hand.sub(topOffset), rotation, torsoPitch };
 }
 
-/** Leans a figure's torso and head forward by `pitch` radians about the hip (the figure's origin). */
-function poseTorso({ torso, head }: CrewFigure, pitch: number): void {
+/** Where the two hands grip the paddle, in the figure frame, for a paddle group's pose. */
+export function gripPoints(
+  position: THREE.Vector3,
+  rotation: THREE.Euler,
+): { top: THREE.Vector3; lower: THREE.Vector3 } {
+  const onShaft = (y: number) => new THREE.Vector3(0, y, 0).applyEuler(rotation).add(position);
+  return { top: onShaft(SHAFT_HALF_LENGTH_M), lower: onShaft(SHAFT_HALF_LENGTH_M - LOWER_HAND_BELOW_TOP_HAND_M) };
+}
+
+/** A shoulder, for a torso leaning `pitch` radians forward about the hip; `sign` is -1 port, +1 starboard. */
+export function shoulderPosition(sign: number, pitch: number): THREE.Vector3 {
+  return new THREE.Vector3(
+    SHOULDER_HEIGHT_M * Math.sin(pitch),
+    SHOULDER_HEIGHT_M * Math.cos(pitch),
+    sign * SHOULDER_HALF_WIDTH_M,
+  );
+}
+
+/** The elbow of a two-segment arm reaching from `shoulder` to `hand`, bent toward `bend`. */
+export function elbowPosition(shoulder: THREE.Vector3, hand: THREE.Vector3, bend: THREE.Vector3): THREE.Vector3 {
+  const toHand = hand.clone().sub(shoulder);
+  const dist = Math.min(toHand.length(), UPPER_ARM_M + FOREARM_M - 1e-3); // the arm straightens, never stretches
+  const dir = toHand.normalize();
+  const along = (UPPER_ARM_M ** 2 - FOREARM_M ** 2 + dist ** 2) / (2 * dist);
+  const out = Math.sqrt(Math.max(0, UPPER_ARM_M ** 2 - along ** 2));
+  const side = bend.clone().addScaledVector(dir, -bend.dot(dir)).normalize();
+  return shoulder.clone().addScaledVector(dir, along).addScaledVector(side, out);
+}
+
+const UNIT_Y = new THREE.Vector3(0, 1, 0);
+
+/** A unit-length cylinder along +Y; placeLimb stretches it between two points. */
+function makeLimb(radius: number, color: number): THREE.Mesh {
+  return new THREE.Mesh(new THREE.CylinderGeometry(radius, radius, 1, 8), new THREE.MeshStandardMaterial({ color }));
+}
+
+function placeLimb(limb: THREE.Mesh, from: THREE.Vector3, to: THREE.Vector3): void {
+  const direction = to.clone().sub(from);
+  limb.position.copy(from).add(to).multiplyScalar(0.5);
+  limb.scale.y = direction.length();
+  limb.quaternion.setFromUnitVectors(UNIT_Y, direction.normalize());
+}
+
+/** Leans the torso, head and neck forward by `pitch` radians about the hip (the figure's origin),
+ * then reaches the arms to the paddle: the far arm to the top hand, the paddling-side arm to the
+ * lower hand. Call after the paddle is posed. `side` is 0 (port) or 1 (starboard).
+ */
+function poseUpperBody({ torso, head, neck, arms, paddle }: CrewFigure, pitch: number, side: number): void {
   torso.rotation.z = -pitch; // rotation about +Z tips +Y toward -X, so a forward lean is negative
   torso.position.set(TORSO_CENTER_M * Math.sin(pitch), TORSO_CENTER_M * Math.cos(pitch), 0);
   head.position.set(HEAD_CENTER_M * Math.sin(pitch), HEAD_CENTER_M * Math.cos(pitch), 0);
+  placeLimb(neck, shoulderPosition(0, pitch), head.position);
+
+  const grips = gripPoints(paddle.position, paddle.rotation);
+  const [topArm, lowerArm] = side === 0 ? [arms[1], arms[0]] : [arms[0], arms[1]];
+  for (const [arm, hand] of [[topArm, grips.top], [lowerArm, grips.lower]] as const) {
+    const shoulder = shoulderPosition(arm.sign, pitch);
+    const elbow = elbowPosition(shoulder, hand, new THREE.Vector3(-0.3, -1, arm.sign * 0.6));
+    placeLimb(arm.upper, shoulder, elbow);
+    placeLimb(arm.fore, elbow, hand);
+    arm.hand.position.copy(hand);
+  }
 }
 
 /** Poses a figure's paddle and body for a forward stroke at the given sweep/lift. */
@@ -272,34 +344,54 @@ function applyForwardStroke(figure: CrewFigure, side: number, sweep: number, lif
   const { position, rotation, torsoPitch } = paddlePose(side, sweep, lift);
   figure.paddle.position.copy(position);
   figure.paddle.rotation.copy(rotation);
-  poseTorso(figure, torsoPitch);
+  poseUpperBody(figure, torsoPitch, side);
 }
 
-/** One paddler: a capsule torso, sphere head, and a small paddle, bright enough to read clearly
- * against the dark hull. Seats 1-5 are always animated as a forward stroke (see
- * forwardStrokePose) since the physics only tracks the steersman's actual stroke type.
+/** One paddler: a seated figure with hips, legs, torso, neck, head and hair, and two arms that
+ * grip a small paddle, bright enough to read clearly against the dark hull. Seats 1-5 are always
+ * animated as a forward stroke (see forwardStrokePose) since the physics only tracks the
+ * steersman's actual stroke type.
  */
 function buildCrewFigure(): CrewFigure {
   const group = new THREE.Group();
-  const torso = new THREE.Mesh(
-    new THREE.CapsuleGeometry(0.22, 0.5, 4, 8),
-    new THREE.MeshStandardMaterial({ color: CREW_SHIRT_COLOR }),
+  const shirt = () => new THREE.MeshStandardMaterial({ color: CREW_SHIRT_COLOR });
+  const skin = () => new THREE.MeshStandardMaterial({ color: CREW_SKIN_COLOR });
+  const torso = new THREE.Mesh(new THREE.CapsuleGeometry(0.19, 0.34, 4, 8), shirt());
+  const pelvis = new THREE.Mesh(
+    new THREE.BoxGeometry(0.3, 0.16, 0.42),
+    new THREE.MeshStandardMaterial({ color: CREW_SHORTS_COLOR }),
   );
-  torso.position.y = 0.35;
-  const head = new THREE.Mesh(
-    new THREE.SphereGeometry(0.16, 12, 8),
-    new THREE.MeshStandardMaterial({ color: CREW_SKIN_COLOR }),
-  );
-  head.position.y = 0.75;
+  const head = new THREE.Mesh(new THREE.SphereGeometry(0.16, 12, 8), skin());
   const hair = new THREE.Mesh(
     new THREE.SphereGeometry(0.17, 12, 6, 0, Math.PI * 2, 0, Math.PI / 2),
     new THREE.MeshStandardMaterial({ color: CREW_HAIR_COLOR }),
   );
   head.add(hair);
+  const neck = makeLimb(0.065, CREW_SKIN_COLOR);
+  const arms = [-1, 1].map((sign): Arm => {
+    const upper = makeLimb(0.06, CREW_SHIRT_COLOR);
+    const fore = makeLimb(0.045, CREW_SKIN_COLOR);
+    const hand = new THREE.Mesh(new THREE.SphereGeometry(0.055, 8, 6), skin());
+    group.add(upper, fore, hand);
+    return { upper, fore, hand, sign };
+  }) as [Arm, Arm];
+  // Seated, knees up: static thighs and shins, down into the hull.
+  for (const sign of [-1, 1]) {
+    const hip = new THREE.Vector3(0, 0, sign * 0.12);
+    const knee = new THREE.Vector3(0.42, 0.14, sign * 0.14);
+    const foot = new THREE.Vector3(0.56, -0.33, sign * 0.14);
+    const thigh = makeLimb(0.08, CREW_SHORTS_COLOR);
+    const shin = makeLimb(0.055, CREW_SKIN_COLOR);
+    placeLimb(thigh, hip, knee);
+    placeLimb(shin, knee, foot);
+    group.add(thigh, shin);
+  }
   const paddle = buildPaddleMesh(PADDLE_COLORS.forward);
-  paddle.position.y = 0.65;
-  group.add(torso, head, paddle);
-  return { group, paddle, torso, head };
+  paddle.position.y = 0.3;
+  group.add(torso, pelvis, head, neck, paddle);
+  const figure = { group, paddle, torso, head, neck, arms };
+  poseUpperBody(figure, 0, 1);
+  return figure;
 }
 
 /** A dark paddle shaft plus a blade colored by stroke type. Shared by the steersman's paddle
@@ -840,14 +932,14 @@ export class AmaFlowScene {
       const { sweep, lift } = forwardStrokePose(phase);
       applyForwardStroke(figure, side, sweep, lift);
     } else {
-      poseTorso(figure, 0); // no reach for these strokes; undo any lean left by a forward stroke
       // Draw/poke/rudder don't have a drive/recovery cycle in the physics -- just show the
       // blade planted on the working side with a small flourish through the stroke.
       const sideSign = side === 0 ? -1 : 1; // port -> local -Z, starboard -> local +Z
       const swing = Math.sin(Math.min(phase, 1) * Math.PI); // 0 at start/end, peak mid-stroke
-      paddle.position.set(0, 0.65, sideSign * (0.55 + 0.15 * swing));
+      paddle.position.set(0, 0.3, sideSign * (0.3 + 0.15 * swing));
       paddle.rotation.x = -sideSign * SHAFT_CANT_RAD; // blade outboard of the hand, as in paddlePose
       paddle.rotation.z = -0.3 + 0.5 * swing;
+      poseUpperBody(figure, 0, side); // no reach for these strokes; also undoes any lean from a forward stroke
     }
 
     const blade = paddle.userData.blade as THREE.Mesh<THREE.BufferGeometry, THREE.MeshStandardMaterial>;
