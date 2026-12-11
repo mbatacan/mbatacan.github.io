@@ -3,6 +3,7 @@ import {
   formatModel,
   formatPlacement,
   formatScore,
+  metricLabel,
   parseKaiRows,
   sortByPlacement,
   summarize,
@@ -39,7 +40,14 @@ describe('parseKaiRows', () => {
   });
 
   it('throws on an unknown metric', () => {
-    expect(() => parseKaiRows([{ ...row(), metric: 'f1' }])).toThrow();
+    expect(() => parseKaiRows([{ ...row(), metric: 'bogus' }])).toThrow();
+  });
+
+  it('accepts f1 and map@3, and reads the home-data metric text as MAE', () => {
+    expect(parseKaiRows([{ ...row(), metric: 'f1' }])[0].metric).toBe('f1');
+    expect(parseKaiRows([{ ...row(), metric: 'mean_average_precision_@_3' }])[0].metric).toBe('mean_average_precision_@_3');
+    const text = 'root_mean_squared_error_(rmse)_between_the_logarithm_of_the_predicted_value_and_the_logarithm_of_the_observed_sales_price';
+    expect(parseKaiRows([{ ...row(), metric: text }])[0].metric).toBe('mae');
   });
 
   it('throws on an empty table', () => {
@@ -84,5 +92,12 @@ describe('sortByPlacement and summarize', () => {
     const summary = summarize(rows);
     expect(summary).toMatchObject({ entered: 3, goalMet: 1, targetPercent: 10 });
     expect(summary.best?.competition).toBe('a');
+  });
+});
+
+describe('metricLabel', () => {
+  it('shortens map@3 and leaves other metrics as stored', () => {
+    expect(metricLabel('mean_average_precision_@_3')).toBe('map@3');
+    expect(metricLabel('roc_auc')).toBe('roc_auc');
   });
 });

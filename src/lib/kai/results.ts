@@ -1,16 +1,24 @@
 import { z } from 'zod';
 
-const METRICS = ['accuracy', 'balanced_accuracy', 'roc_auc', 'rmse', 'mse', 'rmsle', 'mae'] as const;
+const METRICS = ['accuracy', 'balanced_accuracy', 'roc_auc', 'f1', 'mean_average_precision_@_3', 'rmse', 'mse', 'rmsle', 'mae'] as const;
 export type Metric = (typeof METRICS)[number];
 
 const LOWER_IS_BETTER: ReadonlySet<Metric> = new Set(['rmse', 'mse', 'rmsle', 'mae']);
+
+/** KAI's table stores the home-data competition's metric as Kaggle's description text, but its
+ * scores are MAE (13,442 vs 0.12 for an RMSLE). Rewritten here until KAI stores the right metric;
+ * every other unknown metric still fails the parse.
+ */
+const HOME_DATA_METRIC_TEXT =
+  'root_mean_squared_error_(rmse)_between_the_logarithm_of_the_predicted_value_and_the_logarithm_of_the_observed_sales_price';
+const fixMetric = (metric: unknown) => (metric === HOME_DATA_METRIC_TEXT ? 'mae' : metric);
 
 /** One row of workspace.kai.latest_results (the columns scripts/fetch-kai-results.mjs selects). */
 const KaiRowSchema = z.object({
   competition: z.string(),
   label: z.string(),
   task_type: z.enum(['binary', 'multiclass', 'regression']),
-  metric: z.enum(METRICS),
+  metric: z.preprocess(fixMetric, z.enum(METRICS)),
   model: z.string(),
   cv_score: z.number(),
   public_score: z.number().nullable(),
@@ -36,13 +44,26 @@ const TITLES: Record<string, string> = {
   'spaceship-titanic': 'Spaceship Titanic',
   'house-prices-advanced-regression-techniques': 'House Prices',
   'home-data-for-ml-course': 'Home Data for ML Course',
+  'nlp-getting-started': 'NLP Getting Started',
+  'playground-series-s5e5': 'Playground S5E5',
+  'playground-series-s5e6': 'Playground S5E6',
+  'playground-series-s5e7': 'Playground S5E7',
+  'playground-series-s5e10': 'Playground S5E10',
+  'playground-series-s6e1': 'Playground S6E1',
   'playground-series-s6e3': 'Playground S6E3',
+  'playground-series-s6e4': 'Playground S6E4',
   'playground-series-s6e5': 'Playground S6E5',
+  'playground-series-s6e7': 'Playground S6E7',
   'playground-series-s6e8': 'Playground S6E8',
   'playground-series-s6e9': 'Playground S6E9',
+  'playground-series-s6e10': 'Playground S6E10',
 };
 
 export const competitionTitle = (slug: string): string => TITLES[slug] ?? slug;
+
+/** Metric names as shown on the page. */
+export const metricLabel = (metric: Metric): string =>
+  metric === 'mean_average_precision_@_3' ? 'map@3' : metric;
 
 export const isLowerBetter = (metric: Metric): boolean => LOWER_IS_BETTER.has(metric);
 

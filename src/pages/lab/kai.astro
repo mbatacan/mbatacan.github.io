@@ -15,6 +15,7 @@ import {
   formatPlacement,
   formatScore,
   isLowerBetter,
+  metricLabel,
   parseKaiRows,
   sortByPlacement,
   summarize,
@@ -247,7 +248,7 @@ const series = KAI_COMPETITIONS.map((comp) => {
           <tr class={r.meets_target ? 'kai-row--goal' : undefined}>
             <td>
               {competitionTitle(r.competition)}
-              <span class="kai-sub">{r.task_type} · {r.metric} {isLowerBetter(r.metric) ? '↓' : '↑'}</span>
+              <span class="kai-sub">{r.task_type} · {metricLabel(r.metric)} {isLowerBetter(r.metric) ? '↓' : '↑'}</span>
             </td>
             <td>{r.public_score === null ? 'scoring' : formatScore(r.metric, r.public_score)}</td>
             <td>{formatPlacement(r)}{r.meets_target && <span class="kai-sub">goal met</span>}</td>
