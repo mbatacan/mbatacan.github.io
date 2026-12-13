@@ -40,6 +40,7 @@ src/
       fool-the-classifier.astro  # Client-side ONNX sketch-classifier demo/game
       rl-paddler.astro           # 3D outrigger canoe game: watch or race a client-side RL policy, with a model picker and per-model info panel
       kai.astro                  # KAI write-up: architecture diagram, models, feature engineering, leaderboard results (static, no JS)
+      brolouge.astro             # brolouge write-up: pipeline diagram, privacy design, demo, tuning lessons (static, no JS)
     404.astro               # Custom not-found page
   scripts/
     sketch-classifier.ts   # preprocess/loadSession/classify for the lab demo (browser-only)
