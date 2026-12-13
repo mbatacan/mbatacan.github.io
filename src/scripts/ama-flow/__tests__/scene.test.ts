@@ -2,7 +2,15 @@
 // verified visually (see the PR description).
 import * as THREE from 'three';
 import { describe, expect, it } from 'vitest';
-import { BLADE_CENTER_OFFSET_M, dashSpans, forwardStrokePose, paddlePose } from '../scene';
+import {
+  BLADE_CENTER_OFFSET_M,
+  dashSpans,
+  elbowPosition,
+  forwardStrokePose,
+  gripPoints,
+  paddlePose,
+  shoulderPosition,
+} from '../scene';
 
 describe('forwardStrokePose', () => {
   it('keeps the blade in the water through the drive', () => {
@@ -84,6 +92,45 @@ describe('paddlePose', () => {
     const handX = (pose: ReturnType<typeof paddlePose>) =>
       new THREE.Vector3(0, 0.7, 0).applyEuler(pose.rotation).add(pose.position).x;
     expect(handX(catchPose)).toBeGreaterThan(handX(exitPose));
+  });
+});
+
+const ARM_REACH_M = 0.68; // upper arm + forearm
+
+describe('arms', () => {
+  it('keeps both hands within reach of their shoulders through a whole forward stroke, on both sides', () => {
+    for (const side of [0, 1]) {
+      for (let phase = 0; phase < 1; phase += 0.05) {
+        const { sweep, lift } = forwardStrokePose(phase);
+        const pose = paddlePose(side, sweep, lift);
+        const { top, lower } = gripPoints(pose.position, pose.rotation);
+        // The far arm holds the top hand, the paddling-side arm the lower hand (port is -z).
+        const topShoulder = shoulderPosition(side === 0 ? 1 : -1, pose.torsoPitch);
+        const lowerShoulder = shoulderPosition(side === 0 ? -1 : 1, pose.torsoPitch);
+        expect(top.distanceTo(topShoulder)).toBeLessThan(ARM_REACH_M);
+        expect(lower.distanceTo(lowerShoulder)).toBeLessThan(ARM_REACH_M);
+      }
+    }
+  });
+
+  it('keeps both hands within reach for the draw/poke/rudder paddle placement', () => {
+    for (const sign of [-1, 1]) {
+      for (const swing of [0, 0.5, 1]) {
+        const position = new THREE.Vector3(0, 0.3, sign * (0.3 + 0.15 * swing));
+        const rotation = new THREE.Euler(-sign * 0.19, 0, -0.3 + 0.5 * swing);
+        const { top, lower } = gripPoints(position, rotation);
+        expect(top.distanceTo(shoulderPosition(-sign, 0))).toBeLessThan(ARM_REACH_M);
+        expect(lower.distanceTo(shoulderPosition(sign, 0))).toBeLessThan(ARM_REACH_M);
+      }
+    }
+  });
+
+  it('places the elbow so both arm segments keep their length', () => {
+    const shoulder = shoulderPosition(1, 0.2);
+    const hand = shoulder.clone().add(new THREE.Vector3(0.3, -0.25, 0.1));
+    const elbow = elbowPosition(shoulder, hand, new THREE.Vector3(-0.3, -1, 0.6));
+    expect(elbow.distanceTo(shoulder)).toBeCloseTo(0.34, 6);
+    expect(elbow.distanceTo(hand)).toBeCloseTo(0.34, 6);
   });
 });
 
