@@ -42,8 +42,9 @@ export const LAB_PROJECTS: LabProject[] = [
   },
   {
     title: 'brolouge',
-    description: 'A fine-tuned LLM project built as a "friend" clone.',
-    status: 'in-progress',
+    description: 'Fine-tune a local LLM on your own chats so it talks like you, with the privacy design and the tuning lessons.',
+    status: 'completed',
+    href: '/lab/brolouge',
   },
   {
     title: 'Pretty-Print Logger',

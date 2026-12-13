@@ -1,0 +1,189 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SiteHeader from '../../components/SiteHeader.astro';
+import Footer from '../../components/Footer.astro';
+
+const STACK = [
+  { part: 'Fine-tuning', tool: 'LoRA through mlx-lm, on Apple Silicon' },
+  { part: 'Demo base model', tool: 'Llama 3.2 3B Instruct, 4-bit (mlx-community)' },
+  { part: 'Serving', tool: 'Local OpenAI-compatible server on localhost:8080' },
+  { part: 'Interfaces', tool: 'Terminal chat, a Streamlit browser page, a Discord bot' },
+  { part: 'Voice in', tool: 'mlx-whisper transcribes recordings so a voice can be cut into clips' },
+  { part: 'Voice out', tool: 'Kokoro text-to-speech through mlx-audio: a clone from clips, or a stock voice' },
+  { part: 'Live page', tool: 'A passcode-protected page for talking to one twin out loud, served from the Mac through k3d and Traefik over HTTPS' },
+  { part: 'Tracking', tool: 'MLflow: numbers and hashes for runs, and every reply saved as a trace in a local store' },
+  { part: 'Tooling', tool: 'Python 3.12, uv, pytest, ruff, GitHub Actions on macOS' },
+];
+---
+
+<BaseLayout
+  title="brolouge — Matthew Batacan"
+  description="Fine-tune a local LLM on your own chat history so it talks like you: pipeline, privacy design, a demo, and what tuning taught me."
+>
+  <SiteHeader />
+
+  <div class="post-content kai">
+    <p>
+      brolouge fine-tunes a small language model on your own chat history so it talks like you, then
+      lets you chat with that "twin" in the terminal, in a browser, or on Discord. It can also give the
+      twin a voice, so you talk to it out loud. Training runs
+      locally with LoRA on Apple Silicon, so your messages never leave your machine. The repo is
+      private because it works with real chats; this page covers how it works.
+    </p>
+
+    <h2>Pipeline</h2>
+    <p>
+      Any chat export that can be turned into one row per message (timestamp, sender, text) works.
+      <code>prepare</code> groups messages into conversations, splits them into training and
+      validation sets, and turns each of your replies into an example: the turns before it as
+      context, your reply as the answer. <code>train</code> fits a LoRA adapter and then scores the
+      twin automatically.
+    </p>
+
+    <svg
+      class="kai-diagram"
+      viewBox="0 0 640 260"
+      role="img"
+      aria-label="brolouge pipeline: a chat export goes through prepare, which writes train and validation files, then train, which writes LoRA adapters. The adapters feed a terminal chat and a local OpenAI-compatible server, and the Discord bot talks to that server."
+    >
+      <defs>
+        <marker id="bro-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M0,0 L10,5 L0,10 z" fill="white" />
+        </marker>
+      </defs>
+
+      <g>
+        <rect class="kai-node" x="10" y="20" width="120" height="44" rx="6" />
+        <text class="kai-node-label" x="70" y="40" text-anchor="middle">Chat export</text>
+        <text class="kai-node-tag" x="70" y="55" text-anchor="middle">CSV or JSONL</text>
+
+        <rect class="kai-node" x="170" y="20" width="120" height="44" rx="6" />
+        <text class="kai-node-label" x="230" y="40" text-anchor="middle">prepare</text>
+        <text class="kai-node-tag" x="230" y="55" text-anchor="middle">train / valid</text>
+
+        <rect class="kai-node kai-node--claude" x="330" y="20" width="120" height="44" rx="6" />
+        <text class="kai-node-label" x="390" y="40" text-anchor="middle">train</text>
+        <text class="kai-node-tag" x="390" y="55" text-anchor="middle">LoRA · MLX</text>
+
+        <rect class="kai-node" x="490" y="20" width="130" height="44" rx="6" />
+        <text class="kai-node-label" x="555" y="40" text-anchor="middle">Adapters</text>
+        <text class="kai-node-tag" x="555" y="55" text-anchor="middle">runs/&lt;name&gt;</text>
+      </g>
+      <line class="kai-edge" x1="130" y1="42" x2="169" y2="42" marker-end="url(#bro-arrow)" />
+      <line class="kai-edge" x1="290" y1="42" x2="329" y2="42" marker-end="url(#bro-arrow)" />
+      <line class="kai-edge" x1="450" y1="42" x2="489" y2="42" marker-end="url(#bro-arrow)" />
+
+      <g>
+        <rect class="kai-node" x="330" y="130" width="120" height="44" rx="6" />
+        <text class="kai-node-label" x="390" y="150" text-anchor="middle">chat</text>
+        <text class="kai-node-tag" x="390" y="165" text-anchor="middle">terminal REPL</text>
+
+        <rect class="kai-node" x="490" y="130" width="130" height="44" rx="6" />
+        <text class="kai-node-label" x="555" y="150" text-anchor="middle">serve</text>
+        <text class="kai-node-tag" x="555" y="165" text-anchor="middle">localhost:8080</text>
+
+        <rect class="kai-node" x="490" y="206" width="130" height="44" rx="6" />
+        <text class="kai-node-label" x="555" y="226" text-anchor="middle">Discord bot</text>
+        <text class="kai-node-tag" x="555" y="241" text-anchor="middle">DMs and @mentions</text>
+      </g>
+      <path class="kai-edge" d="M520,64 V97 H390 V129" fill="none" marker-end="url(#bro-arrow)" />
+      <line class="kai-edge" x1="555" y1="64" x2="555" y2="129" marker-end="url(#bro-arrow)" />
+      <line class="kai-edge" x1="555" y1="174" x2="555" y2="205" marker-end="url(#bro-arrow)" />
+      <text class="kai-edge-label" x="20" y="150">A browser page and the Discord bot</text>
+      <text class="kai-edge-label" x="20" y="166">both talk to the same local server.</text>
+    </svg>
+
+    <h2>Talking out loud</h2>
+    <p>
+      The twin can speak. Given videos or audio of a person, Whisper transcribes them, you mark
+      which lines are the person, and a text-to-speech model clones that voice from the cut clips.
+      With no recordings, a stock Kokoro voice does the job, which is what the demo uses. The live
+      page has one big <strong>Talk</strong> button, and a <strong>Live</strong> mode where the twin
+      listens to the room and chimes in when someone says one of its names or after a pause. The
+      figure on the page bounces and opens its mouth with the loudness of the voice.
+    </p>
+    <video class="bro-video" controls preload="metadata" aria-label="A cartoon of The Dude bouncing and opening its mouth while a synthetic voice speaks one reply from the demo model">
+      <source src="/assets/brolouge/the-dude.mp4" type="video/mp4" />
+    </video>
+    <p class="kai-note">
+      One reply from the demo model, spoken with a stock text-to-speech voice (no recording of
+      anyone) over an original cartoon. <a href="/assets/brolouge/the-dude.mp3">Audio only</a>.
+    </p>
+    <p>
+      The live page is protected by a passcode with a login lockout, and the Mac that runs the model
+      is the only server. Everything heard in Live mode is saved to a local MLflow store, so the
+      room should be told.
+    </p>
+
+    <p class="kai-note">
+      Some of this work was inspired by <a href="https://www.youtube.com/@DougDoug">DougDoug</a> on YouTube and <a href="https://www.twitch.tv/dougdoug">Twitch</a>.
+    </p>
+
+    <h2>Privacy by design</h2>
+    <ul>
+      <li>Training and chat run on the laptop. Nothing is sent to a hosted model.</li>
+      <li>Raw chats, processed data, trained adapters and per-person configs are gitignored, and a test fails if private data is committed.</li>
+      <li>The iMessage importer works from a copy of the Messages and Contacts databases, so the terminal never needs Full Disk Access. It prints counts per sender and never message text.</li>
+      <li>MLflow logs hyperparameters, loss curves, dataset hashes and row counts for runs. Replies are saved as traces only to a local store; any other tracking address switches traces off.</li>
+      <li>Other people's messages are included only with their consent.</li>
+    </ul>
+
+    <h2>A demo anyone can run</h2>
+    <p>
+      The repo ships a demo that needs no chat export: it fine-tunes on The Dude's dialogue from
+      <em>The Big Lebowski</em> (810 lines from the Cornell Movie-Dialogs Corpus, about 230 training
+      examples after splitting) so the whole pipeline can be tried before touching personal data.
+    </p>
+    <table class="kai-table">
+      <thead>
+        <tr><th>Setting</th><th>Demo value</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Base model</td><td>Llama 3.2 3B Instruct, 4-bit</td></tr>
+        <tr><td>Iterations</td><td>200</td></tr>
+        <tr><td>Batch size / layers tuned</td><td>4 / 16</td></tr>
+        <tr><td>Learning rate</td><td>1e-5</td></tr>
+        <tr><td>Context</td><td>up to 8 previous turns</td></tr>
+      </tbody>
+    </table>
+
+    <h2>What tuning taught me</h2>
+    <p>
+      On a small dataset the twin stops learning the voice and starts memorizing. On the demo,
+      validation loss was still improving at 200 iterations and climbed by 300, and past that point
+      the model repeated movie lines word for word. So the number of iterations has to be set per
+      dataset size, and a small personal chat export will hit the same wall.
+    </p>
+    <p>
+      Validation loss doesn't say whether a reply sounds like you, so <code>eval</code> replays held-out
+      conversations and puts the real reply next to the twin's. It also reports reply length, word
+      variety (distinct-1 and distinct-2) and how often the twin repeats itself. Training runs it
+      automatically and links each evaluation to its training run in MLflow.
+    </p>
+
+    <h2>Stack</h2>
+    <table class="kai-table">
+      <thead>
+        <tr><th>Part</th><th>Choice</th></tr>
+      </thead>
+      <tbody>
+        {STACK.map((s) => (
+          <tr><td>{s.part}</td><td>{s.tool}</td></tr>
+        ))}
+      </tbody>
+    </table>
+
+    <h2>Not done yet</h2>
+    <ul>
+      <li>The voice pipeline hasn't been run on real recordings, and the live and browser pages haven't been checked speaking in a browser.</li>
+      <li>The Discord bot hasn't been checked end to end against a real bot token.</li>
+      <li>Only iMessage is parsed so far; Discord and WhatsApp exports are still to do.</li>
+      <li>Next experiments: retrieval-augmented context and DPO, to cut down generic replies.</li>
+    </ul>
+    <p class="kai-note">
+      Results from my own chats stay private, so there are no sample conversations here.
+    </p>
+  </div>
+
+  <Footer />
+</BaseLayout>
