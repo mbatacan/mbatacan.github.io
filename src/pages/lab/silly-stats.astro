@@ -56,8 +56,9 @@ const charts = entries.map((e) => {
             <text class="silly-tick silly-y" x={W - PAD.right + 6} y={t.y + 4}>{formatTick(t.value)}</text>
           ))}
           {charts[i].yearTicks.map((yr) => (
-            <text class="silly-tick" x={charts[i].px(yr)} y={H - 10} text-anchor="middle">{yr}</text>
+            <text class="silly-tick" x={charts[i].px(yr)} y={H - 28} text-anchor="middle">{yr}</text>
           ))}
+          <text class="silly-tick" x={W / 2} y={H - 6} text-anchor="middle">Year</text>
           <path class="silly-line silly-x" d={charts[i].x.path} />
           <path class="silly-line silly-y" d={charts[i].y.path} />
           {charts[i].x.dots.map((d) => (
@@ -125,10 +126,13 @@ const charts = entries.map((e) => {
   }
 
   const past = archiveIndices(today);
-  document.querySelectorAll<HTMLElement>('.silly-archive-list li').forEach((li) => {
-    const pos = past.indexOf(Number(li.dataset.index));
-    li.hidden = pos === -1;
-    li.style.order = String(pos);
+  // Non-null: the list and one item per entry are always rendered by the page above.
+  const list = document.querySelector('.silly-archive-list')!;
+  const items = [...list.querySelectorAll<HTMLElement>('li')];
+  // Move shown items in the DOM, so tab and screen-reader order match what is seen.
+  past.forEach((i) => {
+    items[i].hidden = false;
+    list.append(items[i]);
   });
   // Non-null: the archive section is always rendered by the page above.
   document.querySelector<HTMLElement>('#silly-archive')!.hidden = past.length === 0;

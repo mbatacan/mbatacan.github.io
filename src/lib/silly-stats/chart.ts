@@ -2,8 +2,8 @@ import type { Series } from './schema';
 
 // Narrow canvas so text stays readable when the SVG scales down to a phone.
 export const W = 420;
-export const H = 300;
-export const PAD = { left: 50, right: 50, top: 14, bottom: 30 };
+export const H = 318;
+export const PAD = { left: 50, right: 50, top: 14, bottom: 48 };
 
 export interface Scale {
   ticks: { value: number; y: number }[];
