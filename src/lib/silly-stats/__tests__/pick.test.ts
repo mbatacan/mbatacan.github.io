@@ -60,3 +60,11 @@ describe('silly-stats.json', () => {
     expect(parseSillyStats(raw).entries).toHaveLength(30);
   });
 });
+
+describe('source links', () => {
+  it('rejects a non-https source_url', () => {
+    const bad = structuredClone(raw);
+    bad.entries[0].x.source_url = 'javascript:alert(1)';
+    expect(() => parseSillyStats(bad)).toThrow();
+  });
+});

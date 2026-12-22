@@ -4,7 +4,7 @@ const SeriesSchema = z.object({
   label: z.string(),
   unit: z.string(),
   source: z.string(),
-  source_url: z.url(),
+  source_url: z.url({ protocol: /^https$/ }),
   points: z.array(z.tuple([z.number().int(), z.number()])).min(2),
 });
 
