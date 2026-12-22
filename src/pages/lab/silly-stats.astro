@@ -23,9 +23,9 @@ const charts = entries.map((e) => {
 
   <div class="post-content silly">
     <p>
-      One silly statistic a day. Each pair of series below was found by searching
-      {fmt.format(pairs_searched)} pairs and keeping the ones that line up best, so a strong
-      correlation is what you would expect to find. None of them means anything.
+      One silly statistic a day. These 30 pairs of series were picked from{' '}
+      {fmt.format(pairs_searched)} pairs searched, so a strong correlation is what you would
+      expect to find. None of them means anything.
     </p>
     <noscript><p>Turn on JavaScript to see today's stat; it is picked by your local date.</p></noscript>
 
@@ -71,12 +71,12 @@ const charts = entries.map((e) => {
         <p class="silly-bogus"><strong>Why this is bogus:</strong> {e.why_bogus}</p>
 
         <p class="silly-stats">
-          r = {e.r} · {e.n} yearly points · best of {fmt.format(pairs_searched)} pairs searched
+          r = {e.r} · {e.n} yearly points · picked from {fmt.format(pairs_searched)} pairs searched
         </p>
 
         <p class="silly-sources">
-          Sources:
-          <a href={e.x.source_url}>{e.x.label}: {e.x.source}</a>;
+          Sources:{' '}
+          <a href={e.x.source_url}>{e.x.label}: {e.x.source}</a>;{' '}
           <a href={e.y.source_url}>{e.y.label}: {e.y.source}</a>.
           {[e.x, e.y].some((s) => s.source.includes('nflverse')) && (
             <span> NFL data: <a href="https://github.com/nflverse/nflverse-data">nflverse</a>, licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</span>
@@ -105,6 +105,7 @@ const charts = entries.map((e) => {
 
   const today = new Date();
   const todayIndex = entryIndex(today);
+  // Non-null: this element is always rendered by the page above.
   const label = document.getElementById('silly-today-label')!;
   const articles = document.querySelectorAll<HTMLElement>('article.silly-entry');
 
@@ -129,6 +130,7 @@ const charts = entries.map((e) => {
     li.hidden = pos === -1;
     li.style.order = String(pos);
   });
+  // Non-null: the archive section is always rendered by the page above.
   document.querySelector<HTMLElement>('#silly-archive')!.hidden = past.length === 0;
   document.querySelectorAll<HTMLButtonElement>('.silly-archive-list button').forEach((b) =>
     b.addEventListener('click', () => {

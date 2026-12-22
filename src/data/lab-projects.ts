@@ -32,7 +32,7 @@ export const LAB_PROJECTS: LabProject[] = [
   },
   {
     title: 'Silly Stat of the Day',
-    description: 'One bogus correlation a day, found by searching thousands of pairs, with a note on why it means nothing.',
+    description: 'One bogus correlation a day, picked from thousands of searched pairs, with a note on why it means nothing.',
     status: 'completed',
     href: '/lab/silly-stats',
   },

@@ -24,9 +24,11 @@ describe('entryIndex', () => {
   });
 
   it('advances by exactly one across a DST change', () => {
-    const before = entryIndex(day(2027, 3, 7, 23));
-    expect(entryIndex(day(2027, 3, 8, 0))).toBe((before + 1) % ENTRY_COUNT);
-    expect(entryIndex(day(2027, 3, 9))).toBe((before + 2) % ENTRY_COUNT);
+    // US spring-forward 2027 is March 14 (EU: March 28); a no-op in UTC, real under TZ=America/New_York.
+    const before = entryIndex(day(2027, 3, 13, 23));
+    expect(entryIndex(day(2027, 3, 14, 0))).toBe((before + 1) % ENTRY_COUNT);
+    expect(entryIndex(day(2027, 3, 15))).toBe((before + 2) % ENTRY_COUNT);
+    expect(entryIndex(day(2027, 3, 28, 12))).toBe((entryIndex(day(2027, 3, 27, 12)) + 1) % ENTRY_COUNT);
   });
 
   it('stays in range before the start date', () => {

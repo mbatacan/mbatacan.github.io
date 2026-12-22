@@ -1180,7 +1180,7 @@ a.af-tab {
 .silly-legend { list-style: none; display: flex; flex-direction: column; gap: 4px; margin-bottom: 0.5rem; font-size: 0.9rem; }
 .silly-swatch { display: inline-block; width: 18px; height: 3px; margin-right: 8px; vertical-align: middle; background: currentColor; }
 .silly-chart { width: 100%; height: auto; display: block; margin-bottom: 1rem; }
-.silly-chart text { fill: currentColor; font-size: 11px; font-family: inherit; }
+.silly-chart text { fill: currentColor; font-size: 13px; font-family: inherit; }
 .silly-chart .silly-tick:not(.silly-x):not(.silly-y) { fill: white; }
 .silly-grid { stroke: white; stroke-opacity: 0.12; }
 .silly-line { fill: none; stroke: currentColor; stroke-width: 2; }
