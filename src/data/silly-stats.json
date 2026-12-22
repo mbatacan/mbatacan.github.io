@@ -244,7 +244,7 @@
   {
    "id": "silly-02",
    "headline": "Thursday football up, homeownership down",
-   "why_bogus": "Thursday games only grew over time while homeownership fell after the 2000s, so the shared trend makes them look linked. Out of thousands of pairs searched, a few were bound to fit this well (many comparisons).",
+   "why_bogus": "Thursday games only grew over time while homeownership fell after the 2000s, so the shared trend makes them look linked. Many pairs were searched (3,068), so some matches are expected by chance (many comparisons).",
    "category": "sports",
    "r": -0.856,
    "n": 27,
@@ -1596,7 +1596,7 @@
   {
    "id": "silly-08",
    "headline": "Over/under lines climb with the peso exchange rate",
-   "why_bogus": "The exchange rate and the betting totals both trend up over the span (shared trend). It was picked as one of the best fits out of about 3,000 pairs compared.",
+   "why_bogus": "The exchange rate and the betting totals both trend up over the span (shared trend). It was found by searching 3,068 pairs (many comparisons).",
    "category": "sports",
    "r": 0.816,
    "n": 27,
@@ -2076,7 +2076,7 @@
   {
    "id": "silly-10",
    "headline": "Indoor football and potato prices go up together",
-   "why_bogus": "Both rise year after year, so the correlation is mostly shared trend. Searching every pair guarantees a few potatoes-and-roofs matches (many comparisons).",
+   "why_bogus": "Both rise year after year, so the correlation is mostly shared trend. With 3,068 pairs searched, some potatoes-and-roofs matches are expected by chance (many comparisons).",
    "category": "sports",
    "r": 0.843,
    "n": 25,
@@ -2540,7 +2540,7 @@
   {
    "id": "silly-12",
    "headline": "Shootouts rise as the price of communication falls",
-   "why_bogus": "One line trends up and the other down, which always gives a strong negative r (shared trend). It was also the best of many comparisons.",
+   "why_bogus": "One line trends up and the other down, which tends to produce a negative r (shared trend). It was found by searching 3,068 pairs (many comparisons).",
    "category": "sports",
    "r": -0.706,
    "n": 27,
@@ -3020,7 +3020,7 @@
   {
    "id": "silly-14",
    "headline": "Offenses love a strong dollar against the peso",
-   "why_bogus": "A trend in scoring met a trend in exchange rates. Among thousands of comparisons, this one was picked because it looked best.",
+   "why_bogus": "A trend in scoring met a trend in exchange rates. It was found by searching 3,068 pairs (many comparisons).",
    "category": "sports",
    "r": 0.722,
    "n": 27,
@@ -3260,7 +3260,7 @@
   {
    "id": "silly-15",
    "headline": "Football blowouts follow the euro",
-   "why_bogus": "The correlation is moderate and rests on 27 points, a small sample. It surfaced only because many pairs were compared.",
+   "why_bogus": "The correlation is moderate and rests on 27 points, a small sample. It was found by searching 3,068 pairs (many comparisons).",
    "category": "sports",
    "r": 0.649,
    "n": 27,
@@ -3500,7 +3500,7 @@
   {
    "id": "silly-16",
    "headline": "Fewer lopsided games when car sales are up",
-   "why_bogus": "The r is only about -0.5, a small sample of 27 years, and it was the best of many comparisons against this series. Nothing here shows either side affecting the other.",
+   "why_bogus": "The r is only about -0.5 on 27 years, a small sample, and it was found by searching 3,068 pairs (many comparisons). Nothing here shows either side affecting the other.",
    "category": "sports",
    "r": -0.51,
    "n": 27,
@@ -3740,7 +3740,7 @@
   {
    "id": "silly-17",
    "headline": "Winning margins grow when the euro is worth more dollars",
-   "why_bogus": "A moderate r from 27 points is a small sample, and nothing links scoreboard margins to currency. It stood out only after many comparisons.",
+   "why_bogus": "A moderate r from 27 points is a small sample, and nothing links scoreboard margins to currency. It was found by searching 3,068 pairs (many comparisons).",
    "category": "sports",
    "r": 0.601,
    "n": 27,
@@ -3980,7 +3980,7 @@
   {
    "id": "silly-18",
    "headline": "Close games happen less when the pound gets stronger",
-   "why_bogus": "The r is -0.6 on 27 points, a small sample. It was the best fit found for this series among dozens of comparisons, and the share of close games swings between about 43% and 58% from year to year on its own.",
+   "why_bogus": "The r is -0.6 on 27 points, a small sample, found by searching 3,068 pairs (many comparisons). The share of close games swings between about 43% and 58% from year to year on its own.",
    "category": "sports",
    "r": -0.621,
    "n": 27,
@@ -4220,7 +4220,7 @@
   {
    "id": "silly-19",
    "headline": "More rest for home teams, less US factory output",
-   "why_bogus": "Home rest days slipped while factory output rose, so two opposite drifts give a strong negative r (shared trend). The factories have no say in the football schedule.",
+   "why_bogus": "Home rest days slipped while factory output rose, so opposite drifts tend to give a negative r (shared trend). The factories have no say in the football schedule.",
    "category": "sports",
    "r": -0.652,
    "n": 27,
@@ -4460,7 +4460,7 @@
   {
    "id": "silly-20",
    "headline": "Home teams win less as weekly pay rises",
-   "why_bogus": "Home-win rate slowly slid while wages rose (shared trend), and the r is modest. Picked as the best of many comparisons.",
+   "why_bogus": "Home-win rate slowly slid while wages rose (shared trend), and the r is modest. It was found by searching 3,068 pairs (many comparisons).",
    "category": "sports",
    "r": -0.641,
    "n": 26,
@@ -4692,7 +4692,7 @@
   {
    "id": "silly-21",
    "headline": "Bacon gets pricier right alongside cable and streaming TV",
-   "why_bogus": "Bacon is priced in dollars and the TV line is a price index, but both drift up over the years (shared trend), and this pair was picked as one of the best of about 3,000 compared (many comparisons).",
+   "why_bogus": "Bacon is priced in dollars and the TV line is a price index, but both drift up over the years (shared trend). The pair was found by searching 3,068 (many comparisons).",
    "category": "random",
    "r": 0.961,
    "n": 27,
@@ -4932,7 +4932,7 @@
   {
    "id": "silly-22",
    "headline": "Strawberry pints and new houses: pricier together",
-   "why_bogus": "Both are measured in nominal dollars that rise with inflation (shared trend). It was one of the strongest of 3,068 pairs searched, and there are only 23 years (small sample).",
+   "why_bogus": "Both are measured in nominal dollars that rise with inflation (shared trend). It was found by searching 3,068 pairs, and there are only 23 years (small sample).",
    "category": "random",
    "r": 0.938,
    "n": 23,
@@ -5140,7 +5140,7 @@
   {
    "id": "silly-23",
    "headline": "More food-factory jobs, fatter household incomes",
-   "why_bogus": "Both series climbed across 1999-2025 (shared trend). The pair was picked from 3,068 compared (many comparisons).",
+   "why_bogus": "Both series climbed across 1999-2025 (shared trend). The pair was found by searching 3,068 (many comparisons).",
    "category": "random",
    "r": 0.929,
    "n": 27,
@@ -5380,7 +5380,7 @@
   {
    "id": "silly-24",
    "headline": "Grocery-store jobs creep up as empty rentals dwindle",
-   "why_bogus": "Food and beverage store jobs drifted up while the rental vacancy rate drifted down, so the opposite slopes give a strong negative r (shared trend). Groceries and apartments are not connected here.",
+   "why_bogus": "Food and beverage store jobs drifted up while the rental vacancy rate drifted down, so opposite slopes give a negative r (shared trend). Groceries and apartments are not connected here.",
    "category": "random",
    "r": -0.944,
    "n": 27,
@@ -5620,7 +5620,7 @@
   {
    "id": "silly-25",
    "headline": "Sporting-goods sales and dairy prices rise as one",
-   "why_bogus": "Store sales in dollars and a dairy price index both climb with inflation and a growing economy (shared trend). Picked as one of the best fits among 3,068 pairs (many comparisons).",
+   "why_bogus": "Store sales in dollars and a dairy price index both climb with inflation and a growing economy (shared trend). The pair was found by searching 3,068 (many comparisons).",
    "category": "random",
    "r": 0.935,
    "n": 27,
@@ -5860,7 +5860,7 @@
   {
    "id": "silly-26",
    "headline": "Pricier navel oranges, more airline passenger miles",
-   "why_bogus": "Only 17 years overlap (small sample) and both lines climb. A pair like this turns up easily when 3,068 pairs are searched (many comparisons).",
+   "why_bogus": "Only 17 years overlap (small sample) and both lines climb. The pair was found by searching 3,068 (many comparisons).",
    "category": "random",
    "r": 0.886,
    "n": 17,
@@ -6260,7 +6260,7 @@
   {
    "id": "silly-28",
    "headline": "More bar and restaurant jobs, more miles on the road",
-   "why_bogus": "Both series trend upward as the population and economy grow (shared trend), which is enough to give a high r with no link between them. It was one of the best of 3,068 pairs searched (many comparisons).",
+   "why_bogus": "Both series trend upward as the population and economy grow (shared trend), which is enough to give a high r with no link between them. The pair was found by searching 3,068 (many comparisons).",
    "category": "random",
    "r": 0.953,
    "n": 27,
@@ -6500,7 +6500,7 @@
   {
    "id": "silly-29",
    "headline": "Tomatoes get pricier while communication gets cheaper",
-   "why_bogus": "One line trends up and the other down, which always gives a strong negative r (shared trend). It was one of the best fits in a search of 3,068 pairs (many comparisons).",
+   "why_bogus": "One line trends up and the other down, which tends to produce a negative r (shared trend). The pair was found by searching 3,068 (many comparisons).",
    "category": "random",
    "r": -0.923,
    "n": 26,
@@ -6732,7 +6732,7 @@
   {
    "id": "silly-30",
    "headline": "Sporting-goods sales and movie-ticket prices climb in step",
-   "why_bogus": "Store sales in dollars and a price index for admissions both rise with inflation and a growing economy (shared trend). It was one of the best fits among 3,068 pairs searched (many comparisons).",
+   "why_bogus": "Store sales in dollars and a price index for admissions both rise with inflation and a growing economy (shared trend). The pair was found by searching 3,068 (many comparisons).",
    "category": "random",
    "r": 0.922,
    "n": 27,
