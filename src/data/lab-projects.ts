@@ -31,6 +31,12 @@ export const LAB_PROJECTS: LabProject[] = [
     href: '/lab/kai',
   },
   {
+    title: 'Silly Stat of the Day',
+    description: 'One bogus correlation a day, picked from thousands of searched pairs, with a note on why it means nothing.',
+    status: 'completed',
+    href: '/lab/silly-stats',
+  },
+  {
     title: 'open-edge',
     description: 'A calisthenics training tracker.',
     status: 'in-progress',

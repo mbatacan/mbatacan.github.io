@@ -1,0 +1,242 @@
+[
+ {
+  "x": "nfl:thursday_games",
+  "y": "fred:APU0000704111",
+  "category": "sports",
+  "headline": "More Thursday night games, pricier bacon",
+  "why_bogus": "Both lines just drift upward over the years, so any two such lines correlate (shared trend). Neither one moves the other.",
+  "id": "silly-01"
+ },
+ {
+  "x": "nfl:thursday_games",
+  "y": "fred:RHORUSQ156N",
+  "category": "sports",
+  "headline": "Thursday football up, homeownership down",
+  "why_bogus": "Thursday games grew over time while homeownership fell after the 2000s, so the shared trend makes them look linked. Many pairs were searched (3,068), so some matches are expected by chance (many comparisons).",
+  "id": "silly-02"
+ },
+ {
+  "x": "nfl:neutral_games",
+  "y": "fred:CES7072200001",
+  "category": "sports",
+  "headline": "Neutral-site football games and restaurant jobs rise in lockstep",
+  "why_bogus": "Both lines just drift upward over the years, so any two such lines correlate (shared trend). Neither one moves the other.",
+  "id": "silly-03"
+ },
+ {
+  "x": "nfl:neutral_games",
+  "y": "fred:APU0000703112",
+  "category": "sports",
+  "headline": "Each new neutral-site game comes with pricier ground beef",
+  "why_bogus": "Neutral-site games went from none to a handful a year while beef prices rose (shared trend). Counts that small are also a small sample.",
+  "id": "silly-04"
+ },
+ {
+  "x": "nfl:home_fav_line",
+  "y": "fred:LES1252881600Q",
+  "category": "sports",
+  "headline": "Home-field betting edge shrinks as paychecks grow",
+  "why_bogus": "The point spread given to home teams slid down while wages climbed, a shared trend. The sportsbooks are not watching payroll.",
+  "id": "silly-05"
+ },
+ {
+  "x": "nfl:home_fav_line",
+  "y": "fred:APU0000711311",
+  "category": "sports",
+  "headline": "Smaller home-team spreads, pricier navel oranges",
+  "why_bogus": "Only 17 aligned years, which is a small sample, and the spread fell while orange prices rose, so the slopes oppose. Pick enough fruit and one will match.",
+  "id": "silly-06"
+ },
+ {
+  "x": "nfl:total_line",
+  "y": "fred:GS10",
+  "category": "sports",
+  "headline": "Bookies set higher over/unders when Treasury yields fall",
+  "why_bogus": "Yields fell for decades while scoring expectations rose, so the two slopes oppose each other (shared trend). One has no say over the other.",
+  "id": "silly-07"
+ },
+ {
+  "x": "nfl:total_line",
+  "y": "fred:DEXMXUS",
+  "category": "sports",
+  "headline": "Over/under lines climb with the peso exchange rate",
+  "why_bogus": "The exchange rate and the betting totals both trend up over the span (shared trend). It was found by searching 3,068 pairs (many comparisons).",
+  "id": "silly-08"
+ },
+ {
+  "x": "nfl:dome_pct",
+  "y": "fred:CUSR0000SEFR",
+  "category": "sports",
+  "headline": "More indoor football, more expensive candy",
+  "why_bogus": "Stadium roofs spread slowly while prices of sweets rose steadily, a shared trend. Nobody is buying candy because of a roof.",
+  "id": "silly-09"
+ },
+ {
+  "x": "nfl:dome_pct",
+  "y": "fred:APU0000712112",
+  "category": "sports",
+  "headline": "Indoor football and potato prices go up together",
+  "why_bogus": "Both trend upward, so the correlation is mostly shared trend. With 3,068 pairs searched, some potatoes-and-roofs matches are expected by chance (many comparisons).",
+  "id": "silly-10"
+ },
+ {
+  "x": "nfl:high_scoring",
+  "y": "fred:POPTHM",
+  "category": "sports",
+  "headline": "50-point football games track US population growth",
+  "why_bogus": "Population only grows, and high-scoring games grew over the same stretch, so a shared trend does the work. The 27 yearly points are also a small sample.",
+  "id": "silly-11"
+ },
+ {
+  "x": "nfl:high_scoring",
+  "y": "fred:CUUR0000SAE2",
+  "category": "sports",
+  "headline": "Shootouts rise as the price of communication falls",
+  "why_bogus": "One line trends up and the other down, which tends to produce a negative r (shared trend). It was found by searching 3,068 pairs (many comparisons).",
+  "id": "silly-12"
+ },
+ {
+  "x": "nfl:points_per_team",
+  "y": "fred:TTLHH",
+  "category": "sports",
+  "headline": "Teams score more as American households multiply",
+  "why_bogus": "Points per game and the household count both rose across these years, a shared trend. The household count has no way to put points on a scoreboard.",
+  "id": "silly-13"
+ },
+ {
+  "x": "nfl:points_per_team",
+  "y": "fred:DEXMXUS",
+  "category": "sports",
+  "headline": "Offenses love a strong dollar against the peso",
+  "why_bogus": "A trend in scoring met a trend in exchange rates. It was found by searching 3,068 pairs (many comparisons).",
+  "id": "silly-14"
+ },
+ {
+  "x": "nfl:blowouts",
+  "y": "fred:DEXUSEU",
+  "category": "sports",
+  "headline": "Football blowouts follow the euro",
+  "why_bogus": "The correlation is moderate and rests on 27 points, a small sample. It was found by searching 3,068 pairs (many comparisons).",
+  "id": "silly-15"
+ },
+ {
+  "x": "nfl:blowouts",
+  "y": "fred:TOTALSA",
+  "category": "sports",
+  "headline": "Fewer lopsided games when car sales are up",
+  "why_bogus": "The r is only about -0.5 on 27 years, a small sample, and it was found by searching 3,068 pairs (many comparisons). Nothing here shows either side affecting the other.",
+  "id": "silly-16"
+ },
+ {
+  "x": "nfl:avg_margin",
+  "y": "fred:DEXUSEU",
+  "category": "sports",
+  "headline": "Winning margins grow when the euro is worth more dollars",
+  "why_bogus": "A moderate r from 27 points is a small sample, and nothing links scoreboard margins to currency. It was found by searching 3,068 pairs (many comparisons).",
+  "id": "silly-17"
+ },
+ {
+  "x": "nfl:one_score_pct",
+  "y": "fred:DEXUSUK",
+  "category": "sports",
+  "headline": "Close games happen less when the pound gets stronger",
+  "why_bogus": "The r is -0.6 on 27 points, a small sample, found by searching 3,068 pairs (many comparisons). The share of close games swings between about 43% and 58% from year to year on its own.",
+  "id": "silly-18"
+ },
+ {
+  "x": "nfl:home_rest",
+  "y": "fred:INDPRO",
+  "category": "sports",
+  "headline": "More rest for home teams, less US factory output",
+  "why_bogus": "Home rest days slipped while factory output rose, so opposite drifts tend to give a negative r (shared trend). The factories have no say in the football schedule.",
+  "id": "silly-19"
+ },
+ {
+  "x": "nfl:home_win_pct",
+  "y": "fred:LES1252881600Q",
+  "category": "sports",
+  "headline": "Home teams win less as weekly pay rises",
+  "why_bogus": "Home-win rate slowly slid while wages rose (shared trend), and the r is modest. It was found by searching 3,068 pairs (many comparisons).",
+  "id": "silly-20"
+ },
+ {
+  "x": "fred:APU0000704111",
+  "y": "fred:CUUR0000SERA02",
+  "category": "random",
+  "headline": "Bacon gets pricier right alongside cable and streaming TV",
+  "why_bogus": "Bacon is priced in dollars and the TV line is a price index, but both drift up over the years (shared trend). The pair was found by searching 3,068 (many comparisons).",
+  "id": "silly-21"
+ },
+ {
+  "x": "fred:APU0000711415",
+  "y": "fred:MSPUS",
+  "category": "random",
+  "headline": "Strawberry pints and new houses: pricier together",
+  "why_bogus": "Both are measured in nominal dollars that rise with inflation (shared trend). It was found by searching 3,068 pairs, and there are only 23 years (small sample).",
+  "id": "silly-22"
+ },
+ {
+  "x": "fred:CES3231100001",
+  "y": "fred:MEHOINUSA672N",
+  "category": "random",
+  "headline": "More food-factory jobs, fatter household incomes",
+  "why_bogus": "Both series climbed across 1999-2025 (shared trend). The pair was found by searching 3,068 (many comparisons).",
+  "id": "silly-23"
+ },
+ {
+  "x": "fred:CES4244500001",
+  "y": "fred:RRVRUSQ156N",
+  "category": "random",
+  "headline": "Grocery-store jobs creep up as empty rentals dwindle",
+  "why_bogus": "Food and beverage store jobs drifted up while the rental vacancy rate drifted down, so opposite slopes give a negative r (shared trend). Groceries and apartments are not connected here.",
+  "id": "silly-24"
+ },
+ {
+  "x": "fred:RSSGHBMS",
+  "y": "fred:CUUR0000SEFJ",
+  "category": "random",
+  "headline": "Sporting-goods sales and dairy prices rise as one",
+  "why_bogus": "Store sales in dollars and a dairy price index both climb with inflation and a growing economy (shared trend). The pair was found by searching 3,068 (many comparisons).",
+  "id": "silly-25"
+ },
+ {
+  "x": "fred:APU0000711311",
+  "y": "fred:AIRRPMTSI",
+  "category": "random",
+  "headline": "Pricier navel oranges, more airline passenger miles",
+  "why_bogus": "Only 17 years overlap (small sample) and both lines climb. The pair was found by searching 3,068 (many comparisons).",
+  "id": "silly-26"
+ },
+ {
+  "x": "fred:CES7071000001",
+  "y": "fred:TRFVOLUSM227NFWA",
+  "category": "random",
+  "headline": "Arts and recreation jobs follow total miles driven",
+  "why_bogus": "Both series trend upward over the period (shared trend), which is enough to give a high r with no link between them.",
+  "id": "silly-27"
+ },
+ {
+  "x": "fred:CES7072200001",
+  "y": "fred:TRFVOLUSM227NFWA",
+  "category": "random",
+  "headline": "More bar and restaurant jobs, more miles on the road",
+  "why_bogus": "Both series trend upward as the population and economy grow (shared trend), which is enough to give a high r with no link between them. The pair was found by searching 3,068 (many comparisons).",
+  "id": "silly-28"
+ },
+ {
+  "x": "fred:APU0000712311",
+  "y": "fred:CUUR0000SAE2",
+  "category": "random",
+  "headline": "Tomatoes get pricier while communication gets cheaper",
+  "why_bogus": "One line trends up and the other down, which tends to produce a negative r (shared trend). The pair was found by searching 3,068 (many comparisons).",
+  "id": "silly-29"
+ },
+ {
+  "x": "fred:RSSGHBMS",
+  "y": "fred:CUUR0000SS62031",
+  "category": "random",
+  "headline": "Sporting-goods sales and movie-ticket prices climb in step",
+  "why_bogus": "Store sales in dollars and a price index for admissions both rise with inflation and a growing economy (shared trend). The pair was found by searching 3,068 (many comparisons).",
+  "id": "silly-30"
+ }
+]
