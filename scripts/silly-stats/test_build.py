@@ -97,3 +97,22 @@ def test_why_bogus_sentence_limit(tmp_path: Path, n: int) -> None:
         d["entries"][0]["why_bogus"] = " ".join(["Shared trend."] * n)
 
     assert problems(tmp_path, m)
+
+
+def test_unit_differing_from_fred_unit_fails(tmp_path: Path) -> None:
+    def m(d):
+        d["entries"][0]["y"]["unit"] = "billions of $"
+
+    assert any("FRED unit" in e for e in problems(tmp_path, m))
+
+
+def test_series_unit_edited_away_from_fred_unit_fails(tmp_path: Path) -> None:
+    data = json.loads(SERIES.read_text())
+    label = json.loads(OUT.read_text())["entries"][0]["y"]["label"]
+    for s in data["series"].values():
+        if s["label"] == label:
+            s["unit"] = "billions of $"
+    f = tmp_path / "series.json"
+    f.write_text(json.dumps(data))
+    errors = build.check(OUT, f)
+    assert any("unit" in e for e in errors)

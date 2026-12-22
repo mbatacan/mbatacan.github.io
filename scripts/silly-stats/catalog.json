@@ -1,75 +1,260 @@
 {
-  "years": [1999, 2025],
-  "fred": [
-    ["APU0000708111", "Egg prices", "$ per dozen"],
-    ["APU0000711211", "Banana prices", "$ per lb"],
-    ["APU0000717311", "Coffee prices", "$ per lb"],
-    ["APU0000702111", "White bread prices", "$ per lb"],
-    ["APU0000703112", "Ground beef prices", "$ per lb"],
-    ["APU0000709112", "Milk prices", "$ per gallon"],
-    ["APU0000706111", "Whole chicken prices", "$ per lb"],
-    ["APU0000712311", "Tomato prices", "$ per lb"],
-    ["APU0000711311", "Orange prices", "$ per lb"],
-    ["APU0000711415", "Lemon prices", "$ per lb"],
-    ["APU0000708112", "Dozen egg price, alt", "$ per dozen"],
-    ["APU0000704111", "Bacon prices", "$ per lb"],
-    ["APU0000712112", "Potato prices", "$ per lb"],
-    ["APU0000FJ4101", "Orange juice prices", "$ per 16 oz"],
-    ["APU0000720111", "Malt beverage prices", "$ per 16 oz"],
-    ["APU000072610", "Electricity price", "$ per kWh"],
-    ["APU000074714", "Gasoline price", "$ per gallon"],
-    ["HOUST", "New US homes started", "thousands per year (monthly average, annualized)"],
-    ["TOTALSA", "New vehicle sales", "millions per year (annualized monthly average)"],
-    ["PAYEMS", "US jobs on payrolls", "thousands"],
-    ["UNRATE", "US unemployment rate", "%"],
-    ["CPIAUCSL", "Consumer price index", "index"],
-    ["FEDFUNDS", "Federal funds interest rate", "%"],
-    ["GS10", "10-year Treasury yield", "%"],
-    ["MSPUS", "Median new house price", "$"],
-    ["MEHOINUSA672N", "Median household income", "2024 $"],
-    ["POPTHM", "US population", "thousands"],
-    ["GDPC1", "Real US GDP", "billions of 2017 $"],
-    ["RSSGHBMS", "Sporting goods, hobby, book store sales", "millions of $ per month"],
-    ["RSFSDP", "Restaurant and bar sales", "millions of $ per month"],
-    ["MHHNGSP", "Natural gas price", "$ per million BTU"],
-    ["DCOILWTICO", "Crude oil price", "$ per barrel"],
-    ["MCOILBRENTEU", "Brent crude oil price", "$ per barrel"],
-    ["INDPRO", "Industrial production", "index"],
-    ["CES0500000003", "Average hourly earnings", "$ per hour"],
-    ["DEXUSEU", "Dollars per euro", "$ per euro"],
-    ["DEXJPUS", "Yen per dollar", "yen per $"],
-    ["DEXCAUS", "Canadian dollars per US dollar", "C$ per $"],
-    ["DEXMXUS", "Pesos per US dollar", "pesos per $"],
-    ["DEXUSUK", "Dollars per pound", "$ per pound"],
-    ["M2SL", "Money supply (M2)", "billions of $"],
-    ["TOTALSL", "Consumer credit outstanding", "billions of $"],
-    ["CUUR0000SERA02", "CPI: admission to movies, theaters, concerts", "index"],
-    ["CUUR0000SEFW", "CPI: alcoholic beverages away from home", "index"],
-    ["CUUR0000SERB01", "CPI: pets and pet products", "index"],
-    ["CUUR0000SERA01", "CPI: televisions", "index"],
-    ["CUSR0000SEFR", "CPI: sugar and sweets", "index"],
-    ["CUUR0000SAE2", "CPI: communication", "index"],
-    ["CUUR0000SEFV", "CPI: food away from home", "index"],
-    ["CUUR0000SETA01", "CPI: new vehicles", "index"],
-    ["CUUR0000SEHF01", "CPI: electricity", "index"],
-    ["CUUR0000SS62031", "CPI: pet services", "index"],
-    ["CUUR0000SEFJ", "CPI: dairy products", "index"],
-    ["PCU311811311811", "Producer price: retail bakeries", "index"],
-    ["IPG3112S", "Industrial production: electronics", "index"],
-    ["CES7000000001", "Leisure and hospitality jobs", "thousands"],
-    ["CES7071000001", "Arts, entertainment and recreation jobs", "thousands"],
-    ["CES7072200001", "Restaurant and bar jobs", "thousands"],
-    ["CES4244500001", "Sporting goods, hobby, book store jobs", "thousands"],
-    ["CES5051200001", "Movie and sound recording jobs", "thousands"],
-    ["CES3231100001", "Printing jobs", "thousands"],
-    ["HOSMEDUSA672N", "Median home size", "sq ft"],
-    ["A939RX0Q048SBEA", "Real GDP per person", "2017 $"],
-    ["TTLHH", "US households", "thousands"],
-    ["LES1252881600Q", "Median weekly earnings", "2025 $"],
-    ["RHORUSQ156N", "Homeownership rate", "%"],
-    ["RRVRUSQ156N", "Rental vacancy rate", "%"],
-    ["MVAUTOUSA", "Motor vehicle assemblies", "millions"],
-    ["TRFVOLUSM227NFWA", "Miles of vehicle travel", "millions of miles"],
-    ["AIRRPMTSI", "Air travel, passenger miles", "millions of miles"]
+ "years": [
+  1999,
+  2025
+ ],
+ "fred": [
+  [
+   "APU0000708111",
+   "Egg prices (per dozen)"
+  ],
+  [
+   "APU0000711211",
+   "Banana prices (per lb)"
+  ],
+  [
+   "APU0000717311",
+   "Coffee prices (per lb)"
+  ],
+  [
+   "APU0000702111",
+   "White bread prices (per lb)"
+  ],
+  [
+   "APU0000703112",
+   "Ground beef prices (per lb)"
+  ],
+  [
+   "APU0000709112",
+   "Milk prices (per gallon)"
+  ],
+  [
+   "APU0000706111",
+   "Whole chicken prices (per lb)"
+  ],
+  [
+   "APU0000712311",
+   "Tomato prices (per lb)"
+  ],
+  [
+   "APU0000711311",
+   "Navel orange prices (per lb)"
+  ],
+  [
+   "APU0000711415",
+   "Strawberry prices (per 12 oz pint)"
+  ],
+  [
+   "APU0000704111",
+   "Bacon prices (per lb)"
+  ],
+  [
+   "APU0000712112",
+   "Potato prices (per lb)"
+  ],
+  [
+   "APU0000720111",
+   "Malt beverage prices (per 16 oz)"
+  ],
+  [
+   "APU000072610",
+   "Electricity price (per kWh)"
+  ],
+  [
+   "APU000074714",
+   "Gasoline price (per gallon)"
+  ],
+  [
+   "HOUST",
+   "New US homes started"
+  ],
+  [
+   "TOTALSA",
+   "New vehicle sales"
+  ],
+  [
+   "PAYEMS",
+   "US jobs on payrolls"
+  ],
+  [
+   "UNRATE",
+   "US unemployment rate"
+  ],
+  [
+   "CPIAUCSL",
+   "Consumer price index"
+  ],
+  [
+   "FEDFUNDS",
+   "Federal funds interest rate"
+  ],
+  [
+   "GS10",
+   "10-year Treasury yield"
+  ],
+  [
+   "MSPUS",
+   "Median new house price"
+  ],
+  [
+   "MEHOINUSA672N",
+   "Median household income"
+  ],
+  [
+   "POPTHM",
+   "US population"
+  ],
+  [
+   "GDPC1",
+   "Real US GDP"
+  ],
+  [
+   "RSSGHBMS",
+   "Sporting goods, hobby, book store sales"
+  ],
+  [
+   "RSFSDP",
+   "Restaurant and bar sales"
+  ],
+  [
+   "MHHNGSP",
+   "Natural gas price"
+  ],
+  [
+   "DCOILWTICO",
+   "Crude oil price"
+  ],
+  [
+   "MCOILBRENTEU",
+   "Brent crude oil price"
+  ],
+  [
+   "INDPRO",
+   "Industrial production"
+  ],
+  [
+   "CES0500000003",
+   "Average hourly earnings"
+  ],
+  [
+   "DEXUSEU",
+   "Dollars per euro"
+  ],
+  [
+   "DEXJPUS",
+   "Yen per dollar"
+  ],
+  [
+   "DEXCAUS",
+   "Canadian dollars per US dollar"
+  ],
+  [
+   "DEXMXUS",
+   "Pesos per US dollar"
+  ],
+  [
+   "DEXUSUK",
+   "Dollars per pound"
+  ],
+  [
+   "M2SL",
+   "Money supply (M2)"
+  ],
+  [
+   "TOTALSL",
+   "Consumer credit outstanding"
+  ],
+  [
+   "CUUR0000SERA02",
+   "CPI: cable, satellite and streaming TV"
+  ],
+  [
+   "CUUR0000SEFW",
+   "CPI: alcoholic beverages at home"
+  ],
+  [
+   "CUSR0000SEFR",
+   "CPI: sugar and sweets"
+  ],
+  [
+   "CUUR0000SAE2",
+   "CPI: communication"
+  ],
+  [
+   "CUUR0000SEFV",
+   "CPI: food away from home"
+  ],
+  [
+   "CUUR0000SETA01",
+   "CPI: new vehicles"
+  ],
+  [
+   "CUUR0000SEHF01",
+   "CPI: electricity"
+  ],
+  [
+   "CUUR0000SS62031",
+   "CPI: movie, theater and concert admission"
+  ],
+  [
+   "CUUR0000SEFJ",
+   "CPI: dairy products"
+  ],
+  [
+   "PCU311811311811",
+   "Producer price: retail bakeries"
+  ],
+  [
+   "IPG3112S",
+   "Grain and oilseed milling output"
+  ],
+  [
+   "CES7071000001",
+   "Arts, entertainment and recreation jobs"
+  ],
+  [
+   "CES7072200001",
+   "Restaurant and bar jobs"
+  ],
+  [
+   "CES4244500001",
+   "Food and beverage store jobs"
+  ],
+  [
+   "CES5051200001",
+   "Movie and sound recording jobs"
+  ],
+  [
+   "CES3231100001",
+   "Food manufacturing jobs"
+  ],
+  [
+   "A939RX0Q048SBEA",
+   "Real GDP per person"
+  ],
+  [
+   "TTLHH",
+   "US households"
+  ],
+  [
+   "LES1252881600Q",
+   "Median weekly earnings (1982-84 dollars)"
+  ],
+  [
+   "RHORUSQ156N",
+   "Homeownership rate"
+  ],
+  [
+   "RRVRUSQ156N",
+   "Rental vacancy rate"
+  ],
+  [
+   "TRFVOLUSM227NFWA",
+   "Miles of vehicle travel"
+  ],
+  [
+   "AIRRPMTSI",
+   "Air travel, passenger miles"
   ]
+ ]
 }

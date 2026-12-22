@@ -125,8 +125,8 @@
     ]
    },
    "y": {
-    "label": "Bacon prices",
-    "unit": "$ per lb",
+    "label": "Bacon prices (per lb)",
+    "unit": "U.S. Dollars",
     "source": "U.S. Bureau of Labor Statistics via FRED, St. Louis Fed (public domain, citation requested)",
     "source_url": "https://fred.stlouisfed.org/series/APU0000704111",
     "points": [
@@ -366,7 +366,7 @@
    },
    "y": {
     "label": "Homeownership rate",
-    "unit": "%",
+    "unit": "Percent",
     "source": "U.S. Census Bureau via FRED, St. Louis Fed (public domain, citation requested)",
     "source_url": "https://fred.stlouisfed.org/series/RHORUSQ156N",
     "points": [
@@ -606,7 +606,7 @@
    },
    "y": {
     "label": "Restaurant and bar jobs",
-    "unit": "thousands",
+    "unit": "Thousands of Persons",
     "source": "U.S. Bureau of Labor Statistics via FRED, St. Louis Fed (public domain, citation requested)",
     "source_url": "https://fred.stlouisfed.org/series/CES7072200001",
     "points": [
@@ -845,8 +845,8 @@
     ]
    },
    "y": {
-    "label": "Ground beef prices",
-    "unit": "$ per lb",
+    "label": "Ground beef prices (per lb)",
+    "unit": "U.S. Dollars",
     "source": "U.S. Bureau of Labor Statistics via FRED, St. Louis Fed (public domain, citation requested)",
     "source_url": "https://fred.stlouisfed.org/series/APU0000703112",
     "points": [
@@ -1081,8 +1081,8 @@
     ]
    },
    "y": {
-    "label": "Median weekly earnings",
-    "unit": "2025 $",
+    "label": "Median weekly earnings (1982-84 dollars)",
+    "unit": "1982-84 CPI Adjusted Dollars",
     "source": "U.S. Bureau of Labor Statistics via FRED, St. Louis Fed (public domain, citation requested)",
     "source_url": "https://fred.stlouisfed.org/series/LES1252881600Q",
     "points": [
@@ -1195,7 +1195,7 @@
   },
   {
    "id": "silly-06",
-   "headline": "Smaller home-team spreads, pricier oranges",
+   "headline": "Smaller home-team spreads, pricier navel oranges",
    "why_bogus": "Only 17 aligned years, which is a small sample, and both lines move one way. Pick enough fruit and one will match.",
    "category": "sports",
    "r": -0.859,
@@ -1277,8 +1277,8 @@
     ]
    },
    "y": {
-    "label": "Orange prices",
-    "unit": "$ per lb",
+    "label": "Navel orange prices (per lb)",
+    "unit": "U.S. Dollars",
     "source": "U.S. Bureau of Labor Statistics via FRED, St. Louis Fed (public domain, citation requested)",
     "source_url": "https://fred.stlouisfed.org/series/APU0000711311",
     "points": [
@@ -1478,7 +1478,7 @@
    },
    "y": {
     "label": "10-year Treasury yield",
-    "unit": "%",
+    "unit": "Percent",
     "source": "Board of Governors of the Federal Reserve System (US) via FRED, St. Louis Fed (public domain, citation requested)",
     "source_url": "https://fred.stlouisfed.org/series/GS10",
     "points": [
@@ -1596,7 +1596,7 @@
   {
    "id": "silly-08",
    "headline": "Over/under lines climb with the peso exchange rate",
-   "why_bogus": "The exchange rate and the betting totals both trend up over the span. With about 3,000 pairs searched, strong matches like this are expected by comparison count alone.",
+   "why_bogus": "The exchange rate and the betting totals both trend up over the span (shared trend). It was picked as one of the best fits out of about 3,000 pairs compared.",
    "category": "sports",
    "r": 0.816,
    "n": 27,
@@ -1718,7 +1718,7 @@
    },
    "y": {
     "label": "Pesos per US dollar",
-    "unit": "pesos per $",
+    "unit": "Mexican Pesos to One U.S. Dollar",
     "source": "Board of Governors of the Federal Reserve System (US) via FRED, St. Louis Fed (public domain, citation requested)",
     "source_url": "https://fred.stlouisfed.org/series/DEXMXUS",
     "points": [
@@ -1958,7 +1958,7 @@
    },
    "y": {
     "label": "CPI: sugar and sweets",
-    "unit": "index",
+    "unit": "Index 1982-1984=100",
     "source": "U.S. Bureau of Labor Statistics via FRED, St. Louis Fed (public domain, citation requested)",
     "source_url": "https://fred.stlouisfed.org/series/CUSR0000SEFR",
     "points": [
@@ -2189,8 +2189,8 @@
     ]
    },
    "y": {
-    "label": "Potato prices",
-    "unit": "$ per lb",
+    "label": "Potato prices (per lb)",
+    "unit": "U.S. Dollars",
     "source": "U.S. Bureau of Labor Statistics via FRED, St. Louis Fed (public domain, citation requested)",
     "source_url": "https://fred.stlouisfed.org/series/APU0000712112",
     "points": [
@@ -2422,7 +2422,7 @@
    },
    "y": {
     "label": "US population",
-    "unit": "thousands",
+    "unit": "Thousands",
     "source": "U.S. Bureau of Economic Analysis via FRED, St. Louis Fed (public domain, citation requested)",
     "source_url": "https://fred.stlouisfed.org/series/POPTHM",
     "points": [
@@ -2540,7 +2540,7 @@
   {
    "id": "silly-12",
    "headline": "Shootouts rise as the price of communication falls",
-   "why_bogus": "One line trends up, the other down, and any such pair gets a strong negative r (shared trend). Rule changes favoring passing are a likelier hidden cause of the football side.",
+   "why_bogus": "One line trends up and the other down, which always gives a strong negative r (shared trend). It was also the best of many comparisons.",
    "category": "sports",
    "r": -0.706,
    "n": 27,
@@ -2662,7 +2662,7 @@
    },
    "y": {
     "label": "CPI: communication",
-    "unit": "index",
+    "unit": "Index Dec 1997=100",
     "source": "U.S. Bureau of Labor Statistics via FRED, St. Louis Fed (public domain, citation requested)",
     "source_url": "https://fred.stlouisfed.org/series/CUUR0000SAE2",
     "points": [
@@ -2780,7 +2780,7 @@
   {
    "id": "silly-13",
    "headline": "Teams score more as American households multiply",
-   "why_bogus": "Points per game and the household count both rose across these years, a shared trend. Rule changes are a hidden cause for scoring, unrelated to housing.",
+   "why_bogus": "Points per game and the household count both rose across these years, a shared trend. The household count has no way to put points on a scoreboard.",
    "category": "sports",
    "r": 0.743,
    "n": 27,
@@ -2902,7 +2902,7 @@
    },
    "y": {
     "label": "US households",
-    "unit": "thousands",
+    "unit": "Thousands",
     "source": "U.S. Census Bureau via FRED, St. Louis Fed (public domain, citation requested)",
     "source_url": "https://fred.stlouisfed.org/series/TTLHH",
     "points": [
@@ -3142,7 +3142,7 @@
    },
    "y": {
     "label": "Pesos per US dollar",
-    "unit": "pesos per $",
+    "unit": "Mexican Pesos to One U.S. Dollar",
     "source": "Board of Governors of the Federal Reserve System (US) via FRED, St. Louis Fed (public domain, citation requested)",
     "source_url": "https://fred.stlouisfed.org/series/DEXMXUS",
     "points": [
@@ -3382,7 +3382,7 @@
    },
    "y": {
     "label": "Dollars per euro",
-    "unit": "$ per euro",
+    "unit": "U.S. Dollars to One Euro",
     "source": "Board of Governors of the Federal Reserve System (US) via FRED, St. Louis Fed (public domain, citation requested)",
     "source_url": "https://fred.stlouisfed.org/series/DEXUSEU",
     "points": [
@@ -3500,7 +3500,7 @@
   {
    "id": "silly-16",
    "headline": "Fewer lopsided games when car sales are up",
-   "why_bogus": "The r is only about -0.5 and was the best of many comparisons against this series. Both sides swing with year-to-year noise, so a hidden cause such as the economy cycle or the schedule is just as likely.",
+   "why_bogus": "The r is only about -0.5, a small sample of 27 years, and it was the best of many comparisons against this series. Nothing here shows either side affecting the other.",
    "category": "sports",
    "r": -0.51,
    "n": 27,
@@ -3622,7 +3622,7 @@
    },
    "y": {
     "label": "New vehicle sales",
-    "unit": "millions per year (annualized monthly average)",
+    "unit": "Millions of Units",
     "source": "U.S. Bureau of Economic Analysis via FRED, St. Louis Fed (public domain, citation requested)",
     "source_url": "https://fred.stlouisfed.org/series/TOTALSA",
     "points": [
@@ -3862,7 +3862,7 @@
    },
    "y": {
     "label": "Dollars per euro",
-    "unit": "$ per euro",
+    "unit": "U.S. Dollars to One Euro",
     "source": "Board of Governors of the Federal Reserve System (US) via FRED, St. Louis Fed (public domain, citation requested)",
     "source_url": "https://fred.stlouisfed.org/series/DEXUSEU",
     "points": [
@@ -3980,7 +3980,7 @@
   {
    "id": "silly-18",
    "headline": "Close games happen less when the pound gets stronger",
-   "why_bogus": "The r is -0.6 on 27 points, a small sample. Searched against dozens of series, one was bound to fit by comparison luck.",
+   "why_bogus": "The r is -0.6 on 27 points, a small sample. It was the best fit found for this series among dozens of comparisons, and the football side barely moves (50% to 53%).",
    "category": "sports",
    "r": -0.621,
    "n": 27,
@@ -4102,7 +4102,7 @@
    },
    "y": {
     "label": "Dollars per pound",
-    "unit": "$ per pound",
+    "unit": "U.S. Dollars to One U.K. Pound Sterling",
     "source": "Board of Governors of the Federal Reserve System (US) via FRED, St. Louis Fed (public domain, citation requested)",
     "source_url": "https://fred.stlouisfed.org/series/DEXUSUK",
     "points": [
@@ -4220,7 +4220,7 @@
   {
    "id": "silly-19",
    "headline": "More rest for home teams, less US factory output",
-   "why_bogus": "Both series trend over the years, a shared trend. Scheduling rules are the hidden cause on the football side, and factories are unrelated.",
+   "why_bogus": "Home rest days slipped while factory output rose, so two opposite drifts give a strong negative r (shared trend). The factories have no say in the football schedule.",
    "category": "sports",
    "r": -0.652,
    "n": 27,
@@ -4342,7 +4342,7 @@
    },
    "y": {
     "label": "Industrial production",
-    "unit": "index",
+    "unit": "Index 2022=100",
     "source": "Board of Governors of the Federal Reserve System (US) via FRED, St. Louis Fed (public domain, citation requested)",
     "source_url": "https://fred.stlouisfed.org/series/INDPRO",
     "points": [
@@ -4577,8 +4577,8 @@
     ]
    },
    "y": {
-    "label": "Median weekly earnings",
-    "unit": "2025 $",
+    "label": "Median weekly earnings (1982-84 dollars)",
+    "unit": "1982-84 CPI Adjusted Dollars",
     "source": "U.S. Bureau of Labor Statistics via FRED, St. Louis Fed (public domain, citation requested)",
     "source_url": "https://fred.stlouisfed.org/series/LES1252881600Q",
     "points": [
@@ -4691,834 +4691,130 @@
   },
   {
    "id": "silly-21",
-   "headline": "As America grows, communication gets cheaper",
-   "why_bogus": "Population rose while communication prices fell across these years, so almost any such up-and-down pair shows a huge correlation (shared trend).",
+   "headline": "Bacon gets pricier right alongside cable and streaming TV",
+   "why_bogus": "Both are dollar prices that drift up over the years (shared trend), and this pair was picked as one of the best of about 3,000 compared.",
    "category": "random",
-   "r": -0.963,
+   "r": 0.961,
    "n": 27,
    "x": {
-    "label": "US population",
-    "unit": "thousands",
-    "source": "U.S. Bureau of Economic Analysis via FRED, St. Louis Fed (public domain, citation requested)",
-    "source_url": "https://fred.stlouisfed.org/series/POPTHM",
+    "label": "Bacon prices (per lb)",
+    "unit": "U.S. Dollars",
+    "source": "U.S. Bureau of Labor Statistics via FRED, St. Louis Fed (public domain, citation requested)",
+    "source_url": "https://fred.stlouisfed.org/series/APU0000704111",
     "points": [
      [
       1999,
-      279327.5833
+      2.5483
      ],
      [
       2000,
-      282398.4167
+      3.0306
      ],
      [
       2001,
-      285225.1667
+      3.2546
      ],
      [
       2002,
-      287954.5833
+      3.2362
      ],
      [
       2003,
-      290626.25
+      3.1979
      ],
      [
       2004,
-      293262.3333
+      3.3763
      ],
      [
       2005,
-      295992.9167
+      3.3921
      ],
      [
       2006,
-      298817.6667
+      3.4439
      ],
      [
       2007,
-      301696.1667
+      3.6563
      ],
      [
       2008,
-      304543.0833
+      3.6604
      ],
      [
       2009,
-      307240.0833
+      3.608
      ],
      [
       2010,
-      309838.8333
+      4.1052
      ],
      [
       2011,
-      312295.25
+      4.6285
      ],
      [
       2012,
-      314725.4167
+      4.5563
      ],
      [
       2013,
-      317099.0
+      5.2862
      ],
      [
       2014,
-      319600.4167
+      5.7762
      ],
      [
       2015,
-      322112.6667
+      5.4538
      ],
      [
       2016,
-      324609.3333
+      5.4208
      ],
      [
       2017,
-      326859.6667
+      5.7689
      ],
      [
       2018,
-      328794.5
+      5.4662
      ],
      [
       2019,
-      330512.5833
+      5.6125
      ],
      [
       2020,
-      331840.25
+      5.5822
      ],
      [
       2021,
-      332502.6667
+      6.6382
      ],
      [
       2022,
-      334350.0
+      7.3073
      ],
      [
       2023,
-      337086.75
+      6.6537
      ],
      [
       2024,
-      340095.3333
+      6.7763
      ],
      [
       2025,
-      341944.5
+      7.0196
      ]
     ]
    },
    "y": {
-    "label": "CPI: communication",
-    "unit": "index",
-    "source": "U.S. Bureau of Labor Statistics via FRED, St. Louis Fed (public domain, citation requested)",
-    "source_url": "https://fred.stlouisfed.org/series/CUUR0000SAE2",
-    "points": [
-     [
-      1999,
-      95.9833
-     ],
-     [
-      2000,
-      93.55
-     ],
-     [
-      2001,
-      93.3333
-     ],
-     [
-      2002,
-      92.2917
-     ],
-     [
-      2003,
-      89.7083
-     ],
-     [
-      2004,
-      86.6917
-     ],
-     [
-      2005,
-      84.7333
-     ],
-     [
-      2006,
-      84.1333
-     ],
-     [
-      2007,
-      83.3669
-     ],
-     [
-      2008,
-      84.185
-     ],
-     [
-      2009,
-      84.9541
-     ],
-     [
-      2010,
-      84.6805
-     ],
-     [
-      2011,
-      83.345
-     ],
-     [
-      2012,
-      83.0598
-     ],
-     [
-      2013,
-      82.6133
-     ],
-     [
-      2014,
-      82.0632
-     ],
-     [
-      2015,
-      80.2082
-     ],
-     [
-      2016,
-      79.2362
-     ],
-     [
-      2017,
-      75.004
-     ],
-     [
-      2018,
-      73.8616
-     ],
-     [
-      2019,
-      73.1827
-     ],
-     [
-      2020,
-      74.4907
-     ],
-     [
-      2021,
-      75.86
-     ],
-     [
-      2022,
-      75.4373
-     ],
-     [
-      2023,
-      75.0923
-     ],
-     [
-      2024,
-      74.2822
-     ],
-     [
-      2025,
-      73.0307
-     ]
-    ]
-   }
-  },
-  {
-   "id": "silly-22",
-   "headline": "Sporting-goods store jobs edge up as rental vacancies fall",
-   "why_bogus": "Store jobs drifted up while the rental vacancy rate drifted down, and two slow drifts in opposite directions give a strong negative r (shared trend). Stores and apartments have nothing to do with each other.",
-   "category": "random",
-   "r": -0.944,
-   "n": 27,
-   "x": {
-    "label": "Sporting goods, hobby, book store jobs",
-    "unit": "thousands",
-    "source": "U.S. Bureau of Labor Statistics via FRED, St. Louis Fed (public domain, citation requested)",
-    "source_url": "https://fred.stlouisfed.org/series/CES4244500001",
-    "points": [
-     [
-      1999,
-      3071.7583
-     ],
-     [
-      2000,
-      3080.3667
-     ],
-     [
-      2001,
-      3034.7583
-     ],
-     [
-      2002,
-      2959.5583
-     ],
-     [
-      2003,
-      2910.8583
-     ],
-     [
-      2004,
-      2890.775
-     ],
-     [
-      2005,
-      2886.1167
-     ],
-     [
-      2006,
-      2888.3417
-     ],
-     [
-      2007,
-      2910.0917
-     ],
-     [
-      2008,
-      2927.025
-     ],
-     [
-      2009,
-      2889.7167
-     ],
-     [
-      2010,
-      2866.0333
-     ],
-     [
-      2011,
-      2879.1
-     ],
-     [
-      2012,
-      2917.05
-     ],
-     [
-      2013,
-      2986.375
-     ],
-     [
-      2014,
-      3062.5083
-     ],
-     [
-      2015,
-      3122.8
-     ],
-     [
-      2016,
-      3151.7917
-     ],
-     [
-      2017,
-      3147.8167
-     ],
-     [
-      2018,
-      3134.1333
-     ],
-     [
-      2019,
-      3134.3167
-     ],
-     [
-      2020,
-      3161.75
-     ],
-     [
-      2021,
-      3172.6333
-     ],
-     [
-      2022,
-      3190.7583
-     ],
-     [
-      2023,
-      3224.8
-     ],
-     [
-      2024,
-      3228.2917
-     ],
-     [
-      2025,
-      3254.025
-     ]
-    ]
-   },
-   "y": {
-    "label": "Rental vacancy rate",
-    "unit": "%",
-    "source": "U.S. Census Bureau via FRED, St. Louis Fed (public domain, citation requested)",
-    "source_url": "https://fred.stlouisfed.org/series/RRVRUSQ156N",
-    "points": [
-     [
-      1999,
-      8.1
-     ],
-     [
-      2000,
-      7.975
-     ],
-     [
-      2001,
-      8.425
-     ],
-     [
-      2002,
-      8.95
-     ],
-     [
-      2003,
-      9.775
-     ],
-     [
-      2004,
-      10.175
-     ],
-     [
-      2005,
-      9.85
-     ],
-     [
-      2006,
-      9.7
-     ],
-     [
-      2007,
-      9.75
-     ],
-     [
-      2008,
-      10.025
-     ],
-     [
-      2009,
-      10.625
-     ],
-     [
-      2010,
-      10.225
-     ],
-     [
-      2011,
-      9.525
-     ],
-     [
-      2012,
-      8.675
-     ],
-     [
-      2013,
-      8.325
-     ],
-     [
-      2014,
-      7.55
-     ],
-     [
-      2015,
-      7.05
-     ],
-     [
-      2016,
-      6.85
-     ],
-     [
-      2017,
-      7.175
-     ],
-     [
-      2018,
-      6.875
-     ],
-     [
-      2019,
-      6.75
-     ],
-     [
-      2020,
-      6.3
-     ],
-     [
-      2021,
-      6.1
-     ],
-     [
-      2022,
-      5.8
-     ],
-     [
-      2023,
-      6.475
-     ],
-     [
-      2024,
-      6.75
-     ],
-     [
-      2025,
-      7.1
-     ]
-    ]
-   }
-  },
-  {
-   "id": "silly-23",
-   "headline": "Malt beverage prices and potato prices are best friends",
-   "why_bogus": "Prices of nearly everything drift up with inflation, so any two will move together. That is a hidden cause shared by both.",
-   "category": "random",
-   "r": 0.984,
-   "n": 25,
-   "x": {
-    "label": "Malt beverage prices",
-    "unit": "$ per 16 oz",
-    "source": "U.S. Bureau of Labor Statistics via FRED, St. Louis Fed (public domain, citation requested)",
-    "source_url": "https://fred.stlouisfed.org/series/APU0000720111",
-    "points": [
-     [
-      1999,
-      0.878
-     ],
-     [
-      2000,
-      0.9182
-     ],
-     [
-      2001,
-      0.9554
-     ],
-     [
-      2002,
-      0.9918
-     ],
-     [
-      2003,
-      1.0132
-     ],
-     [
-      2004,
-      1.0655
-     ],
-     [
-      2005,
-      1.0862
-     ],
-     [
-      2006,
-      1.1117
-     ],
-     [
-      2007,
-      1.1232
-     ],
-     [
-      2008,
-      1.1615
-     ],
-     [
-      2009,
-      1.206
-     ],
-     [
-      2010,
-      1.2326
-     ],
-     [
-      2011,
-      1.2448
-     ],
-     [
-      2012,
-      1.2528
-     ],
-     [
-      2013,
-      1.2804
-     ],
-     [
-      2014,
-      1.2826
-     ],
-     [
-      2015,
-      1.3162
-     ],
-     [
-      2016,
-      1.3538
-     ],
-     [
-      2017,
-      1.3872
-     ],
-     [
-      2018,
-      1.4133
-     ],
-     [
-      2019,
-      1.4367
-     ],
-     [
-      2021,
-      1.5273
-     ],
-     [
-      2022,
-      1.657
-     ],
-     [
-      2023,
-      1.7432
-     ],
-     [
-      2024,
-      1.7797
-     ]
-    ]
-   },
-   "y": {
-    "label": "Potato prices",
-    "unit": "$ per lb",
-    "source": "U.S. Bureau of Labor Statistics via FRED, St. Louis Fed (public domain, citation requested)",
-    "source_url": "https://fred.stlouisfed.org/series/APU0000712112",
-    "points": [
-     [
-      1999,
-      0.3942
-     ],
-     [
-      2000,
-      0.3798
-     ],
-     [
-      2001,
-      0.39
-     ],
-     [
-      2002,
-      0.4932
-     ],
-     [
-      2003,
-      0.4585
-     ],
-     [
-      2004,
-      0.4536
-     ],
-     [
-      2005,
-      0.4713
-     ],
-     [
-      2006,
-      0.5337
-     ],
-     [
-      2007,
-      0.5248
-     ],
-     [
-      2008,
-      0.6309
-     ],
-     [
-      2009,
-      0.6218
-     ],
-     [
-      2010,
-      0.577
-     ],
-     [
-      2011,
-      0.6769
-     ],
-     [
-      2012,
-      0.6592
-     ],
-     [
-      2013,
-      0.6676
-     ],
-     [
-      2014,
-      0.6739
-     ],
-     [
-      2015,
-      0.6496
-     ],
-     [
-      2016,
-      0.6813
-     ],
-     [
-      2017,
-      0.7237
-     ],
-     [
-      2018,
-      0.7397
-     ],
-     [
-      2019,
-      0.7673
-     ],
-     [
-      2021,
-      0.7801
-     ],
-     [
-      2022,
-      0.9063
-     ],
-     [
-      2023,
-      1.0046
-     ],
-     [
-      2024,
-      0.982
-     ]
-    ]
-   }
-  },
-  {
-   "id": "silly-24",
-   "headline": "Consumer debt and concert ticket prices rise as one",
-   "why_bogus": "Debt and ticket prices both climb with inflation and growth over the years, a shared trend. Neither pays the other's bills.",
-   "category": "random",
-   "r": 0.996,
-   "n": 27,
-   "x": {
-    "label": "Consumer credit outstanding",
-    "unit": "billions of $",
-    "source": "Board of Governors of the Federal Reserve System (US) via FRED, St. Louis Fed (public domain, citation requested)",
-    "source_url": "https://fred.stlouisfed.org/series/TOTALSL",
-    "points": [
-     [
-      1999,
-      1484079.0433
-     ],
-     [
-      2000,
-      1622135.0908
-     ],
-     [
-      2001,
-      1796603.1108
-     ],
-     [
-      2002,
-      1926797.7392
-     ],
-     [
-      2003,
-      2033965.1042
-     ],
-     [
-      2004,
-      2137353.0575
-     ],
-     [
-      2005,
-      2249076.4583
-     ],
-     [
-      2006,
-      2408451.7217
-     ],
-     [
-      2007,
-      2531514.7925
-     ],
-     [
-      2008,
-      2651443.4692
-     ],
-     [
-      2009,
-      2595452.7242
-     ],
-     [
-      2010,
-      2537893.6725
-     ],
-     [
-      2011,
-      2702325.6883
-     ],
-     [
-      2012,
-      2837538.1708
-     ],
-     [
-      2013,
-      3010910.9575
-     ],
-     [
-      2014,
-      3215554.79
-     ],
-     [
-      2015,
-      3419298.1025
-     ],
-     [
-      2016,
-      3533182.6875
-     ],
-     [
-      2017,
-      3739975.4608
-     ],
-     [
-      2018,
-      3923458.1117
-     ],
-     [
-      2019,
-      4106765.7725
-     ],
-     [
-      2020,
-      4133476.2992
-     ],
-     [
-      2021,
-      4341589.8433
-     ],
-     [
-      2022,
-      4703495.445
-     ],
-     [
-      2023,
-      4939663.995
-     ],
-     [
-      2024,
-      5028734.9067
-     ],
-     [
-      2025,
-      5042798.8825
-     ]
-    ]
-   },
-   "y": {
-    "label": "CPI: admission to movies, theaters, concerts",
-    "unit": "index",
+    "label": "CPI: cable, satellite and streaming TV",
+    "unit": "Index Dec 1983=100",
     "source": "U.S. Bureau of Labor Statistics via FRED, St. Louis Fed (public domain, citation requested)",
     "source_url": "https://fred.stlouisfed.org/series/CUUR0000SERA02",
     "points": [
@@ -5634,15 +4930,1583 @@
    }
   },
   {
-   "id": "silly-25",
-   "headline": "Pricier tomatoes, more miles driven",
-   "why_bogus": "Tomato prices and total driving both trend upward across these years (shared trend). With about 3,000 pairs searched, this one made the list by comparison luck alone.",
+   "id": "silly-22",
+   "headline": "Strawberry pints and new houses: pricier together",
+   "why_bogus": "Both are measured in nominal dollars that rise with inflation (shared trend). It was one of the strongest of 3,068 pairs searched, and there are only 23 years (small sample).",
    "category": "random",
-   "r": 0.922,
+   "r": 0.938,
+   "n": 23,
+   "x": {
+    "label": "Strawberry prices (per 12 oz pint)",
+    "unit": "U.S. Dollars",
+    "source": "U.S. Bureau of Labor Statistics via FRED, St. Louis Fed (public domain, citation requested)",
+    "source_url": "https://fred.stlouisfed.org/series/APU0000711415",
+    "points": [
+     [
+      2001,
+      1.8657
+     ],
+     [
+      2002,
+      1.857
+     ],
+     [
+      2004,
+      2.2327
+     ],
+     [
+      2005,
+      2.111
+     ],
+     [
+      2006,
+      2.0416
+     ],
+     [
+      2007,
+      2.2025
+     ],
+     [
+      2008,
+      2.2877
+     ],
+     [
+      2009,
+      2.098
+     ],
+     [
+      2010,
+      2.1855
+     ],
+     [
+      2011,
+      2.0753
+     ],
+     [
+      2012,
+      1.9925
+     ],
+     [
+      2013,
+      2.0236
+     ],
+     [
+      2014,
+      2.2887
+     ],
+     [
+      2015,
+      2.2157
+     ],
+     [
+      2016,
+      2.4352
+     ],
+     [
+      2017,
+      2.3393
+     ],
+     [
+      2018,
+      2.3438
+     ],
+     [
+      2019,
+      2.462
+     ],
+     [
+      2020,
+      2.4945
+     ],
+     [
+      2021,
+      2.6651
+     ],
+     [
+      2022,
+      2.8781
+     ],
+     [
+      2023,
+      2.8467
+     ],
+     [
+      2024,
+      2.7212
+     ]
+    ]
+   },
+   "y": {
+    "label": "Median new house price",
+    "unit": "Dollars",
+    "source": "U.S. Census Bureau via FRED, St. Louis Fed (public domain, citation requested)",
+    "source_url": "https://fred.stlouisfed.org/series/MSPUS",
+    "points": [
+     [
+      2001,
+      173100.0
+     ],
+     [
+      2002,
+      186025.0
+     ],
+     [
+      2004,
+      218150.0
+     ],
+     [
+      2005,
+      236550.0
+     ],
+     [
+      2006,
+      243750.0
+     ],
+     [
+      2007,
+      244950.0
+     ],
+     [
+      2008,
+      229550.0
+     ],
+     [
+      2009,
+      215650.0
+     ],
+     [
+      2010,
+      222700.0
+     ],
+     [
+      2011,
+      224900.0
+     ],
+     [
+      2012,
+      244400.0
+     ],
+     [
+      2013,
+      266225.0
+     ],
+     [
+      2014,
+      285775.0
+     ],
+     [
+      2015,
+      294150.0
+     ],
+     [
+      2016,
+      305125.0
+     ],
+     [
+      2017,
+      322425.0
+     ],
+     [
+      2018,
+      325275.0
+     ],
+     [
+      2019,
+      320250.0
+     ],
+     [
+      2020,
+      328150.0
+     ],
+     [
+      2021,
+      383000.0
+     ],
+     [
+      2022,
+      432950.0
+     ],
+     [
+      2023,
+      426525.0
+     ],
+     [
+      2024,
+      418975.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "silly-23",
+   "headline": "More food-factory jobs, fatter household incomes",
+   "why_bogus": "Both series climbed across 1999-2025 (shared trend). The pair was picked from 3,068 compared (many comparisons).",
+   "category": "random",
+   "r": 0.929,
+   "n": 27,
+   "x": {
+    "label": "Food manufacturing jobs",
+    "unit": "Thousands of Persons",
+    "source": "U.S. Bureau of Labor Statistics via FRED, St. Louis Fed (public domain, citation requested)",
+    "source_url": "https://fred.stlouisfed.org/series/CES3231100001",
+    "points": [
+     [
+      1999,
+      1550.3917
+     ],
+     [
+      2000,
+      1553.4
+     ],
+     [
+      2001,
+      1550.3917
+     ],
+     [
+      2002,
+      1524.9333
+     ],
+     [
+      2003,
+      1517.4083
+     ],
+     [
+      2004,
+      1494.05
+     ],
+     [
+      2005,
+      1477.6083
+     ],
+     [
+      2006,
+      1479.4333
+     ],
+     [
+      2007,
+      1483.7333
+     ],
+     [
+      2008,
+      1480.3
+     ],
+     [
+      2009,
+      1456.825
+     ],
+     [
+      2010,
+      1450.8833
+     ],
+     [
+      2011,
+      1458.9167
+     ],
+     [
+      2012,
+      1469.2083
+     ],
+     [
+      2013,
+      1473.7167
+     ],
+     [
+      2014,
+      1484.5417
+     ],
+     [
+      2015,
+      1511.9833
+     ],
+     [
+      2016,
+      1556.9667
+     ],
+     [
+      2017,
+      1597.9167
+     ],
+     [
+      2018,
+      1620.9083
+     ],
+     [
+      2019,
+      1645.0583
+     ],
+     [
+      2020,
+      1615.1
+     ],
+     [
+      2021,
+      1637.7833
+     ],
+     [
+      2022,
+      1697.375
+     ],
+     [
+      2023,
+      1734.225
+     ],
+     [
+      2024,
+      1771.4167
+     ],
+     [
+      2025,
+      1782.9
+     ]
+    ]
+   },
+   "y": {
+    "label": "Median household income",
+    "unit": "2025 C-CPI-U Dollars",
+    "source": "U.S. Census Bureau via FRED, St. Louis Fed (public domain, citation requested)",
+    "source_url": "https://fred.stlouisfed.org/series/MEHOINUSA672N",
+    "points": [
+     [
+      1999,
+      73760.0
+     ],
+     [
+      2000,
+      73560.0
+     ],
+     [
+      2001,
+      72350.0
+     ],
+     [
+      2002,
+      71770.0
+     ],
+     [
+      2003,
+      71810.0
+     ],
+     [
+      2004,
+      71700.0
+     ],
+     [
+      2005,
+      72810.0
+     ],
+     [
+      2006,
+      73620.0
+     ],
+     [
+      2007,
+      74810.0
+     ],
+     [
+      2008,
+      72260.0
+     ],
+     [
+      2009,
+      71790.0
+     ],
+     [
+      2010,
+      70110.0
+     ],
+     [
+      2011,
+      69070.0
+     ],
+     [
+      2012,
+      69070.0
+     ],
+     [
+      2013,
+      71670.0
+     ],
+     [
+      2014,
+      70760.0
+     ],
+     [
+      2015,
+      74590.0
+     ],
+     [
+      2016,
+      77230.0
+     ],
+     [
+      2017,
+      78600.0
+     ],
+     [
+      2018,
+      79620.0
+     ],
+     [
+      2019,
+      85320.0
+     ],
+     [
+      2020,
+      83590.0
+     ],
+     [
+      2021,
+      83270.0
+     ],
+     [
+      2022,
+      81460.0
+     ],
+     [
+      2023,
+      84730.0
+     ],
+     [
+      2024,
+      85210.0
+     ],
+     [
+      2025,
+      87460.0
+     ]
+    ]
+   }
+  },
+  {
+   "id": "silly-24",
+   "headline": "Grocery-store jobs creep up as empty rentals dwindle",
+   "why_bogus": "Food and beverage store jobs drifted up while the rental vacancy rate drifted down, so the opposite slopes give a strong negative r (shared trend). Groceries and apartments are not connected here.",
+   "category": "random",
+   "r": -0.944,
+   "n": 27,
+   "x": {
+    "label": "Food and beverage store jobs",
+    "unit": "Thousands of Persons",
+    "source": "U.S. Bureau of Labor Statistics via FRED, St. Louis Fed (public domain, citation requested)",
+    "source_url": "https://fred.stlouisfed.org/series/CES4244500001",
+    "points": [
+     [
+      1999,
+      3071.7583
+     ],
+     [
+      2000,
+      3080.3667
+     ],
+     [
+      2001,
+      3034.7583
+     ],
+     [
+      2002,
+      2959.5583
+     ],
+     [
+      2003,
+      2910.8583
+     ],
+     [
+      2004,
+      2890.775
+     ],
+     [
+      2005,
+      2886.1167
+     ],
+     [
+      2006,
+      2888.3417
+     ],
+     [
+      2007,
+      2910.0917
+     ],
+     [
+      2008,
+      2927.025
+     ],
+     [
+      2009,
+      2889.7167
+     ],
+     [
+      2010,
+      2866.0333
+     ],
+     [
+      2011,
+      2879.1
+     ],
+     [
+      2012,
+      2917.05
+     ],
+     [
+      2013,
+      2986.375
+     ],
+     [
+      2014,
+      3062.5083
+     ],
+     [
+      2015,
+      3122.8
+     ],
+     [
+      2016,
+      3151.7917
+     ],
+     [
+      2017,
+      3147.8167
+     ],
+     [
+      2018,
+      3134.1333
+     ],
+     [
+      2019,
+      3134.3167
+     ],
+     [
+      2020,
+      3161.75
+     ],
+     [
+      2021,
+      3172.6333
+     ],
+     [
+      2022,
+      3190.7583
+     ],
+     [
+      2023,
+      3224.8
+     ],
+     [
+      2024,
+      3228.2917
+     ],
+     [
+      2025,
+      3254.025
+     ]
+    ]
+   },
+   "y": {
+    "label": "Rental vacancy rate",
+    "unit": "Percent",
+    "source": "U.S. Census Bureau via FRED, St. Louis Fed (public domain, citation requested)",
+    "source_url": "https://fred.stlouisfed.org/series/RRVRUSQ156N",
+    "points": [
+     [
+      1999,
+      8.1
+     ],
+     [
+      2000,
+      7.975
+     ],
+     [
+      2001,
+      8.425
+     ],
+     [
+      2002,
+      8.95
+     ],
+     [
+      2003,
+      9.775
+     ],
+     [
+      2004,
+      10.175
+     ],
+     [
+      2005,
+      9.85
+     ],
+     [
+      2006,
+      9.7
+     ],
+     [
+      2007,
+      9.75
+     ],
+     [
+      2008,
+      10.025
+     ],
+     [
+      2009,
+      10.625
+     ],
+     [
+      2010,
+      10.225
+     ],
+     [
+      2011,
+      9.525
+     ],
+     [
+      2012,
+      8.675
+     ],
+     [
+      2013,
+      8.325
+     ],
+     [
+      2014,
+      7.55
+     ],
+     [
+      2015,
+      7.05
+     ],
+     [
+      2016,
+      6.85
+     ],
+     [
+      2017,
+      7.175
+     ],
+     [
+      2018,
+      6.875
+     ],
+     [
+      2019,
+      6.75
+     ],
+     [
+      2020,
+      6.3
+     ],
+     [
+      2021,
+      6.1
+     ],
+     [
+      2022,
+      5.8
+     ],
+     [
+      2023,
+      6.475
+     ],
+     [
+      2024,
+      6.75
+     ],
+     [
+      2025,
+      7.1
+     ]
+    ]
+   }
+  },
+  {
+   "id": "silly-25",
+   "headline": "Sporting-goods sales and dairy prices rise as one",
+   "why_bogus": "Store sales and dairy prices are both in nominal dollars, so both climb with inflation (shared trend). Picked as one of the best fits among 3,068 pairs (many comparisons).",
+   "category": "random",
+   "r": 0.935,
+   "n": 27,
+   "x": {
+    "label": "Sporting goods, hobby, book store sales",
+    "unit": "Millions of Dollars",
+    "source": "U.S. Census Bureau via FRED, St. Louis Fed (public domain, citation requested)",
+    "source_url": "https://fred.stlouisfed.org/series/RSSGHBMS",
+    "points": [
+     [
+      1999,
+      5064.75
+     ],
+     [
+      2000,
+      5361.25
+     ],
+     [
+      2001,
+      5451.75
+     ],
+     [
+      2002,
+      5502.25
+     ],
+     [
+      2003,
+      5583.6667
+     ],
+     [
+      2004,
+      5812.3333
+     ],
+     [
+      2005,
+      5980.0833
+     ],
+     [
+      2006,
+      6278.5833
+     ],
+     [
+      2007,
+      6470.75
+     ],
+     [
+      2008,
+      6447.9167
+     ],
+     [
+      2009,
+      6218.25
+     ],
+     [
+      2010,
+      6252.9167
+     ],
+     [
+      2011,
+      6289.0
+     ],
+     [
+      2012,
+      6464.0
+     ],
+     [
+      2013,
+      6594.75
+     ],
+     [
+      2014,
+      6656.6667
+     ],
+     [
+      2015,
+      6832.25
+     ],
+     [
+      2016,
+      6909.0833
+     ],
+     [
+      2017,
+      6736.0
+     ],
+     [
+      2018,
+      6360.0833
+     ],
+     [
+      2019,
+      6214.5
+     ],
+     [
+      2020,
+      6437.8333
+     ],
+     [
+      2021,
+      7897.3333
+     ],
+     [
+      2022,
+      7849.5
+     ],
+     [
+      2023,
+      7702.5833
+     ],
+     [
+      2024,
+      7720.9167
+     ],
+     [
+      2025,
+      7911.5
+     ]
+    ]
+   },
+   "y": {
+    "label": "CPI: dairy products",
+    "unit": "Index 1982-1984=100",
+    "source": "U.S. Bureau of Labor Statistics via FRED, St. Louis Fed (public domain, citation requested)",
+    "source_url": "https://fred.stlouisfed.org/series/CUUR0000SEFJ",
+    "points": [
+     [
+      1999,
+      159.5917
+     ],
+     [
+      2000,
+      160.6667
+     ],
+     [
+      2001,
+      167.0667
+     ],
+     [
+      2002,
+      168.0917
+     ],
+     [
+      2003,
+      167.8583
+     ],
+     [
+      2004,
+      180.2
+     ],
+     [
+      2005,
+      182.3833
+     ],
+     [
+      2006,
+      181.3583
+     ],
+     [
+      2007,
+      194.7695
+     ],
+     [
+      2008,
+      210.396
+     ],
+     [
+      2009,
+      197.0125
+     ],
+     [
+      2010,
+      199.2447
+     ],
+     [
+      2011,
+      212.745
+     ],
+     [
+      2012,
+      217.27
+     ],
+     [
+      2013,
+      217.5543
+     ],
+     [
+      2014,
+      225.3097
+     ],
+     [
+      2015,
+      222.4178
+     ],
+     [
+      2016,
+      217.3061
+     ],
+     [
+      2017,
+      217.4547
+     ],
+     [
+      2018,
+      216.4617
+     ],
+     [
+      2019,
+      218.6934
+     ],
+     [
+      2020,
+      228.3218
+     ],
+     [
+      2021,
+      231.4223
+     ],
+     [
+      2022,
+      259.1843
+     ],
+     [
+      2023,
+      269.5278
+     ],
+     [
+      2024,
+      268.8755
+     ],
+     [
+      2025,
+      270.899
+     ]
+    ]
+   }
+  },
+  {
+   "id": "silly-26",
+   "headline": "Pricier navel oranges, more airline passenger miles",
+   "why_bogus": "Only 17 years overlap (small sample) and both lines climb. A pair like this turns up easily when 3,068 pairs are searched (many comparisons).",
+   "category": "random",
+   "r": 0.886,
+   "n": 17,
+   "x": {
+    "label": "Navel orange prices (per lb)",
+    "unit": "U.S. Dollars",
+    "source": "U.S. Bureau of Labor Statistics via FRED, St. Louis Fed (public domain, citation requested)",
+    "source_url": "https://fred.stlouisfed.org/series/APU0000711311",
+    "points": [
+     [
+      2006,
+      1.0872
+     ],
+     [
+      2007,
+      1.2845
+     ],
+     [
+      2008,
+      1.1163
+     ],
+     [
+      2009,
+      1.0504
+     ],
+     [
+      2010,
+      1.0617
+     ],
+     [
+      2011,
+      1.0958
+     ],
+     [
+      2012,
+      1.0532
+     ],
+     [
+      2013,
+      1.1507
+     ],
+     [
+      2014,
+      1.3189
+     ],
+     [
+      2015,
+      1.3044
+     ],
+     [
+      2016,
+      1.2459
+     ],
+     [
+      2017,
+      1.3408
+     ],
+     [
+      2018,
+      1.4128
+     ],
+     [
+      2019,
+      1.3667
+     ],
+     [
+      2022,
+      1.572
+     ],
+     [
+      2023,
+      1.5798
+     ],
+     [
+      2024,
+      1.6155
+     ]
+    ]
+   },
+   "y": {
+    "label": "Air travel, passenger miles",
+    "unit": "Thousands",
+    "source": "U.S. Bureau of Transportation Statistics via FRED, St. Louis Fed (public domain, citation requested)",
+    "source_url": "https://fred.stlouisfed.org/series/AIRRPMTSI",
+    "points": [
+     [
+      2006,
+      67509960.8333
+     ],
+     [
+      2007,
+      70168799.5833
+     ],
+     [
+      2008,
+      68648575.1667
+     ],
+     [
+      2009,
+      64999737.0
+     ],
+     [
+      2010,
+      67422319.0
+     ],
+     [
+      2011,
+      68826308.4167
+     ],
+     [
+      2012,
+      69394535.5833
+     ],
+     [
+      2013,
+      70666650.3333
+     ],
+     [
+      2014,
+      72473102.0833
+     ],
+     [
+      2015,
+      75732940.0833
+     ],
+     [
+      2016,
+      78270041.1667
+     ],
+     [
+      2017,
+      80825372.1667
+     ],
+     [
+      2018,
+      84750038.5833
+     ],
+     [
+      2019,
+      88417187.0833
+     ],
+     [
+      2022,
+      79418247.0
+     ],
+     [
+      2023,
+      90276354.4167
+     ],
+     [
+      2024,
+      94511671.0833
+     ]
+    ]
+   }
+  },
+  {
+   "id": "silly-27",
+   "headline": "Arts and recreation jobs follow total miles driven",
+   "why_bogus": "Both series trend upward over the period (shared trend), which is enough to give a high r with no link between them.",
+   "category": "random",
+   "r": 0.931,
+   "n": 27,
+   "x": {
+    "label": "Arts, entertainment and recreation jobs",
+    "unit": "Thousands of Persons",
+    "source": "U.S. Bureau of Labor Statistics via FRED, St. Louis Fed (public domain, citation requested)",
+    "source_url": "https://fred.stlouisfed.org/series/CES7071000001",
+    "points": [
+     [
+      1999,
+      1708.05
+     ],
+     [
+      2000,
+      1785.875
+     ],
+     [
+      2001,
+      1823.9167
+     ],
+     [
+      2002,
+      1783.3833
+     ],
+     [
+      2003,
+      1814.0167
+     ],
+     [
+      2004,
+      1847.0833
+     ],
+     [
+      2005,
+      1890.65
+     ],
+     [
+      2006,
+      1928.3333
+     ],
+     [
+      2007,
+      1971.225
+     ],
+     [
+      2008,
+      1972.2417
+     ],
+     [
+      2009,
+      1915.1083
+     ],
+     [
+      2010,
+      1908.5083
+     ],
+     [
+      2011,
+      1917.8417
+     ],
+     [
+      2012,
+      1969.825
+     ],
+     [
+      2013,
+      2029.2667
+     ],
+     [
+      2014,
+      2100.7
+     ],
+     [
+      2015,
+      2164.1417
+     ],
+     [
+      2016,
+      2250.1417
+     ],
+     [
+      2017,
+      2333.6917
+     ],
+     [
+      2018,
+      2383.7167
+     ],
+     [
+      2019,
+      2440.5917
+     ],
+     [
+      2020,
+      1772.8083
+     ],
+     [
+      2021,
+      1979.2
+     ],
+     [
+      2022,
+      2313.35
+     ],
+     [
+      2023,
+      2506.6333
+     ],
+     [
+      2024,
+      2618.6167
+     ],
+     [
+      2025,
+      2680.05
+     ]
+    ]
+   },
+   "y": {
+    "label": "Miles of vehicle travel",
+    "unit": "Millions of Miles",
+    "source": "U.S. Federal Highway Administration via FRED, St. Louis Fed (public domain, citation requested)",
+    "source_url": "https://fred.stlouisfed.org/series/TRFVOLUSM227NFWA",
+    "points": [
+     [
+      1999,
+      223288.1667
+     ],
+     [
+      2000,
+      228910.5
+     ],
+     [
+      2001,
+      232967.5
+     ],
+     [
+      2002,
+      237959.0833
+     ],
+     [
+      2003,
+      240851.75
+     ],
+     [
+      2004,
+      247065.75
+     ],
+     [
+      2005,
+      249119.0
+     ],
+     [
+      2006,
+      251176.3333
+     ],
+     [
+      2007,
+      252485.0833
+     ],
+     [
+      2008,
+      247792.3333
+     ],
+     [
+      2009,
+      246396.9167
+     ],
+     [
+      2010,
+      247272.1667
+     ],
+     [
+      2011,
+      245866.8333
+     ],
+     [
+      2012,
+      247380.5833
+     ],
+     [
+      2013,
+      249023.4167
+     ],
+     [
+      2014,
+      252138.0
+     ],
+     [
+      2015,
+      257947.6667
+     ],
+     [
+      2016,
+      264533.9167
+     ],
+     [
+      2017,
+      267695.5
+     ],
+     [
+      2018,
+      270027.0833
+     ],
+     [
+      2019,
+      271814.25
+     ],
+     [
+      2020,
+      241968.4167
+     ],
+     [
+      2021,
+      261674.0
+     ],
+     [
+      2022,
+      266349.25
+     ],
+     [
+      2023,
+      270568.0
+     ],
+     [
+      2024,
+      274502.5833
+     ],
+     [
+      2025,
+      276995.8333
+     ]
+    ]
+   }
+  },
+  {
+   "id": "silly-28",
+   "headline": "Bananas and household electricity get pricier together",
+   "why_bogus": "Two dollar prices that rise with inflation will correlate (shared trend). It stands out only because it was picked from thousands of pairs (many comparisons).",
+   "category": "random",
+   "r": 0.888,
+   "n": 27,
+   "x": {
+    "label": "Banana prices (per lb)",
+    "unit": "U.S. Dollars",
+    "source": "U.S. Bureau of Labor Statistics via FRED, St. Louis Fed (public domain, citation requested)",
+    "source_url": "https://fred.stlouisfed.org/series/APU0000711211",
+    "points": [
+     [
+      1999,
+      0.4908
+     ],
+     [
+      2000,
+      0.501
+     ],
+     [
+      2001,
+      0.5067
+     ],
+     [
+      2002,
+      0.5075
+     ],
+     [
+      2003,
+      0.5087
+     ],
+     [
+      2004,
+      0.4952
+     ],
+     [
+      2005,
+      0.4922
+     ],
+     [
+      2006,
+      0.5003
+     ],
+     [
+      2007,
+      0.5102
+     ],
+     [
+      2008,
+      0.6093
+     ],
+     [
+      2009,
+      0.6112
+     ],
+     [
+      2010,
+      0.5797
+     ],
+     [
+      2011,
+      0.6102
+     ],
+     [
+      2012,
+      0.6021
+     ],
+     [
+      2013,
+      0.5996
+     ],
+     [
+      2014,
+      0.5981
+     ],
+     [
+      2015,
+      0.5827
+     ],
+     [
+      2016,
+      0.573
+     ],
+     [
+      2017,
+      0.5626
+     ],
+     [
+      2018,
+      0.5738
+     ],
+     [
+      2019,
+      0.5736
+     ],
+     [
+      2020,
+      0.5779
+     ],
+     [
+      2021,
+      0.6001
+     ],
+     [
+      2022,
+      0.6365
+     ],
+     [
+      2023,
+      0.6304
+     ],
+     [
+      2024,
+      0.6202
+     ],
+     [
+      2025,
+      0.6475
+     ]
+    ]
+   },
+   "y": {
+    "label": "Electricity price (per kWh)",
+    "unit": "U.S. Dollars",
+    "source": "U.S. Bureau of Labor Statistics via FRED, St. Louis Fed (public domain, citation requested)",
+    "source_url": "https://fred.stlouisfed.org/series/APU000072610",
+    "points": [
+     [
+      1999,
+      0.0863
+     ],
+     [
+      2000,
+      0.0872
+     ],
+     [
+      2001,
+      0.0923
+     ],
+     [
+      2002,
+      0.0911
+     ],
+     [
+      2003,
+      0.0928
+     ],
+     [
+      2004,
+      0.0943
+     ],
+     [
+      2005,
+      0.1
+     ],
+     [
+      2006,
+      0.1123
+     ],
+     [
+      2007,
+      0.1167
+     ],
+     [
+      2008,
+      0.1233
+     ],
+     [
+      2009,
+      0.1272
+     ],
+     [
+      2010,
+      0.1277
+     ],
+     [
+      2011,
+      0.1298
+     ],
+     [
+      2012,
+      0.1296
+     ],
+     [
+      2013,
+      0.1322
+     ],
+     [
+      2014,
+      0.1371
+     ],
+     [
+      2015,
+      0.1381
+     ],
+     [
+      2016,
+      0.1352
+     ],
+     [
+      2017,
+      0.1378
+     ],
+     [
+      2018,
+      0.1363
+     ],
+     [
+      2019,
+      0.1363
+     ],
+     [
+      2020,
+      0.1353
+     ],
+     [
+      2021,
+      0.1407
+     ],
+     [
+      2022,
+      0.1585
+     ],
+     [
+      2023,
+      0.1682
+     ],
+     [
+      2024,
+      0.1757
+     ],
+     [
+      2025,
+      0.1852
+     ]
+    ]
+   }
+  },
+  {
+   "id": "silly-29",
+   "headline": "Tomatoes get pricier while communication gets cheaper",
+   "why_bogus": "One line trends up and the other down, which always gives a strong negative r (shared trend). It was one of the best fits in a search of 3,068 pairs (many comparisons).",
+   "category": "random",
+   "r": -0.923,
    "n": 26,
    "x": {
-    "label": "Tomato prices",
-    "unit": "$ per lb",
+    "label": "Tomato prices (per lb)",
+    "unit": "U.S. Dollars",
     "source": "U.S. Bureau of Labor Statistics via FRED, St. Louis Fed (public domain, citation requested)",
     "source_url": "https://fred.stlouisfed.org/series/APU0000712311",
     "points": [
@@ -5753,1170 +6617,314 @@
     ]
    },
    "y": {
-    "label": "Miles of vehicle travel",
-    "unit": "millions of miles",
-    "source": "U.S. Federal Highway Administration via FRED, St. Louis Fed (public domain, citation requested)",
-    "source_url": "https://fred.stlouisfed.org/series/TRFVOLUSM227NFWA",
+    "label": "CPI: communication",
+    "unit": "Index Dec 1997=100",
+    "source": "U.S. Bureau of Labor Statistics via FRED, St. Louis Fed (public domain, citation requested)",
+    "source_url": "https://fred.stlouisfed.org/series/CUUR0000SAE2",
     "points": [
      [
       1999,
-      223288.1667
+      95.9833
      ],
      [
       2000,
-      228910.5
+      93.55
      ],
      [
       2001,
-      232967.5
+      93.3333
      ],
      [
       2002,
-      237959.0833
+      92.2917
      ],
      [
       2003,
-      240851.75
+      89.7083
      ],
      [
       2004,
-      247065.75
+      86.6917
      ],
      [
       2005,
-      249119.0
+      84.7333
      ],
      [
       2006,
-      251176.3333
+      84.1333
      ],
      [
       2007,
-      252485.0833
+      83.3669
      ],
      [
       2008,
-      247792.3333
+      84.185
      ],
      [
       2009,
-      246396.9167
+      84.9541
      ],
      [
       2010,
-      247272.1667
+      84.6805
      ],
      [
       2011,
-      245866.8333
+      83.345
      ],
      [
       2012,
-      247380.5833
+      83.0598
      ],
      [
       2013,
-      249023.4167
+      82.6133
      ],
      [
       2014,
-      252138.0
+      82.0632
      ],
      [
       2015,
-      257947.6667
+      80.2082
      ],
      [
       2016,
-      264533.9167
+      79.2362
      ],
      [
       2017,
-      267695.5
+      75.004
      ],
      [
       2018,
-      270027.0833
+      73.8616
      ],
      [
       2019,
-      271814.25
+      73.1827
      ],
      [
       2021,
-      261674.0
+      75.86
      ],
      [
       2022,
-      266349.25
+      75.4373
      ],
      [
       2023,
-      270568.0
+      75.0923
      ],
      [
       2024,
-      274502.5833
+      74.2822
      ],
      [
       2025,
-      276995.8333
-     ]
-    ]
-   }
-  },
-  {
-   "id": "silly-26",
-   "headline": "New house prices and orange prices: a love story",
-   "why_bogus": "Only 17 aligned years, a small sample, and both go up with inflation. Nobody builds houses because of oranges.",
-   "category": "random",
-   "r": 0.955,
-   "n": 17,
-   "x": {
-    "label": "Median new house price",
-    "unit": "$",
-    "source": "U.S. Census Bureau via FRED, St. Louis Fed (public domain, citation requested)",
-    "source_url": "https://fred.stlouisfed.org/series/MSPUS",
-    "points": [
-     [
-      2006,
-      243750.0
-     ],
-     [
-      2007,
-      244950.0
-     ],
-     [
-      2008,
-      229550.0
-     ],
-     [
-      2009,
-      215650.0
-     ],
-     [
-      2010,
-      222700.0
-     ],
-     [
-      2011,
-      224900.0
-     ],
-     [
-      2012,
-      244400.0
-     ],
-     [
-      2013,
-      266225.0
-     ],
-     [
-      2014,
-      285775.0
-     ],
-     [
-      2015,
-      294150.0
-     ],
-     [
-      2016,
-      305125.0
-     ],
-     [
-      2017,
-      322425.0
-     ],
-     [
-      2018,
-      325275.0
-     ],
-     [
-      2019,
-      320250.0
-     ],
-     [
-      2022,
-      432950.0
-     ],
-     [
-      2023,
-      426525.0
-     ],
-     [
-      2024,
-      418975.0
-     ]
-    ]
-   },
-   "y": {
-    "label": "Orange prices",
-    "unit": "$ per lb",
-    "source": "U.S. Bureau of Labor Statistics via FRED, St. Louis Fed (public domain, citation requested)",
-    "source_url": "https://fred.stlouisfed.org/series/APU0000711311",
-    "points": [
-     [
-      2006,
-      1.0872
-     ],
-     [
-      2007,
-      1.2845
-     ],
-     [
-      2008,
-      1.1163
-     ],
-     [
-      2009,
-      1.0504
-     ],
-     [
-      2010,
-      1.0617
-     ],
-     [
-      2011,
-      1.0958
-     ],
-     [
-      2012,
-      1.0532
-     ],
-     [
-      2013,
-      1.1507
-     ],
-     [
-      2014,
-      1.3189
-     ],
-     [
-      2015,
-      1.3044
-     ],
-     [
-      2016,
-      1.2459
-     ],
-     [
-      2017,
-      1.3408
-     ],
-     [
-      2018,
-      1.4128
-     ],
-     [
-      2019,
-      1.3667
-     ],
-     [
-      2022,
-      1.572
-     ],
-     [
-      2023,
-      1.5798
-     ],
-     [
-      2024,
-      1.6155
-     ]
-    ]
-   }
-  },
-  {
-   "id": "silly-27",
-   "headline": "Higher hourly pay, pricier pet services",
-   "why_bogus": "Wages and pet-service prices both rise with inflation (shared trend), and 19 years is a small sample. Wages feeding prices is a plausible hidden cause shared with every other price.",
-   "category": "random",
-   "r": 0.997,
-   "n": 19,
-   "x": {
-    "label": "Average hourly earnings",
-    "unit": "$ per hour",
-    "source": "U.S. Bureau of Labor Statistics via FRED, St. Louis Fed (public domain, citation requested)",
-    "source_url": "https://fred.stlouisfed.org/series/CES0500000003",
-    "points": [
-     [
-      2007,
-      20.9075
-     ],
-     [
-      2008,
-      21.5658
-     ],
-     [
-      2009,
-      22.1708
-     ],
-     [
-      2010,
-      22.5792
-     ],
-     [
-      2011,
-      23.03
-     ],
-     [
-      2012,
-      23.4675
-     ],
-     [
-      2013,
-      23.9608
-     ],
-     [
-      2014,
-      24.46
-     ],
-     [
-      2015,
-      25.0108
-     ],
-     [
-      2016,
-      25.6525
-     ],
-     [
-      2017,
-      26.3092
-     ],
-     [
-      2018,
-      27.1025
-     ],
-     [
-      2019,
-      27.9983
-     ],
-     [
-      2020,
-      29.36
-     ],
-     [
-      2021,
-      30.6133
-     ],
-     [
-      2022,
-      32.2583
-     ],
-     [
-      2023,
-      33.6958
-     ],
-     [
-      2024,
-      35.0575
-     ],
-     [
-      2025,
-      36.4425
-     ]
-    ]
-   },
-   "y": {
-    "label": "CPI: pet services",
-    "unit": "index",
-    "source": "U.S. Bureau of Labor Statistics via FRED, St. Louis Fed (public domain, citation requested)",
-    "source_url": "https://fred.stlouisfed.org/series/CUUR0000SS62031",
-    "points": [
-     [
-      2007,
-      147.3918
-     ],
-     [
-      2008,
-      150.7552
-     ],
-     [
-      2009,
-      153.0617
-     ],
-     [
-      2010,
-      155.4168
-     ],
-     [
-      2011,
-      156.9443
-     ],
-     [
-      2012,
-      160.0629
-     ],
-     [
-      2013,
-      161.7652
-     ],
-     [
-      2014,
-      164.7494
-     ],
-     [
-      2015,
-      168.4122
-     ],
-     [
-      2016,
-      174.5138
-     ],
-     [
-      2017,
-      178.9965
-     ],
-     [
-      2018,
-      182.6727
-     ],
-     [
-      2019,
-      185.993
-     ],
-     [
-      2020,
-      189.0073
-     ],
-     [
-      2021,
-      194.5487
-     ],
-     [
-      2022,
-      206.2003
-     ],
-     [
-      2023,
-      218.0352
-     ],
-     [
-      2024,
-      225.859
-     ],
-     [
-      2025,
-      234.3113
-     ]
-    ]
-   }
-  },
-  {
-   "id": "silly-28",
-   "headline": "A bigger economy means pricier drinks out",
-   "why_bogus": "Real GDP and bar prices only go up over these years, a shared trend. Any growing series would match.",
-   "category": "random",
-   "r": 0.977,
-   "n": 27,
-   "x": {
-    "label": "Real US GDP",
-    "unit": "billions of 2017 $",
-    "source": "U.S. Bureau of Economic Analysis via FRED, St. Louis Fed (public domain, citation requested)",
-    "source_url": "https://fred.stlouisfed.org/series/GDPC1",
-    "points": [
-     [
-      1999,
-      13543.774
-     ],
-     [
-      2000,
-      14096.033
-     ],
-     [
-      2001,
-      14230.726
-     ],
-     [
-      2002,
-      14472.7115
-     ],
-     [
-      2003,
-      14877.3125
-     ],
-     [
-      2004,
-      15449.7572
-     ],
-     [
-      2005,
-      15987.9575
-     ],
-     [
-      2006,
-      16433.1475
-     ],
-     [
-      2007,
-      16762.4455
-     ],
-     [
-      2008,
-      16781.4847
-     ],
-     [
-      2009,
-      16349.1105
-     ],
-     [
-      2010,
-      16789.7505
-     ],
-     [
-      2011,
-      17052.4105
-     ],
-     [
-      2012,
-      17442.7593
-     ],
-     [
-      2013,
-      17812.167
-     ],
-     [
-      2014,
-      18261.7142
-     ],
-     [
-      2015,
-      18799.622
-     ],
-     [
-      2016,
-      19141.6722
-     ],
-     [
-      2017,
-      19612.1025
-     ],
-     [
-      2018,
-      20193.8952
-     ],
-     [
-      2019,
-      20715.6715
-     ],
-     [
-      2020,
-      20284.5
-     ],
-     [
-      2021,
-      21556.002
-     ],
-     [
-      2022,
-      22079.726
-     ],
-     [
-      2023,
-      22724.135
-     ],
-     [
-      2024,
-      23394.892
-     ],
-     [
-      2025,
-      23943.3052
-     ]
-    ]
-   },
-   "y": {
-    "label": "CPI: alcoholic beverages away from home",
-    "unit": "index",
-    "source": "U.S. Bureau of Labor Statistics via FRED, St. Louis Fed (public domain, citation requested)",
-    "source_url": "https://fred.stlouisfed.org/series/CUUR0000SEFW",
-    "points": [
-     [
-      1999,
-      153.7083
-     ],
-     [
-      2000,
-      158.0583
-     ],
-     [
-      2001,
-      161.1
-     ],
-     [
-      2002,
-      164.0333
-     ],
-     [
-      2003,
-      166.5333
-     ],
-     [
-      2004,
-      170.2417
-     ],
-     [
-      2005,
-      172.2833
-     ],
-     [
-      2006,
-      174.8667
-     ],
-     [
-      2007,
-      179.0938
-     ],
-     [
-      2008,
-      184.9038
-     ],
-     [
-      2009,
-      190.2811
-     ],
-     [
-      2010,
-      190.9661
-     ],
-     [
-      2011,
-      191.7757
-     ],
-     [
-      2012,
-      193.4051
-     ],
-     [
-      2013,
-      195.6905
-     ],
-     [
-      2014,
-      196.9828
-     ],
-     [
-      2015,
-      197.2843
-     ],
-     [
-      2016,
-      198.9765
-     ],
-     [
-      2017,
-      200.2997
-     ],
-     [
-      2018,
-      202.521
-     ],
-     [
-      2019,
-      205.4897
-     ],
-     [
-      2020,
-      209.0119
-     ],
-     [
-      2021,
-      212.4682
-     ],
-     [
-      2022,
-      219.1771
-     ],
-     [
-      2023,
-      226.0013
-     ],
-     [
-      2024,
-      229.3766
-     ],
-     [
-      2025,
-      230.5255
-     ]
-    ]
-   }
-  },
-  {
-   "id": "silly-29",
-   "headline": "Whole chicken and sweets prices march together",
-   "why_bogus": "Food prices share inflation as a hidden cause, so they rise together. Out of about 3,000 pairs, many look this good by comparison.",
-   "category": "random",
-   "r": 0.983,
-   "n": 27,
-   "x": {
-    "label": "Whole chicken prices",
-    "unit": "$ per lb",
-    "source": "U.S. Bureau of Labor Statistics via FRED, St. Louis Fed (public domain, citation requested)",
-    "source_url": "https://fred.stlouisfed.org/series/APU0000706111",
-    "points": [
-     [
-      1999,
-      1.0559
-     ],
-     [
-      2000,
-      1.0712
-     ],
-     [
-      2001,
-      1.1052
-     ],
-     [
-      2002,
-      1.0739
-     ],
-     [
-      2003,
-      1.0344
-     ],
-     [
-      2004,
-      1.0696
-     ],
-     [
-      2005,
-      1.0557
-     ],
-     [
-      2006,
-      1.0493
-     ],
-     [
-      2007,
-      1.1152
-     ],
-     [
-      2008,
-      1.2069
-     ],
-     [
-      2009,
-      1.2782
-     ],
-     [
-      2010,
-      1.2632
-     ],
-     [
-      2011,
-      1.2913
-     ],
-     [
-      2012,
-      1.4222
-     ],
-     [
-      2013,
-      1.4962
-     ],
-     [
-      2014,
-      1.5333
-     ],
-     [
-      2015,
-      1.4882
-     ],
-     [
-      2016,
-      1.4637
-     ],
-     [
-      2017,
-      1.4719
-     ],
-     [
-      2018,
-      1.4971
-     ],
-     [
-      2019,
-      1.495
-     ],
-     [
-      2020,
-      1.5629
-     ],
-     [
-      2021,
-      1.5266
-     ],
-     [
-      2022,
-      1.8007
-     ],
-     [
-      2023,
-      1.9142
-     ],
-     [
-      2024,
-      1.9984
-     ],
-     [
-      2025,
-      2.0601
-     ]
-    ]
-   },
-   "y": {
-    "label": "CPI: sugar and sweets",
-    "unit": "index",
-    "source": "U.S. Bureau of Labor Statistics via FRED, St. Louis Fed (public domain, citation requested)",
-    "source_url": "https://fred.stlouisfed.org/series/CUSR0000SEFR",
-    "points": [
-     [
-      1999,
-      152.2917
-     ],
-     [
-      2000,
-      153.9583
-     ],
-     [
-      2001,
-      155.75
-     ],
-     [
-      2002,
-      158.95
-     ],
-     [
-      2003,
-      162.0
-     ],
-     [
-      2004,
-      163.1417
-     ],
-     [
-      2005,
-      165.15
-     ],
-     [
-      2006,
-      171.45
-     ],
-     [
-      2007,
-      176.772
-     ],
-     [
-      2008,
-      186.5767
-     ],
-     [
-      2009,
-      196.9329
-     ],
-     [
-      2010,
-      201.2417
-     ],
-     [
-      2011,
-      207.8316
-     ],
-     [
-      2012,
-      214.6703
-     ],
-     [
-      2013,
-      210.9925
-     ],
-     [
-      2014,
-      209.3167
-     ],
-     [
-      2015,
-      216.1179
-     ],
-     [
-      2016,
-      215.3287
-     ],
-     [
-      2017,
-      215.0682
-     ],
-     [
-      2018,
-      215.85
-     ],
-     [
-      2019,
-      220.2458
-     ],
-     [
-      2020,
-      227.5945
-     ],
-     [
-      2021,
-      234.3683
-     ],
-     [
-      2022,
-      258.7841
-     ],
-     [
-      2023,
-      281.1862
-     ],
-     [
-      2024,
-      289.6451
-     ],
-     [
-      2025,
-      303.9624
+      73.0307
      ]
     ]
    }
   },
   {
    "id": "silly-30",
-   "headline": "Restaurant sales and new house prices are inseparable",
-   "why_bogus": "Both are measured in dollars and grow with inflation and population, a shared trend. Cherry-picked from thousands of pairs (many comparisons).",
+   "headline": "Coffee and electricity prices: a perfect match",
+   "why_bogus": "Both prices trend up across the years (shared trend), and only 22 of them line up (small sample). It was picked as one of the best of 3,068 pairs searched.",
    "category": "random",
-   "r": 0.978,
-   "n": 27,
+   "r": 0.921,
+   "n": 22,
    "x": {
-    "label": "Restaurant and bar sales",
-    "unit": "millions of $ per month",
-    "source": "U.S. Census Bureau via FRED, St. Louis Fed (public domain, citation requested)",
-    "source_url": "https://fred.stlouisfed.org/series/RSFSDP",
+    "label": "Coffee prices (per lb)",
+    "unit": "U.S. Dollars",
+    "source": "U.S. Bureau of Labor Statistics via FRED, St. Louis Fed (public domain, citation requested)",
+    "source_url": "https://fred.stlouisfed.org/series/APU0000717311",
     "points": [
      [
       1999,
-      22977.5
+      3.4273
      ],
      [
       2000,
-      24569.3333
+      3.4498
      ],
      [
       2001,
-      25677.9167
+      3.0926
      ],
      [
       2002,
-      26796.5833
+      2.9238
      ],
      [
       2003,
-      28338.8333
+      2.9163
      ],
      [
       2004,
-      30197.75
+      2.8494
      ],
      [
       2005,
-      32193.4167
+      3.2625
      ],
      [
       2006,
-      34376.9167
-     ],
-     [
-      2007,
-      36155.5
-     ],
-     [
-      2008,
-      37035.3333
-     ],
-     [
-      2009,
-      36775.3333
+      3.2032
      ],
      [
       2010,
-      37963.3333
+      3.9057
      ],
      [
       2011,
-      40288.5833
+      5.1908
      ],
      [
       2012,
-      42623.6667
+      5.676
      ],
      [
       2013,
-      44330.0
+      5.4528
      ],
      [
       2014,
-      47038.3333
+      4.9896
      ],
      [
       2015,
-      50907.9167
+      4.72
      ],
      [
       2016,
-      53503.3333
+      4.3928
      ],
      [
       2017,
-      56561.1667
-     ],
-     [
-      2018,
-      59102.0
-     ],
-     [
-      2019,
-      61708.75
+      4.4527
      ],
      [
       2020,
-      51383.1667
+      4.4326
      ],
      [
       2021,
-      65193.1667
+      4.705
      ],
      [
       2022,
-      74954.9167
+      5.8913
      ],
      [
       2023,
-      79479.75
+      6.1562
      ],
      [
       2024,
-      81848.5833
+      6.3221
      ],
      [
       2025,
-      86070.0833
+      8.1805
      ]
     ]
    },
    "y": {
-    "label": "Median new house price",
-    "unit": "$",
-    "source": "U.S. Census Bureau via FRED, St. Louis Fed (public domain, citation requested)",
-    "source_url": "https://fred.stlouisfed.org/series/MSPUS",
+    "label": "Electricity price (per kWh)",
+    "unit": "U.S. Dollars",
+    "source": "U.S. Bureau of Labor Statistics via FRED, St. Louis Fed (public domain, citation requested)",
+    "source_url": "https://fred.stlouisfed.org/series/APU000072610",
     "points": [
      [
       1999,
-      160125.0
+      0.0863
      ],
      [
       2000,
-      167550.0
+      0.0872
      ],
      [
       2001,
-      173100.0
+      0.0923
      ],
      [
       2002,
-      186025.0
+      0.0911
      ],
      [
       2003,
-      192125.0
+      0.0928
      ],
      [
       2004,
-      218150.0
+      0.0943
      ],
      [
       2005,
-      236550.0
+      0.1
      ],
      [
       2006,
-      243750.0
-     ],
-     [
-      2007,
-      244950.0
-     ],
-     [
-      2008,
-      229550.0
-     ],
-     [
-      2009,
-      215650.0
+      0.1123
      ],
      [
       2010,
-      222700.0
+      0.1277
      ],
      [
       2011,
-      224900.0
+      0.1298
      ],
      [
       2012,
-      244400.0
+      0.1296
      ],
      [
       2013,
-      266225.0
+      0.1322
      ],
      [
       2014,
-      285775.0
+      0.1371
      ],
      [
       2015,
-      294150.0
+      0.1381
      ],
      [
       2016,
-      305125.0
+      0.1352
      ],
      [
       2017,
-      322425.0
-     ],
-     [
-      2018,
-      325275.0
-     ],
-     [
-      2019,
-      320250.0
+      0.1378
      ],
      [
       2020,
-      328150.0
+      0.1353
      ],
      [
       2021,
-      383000.0
+      0.1407
      ],
      [
       2022,
-      432950.0
+      0.1585
      ],
      [
       2023,
-      426525.0
+      0.1682
      ],
      [
       2024,
-      418975.0
+      0.1757
      ],
      [
       2025,
-      415400.0
+      0.1852
      ]
     ]
    }

@@ -14,6 +14,7 @@ import argparse
 import csv
 import io
 import itertools
+import html
 import json
 import re
 import sys
@@ -240,12 +241,16 @@ def annual_from_csv(text: str, lo: int, hi: int) -> list[list[float]]:
     ]
 
 
-def fetch_one_fred(sid: str, label: str, unit: str, lo: int, hi: int) -> tuple[str, dict | None, str]:
+def fetch_one_fred(sid: str, label: str, lo: int, hi: int) -> tuple[str, dict | None, str]:
     """One FRED series as (key, series or None, drop reason)."""
     try:
         page = get(f"https://fred.stlouisfed.org/series/{sid}")
         if "copyright-public-domain" not in page:
             return sid, None, "not marked public domain"
+        title = re.search(r'og:title" content="([^"]+)"', page)
+        units = re.search(r'series-meta-value-units">([^<]+)<', page)
+        if not (title and units):
+            return sid, None, "no title or units on the FRED page"
         src = re.search(r'fg-source-link-gtm" rel="nofollow" href="[^"]*" target="_blank">([^<]+)<', page)
         pts = annual_from_csv(get(f"https://fred.stlouisfed.org/graph/fredgraph.csv?id={sid}"), lo, hi)
     except Exception as e:  # noqa: BLE001 -- recorded in the report, series is skipped, never invented
@@ -253,7 +258,9 @@ def fetch_one_fred(sid: str, label: str, unit: str, lo: int, hi: int) -> tuple[s
     if len(pts) < MIN_N:
         return sid, None, f"only {len(pts)} full years"
     name = src.group(1).strip() if src else "unknown"
-    return sid, dict(label=label, unit=unit, points=pts, group=f"fred:{sid}",
+    unit = units.group(1).strip()
+    return sid, dict(label=label, unit=unit, fred_unit=unit,
+                     fred_title=html.unescape(title.group(1)), points=pts, group=f"fred:{sid}",
                      source=f"{name} via FRED, St. Louis Fed (public domain, citation requested)",
                      source_url=f"https://fred.stlouisfed.org/series/{sid}"), ""
 
@@ -271,14 +278,14 @@ def fetch() -> None:
         series |= fetch_nfl(lo, hi)
         save(series)
     print("nfl series:", sum(k.startswith("nfl:") for k in series), flush=True)
-    for sid, label, unit in catalog["fred"]:
+    for sid, label in catalog["fred"]:
         if f"fred:{sid}" in series:
             continue
-        _, s, why = fetch_one_fred(sid, label, unit, lo, hi)
+        _, s, why = fetch_one_fred(sid, label, lo, hi)
         if s:
             series[f"fred:{sid}"] = s
             save(series)
-            print("saved  ", sid, len(s["points"]), "years", flush=True)
+            print("saved  ", sid, len(s["points"]), "years |", label, "|", s["fred_title"], "|", s["unit"], flush=True)
         else:
             print("dropped", sid, why[:150], flush=True)
         time.sleep(1)
@@ -405,6 +412,9 @@ def check(out_file: Path, series_file: Path) -> list[str]:
             e.category == "random" and kinds != [False, False]
         ):
             errors.append(f"{tag}: category {e.category} does not match its series")
+        for side, s in ((e.x, sx), (e.y, sy)):
+            if s["group"].startswith("fred:") and side.unit != s["fred_unit"]:
+                errors.append(f"{tag}: {side.label} unit {side.unit!r} != FRED unit {s['fred_unit']!r}")
         years, x, y = aligned(sx, sy)
         if e.n != len(years) or e.n < MIN_N:
             errors.append(f"{tag}: n={e.n}, recomputed {len(years)} (min {MIN_N})")

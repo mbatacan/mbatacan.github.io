@@ -1873,8 +1873,10 @@
    "group": "nfl:margin"
   },
   "fred:APU0000708111": {
-   "label": "Egg prices",
-   "unit": "$ per dozen",
+   "label": "Egg prices (per dozen)",
+   "unit": "U.S. Dollars",
+   "fred_unit": "U.S. Dollars",
+   "fred_title": "Average Price: Eggs, Grade A, Large (Cost per Dozen) in U.S. City Average",
    "points": [
     [
      1999,
@@ -1990,8 +1992,10 @@
    "source_url": "https://fred.stlouisfed.org/series/APU0000708111"
   },
   "fred:APU0000711211": {
-   "label": "Banana prices",
-   "unit": "$ per lb",
+   "label": "Banana prices (per lb)",
+   "unit": "U.S. Dollars",
+   "fred_unit": "U.S. Dollars",
+   "fred_title": "Average Price: Bananas (Cost per Pound/453.6 Grams) in U.S. City Average",
    "points": [
     [
      1999,
@@ -2107,8 +2111,10 @@
    "source_url": "https://fred.stlouisfed.org/series/APU0000711211"
   },
   "fred:APU0000717311": {
-   "label": "Coffee prices",
-   "unit": "$ per lb",
+   "label": "Coffee prices (per lb)",
+   "unit": "U.S. Dollars",
+   "fred_unit": "U.S. Dollars",
+   "fred_title": "Average Price: Coffee, 100%, Ground Roast, All Sizes (Cost per Pound/453.6 Grams) in U.S. City Average",
    "points": [
     [
      1999,
@@ -2204,8 +2210,10 @@
    "source_url": "https://fred.stlouisfed.org/series/APU0000717311"
   },
   "fred:APU0000702111": {
-   "label": "White bread prices",
-   "unit": "$ per lb",
+   "label": "White bread prices (per lb)",
+   "unit": "U.S. Dollars",
+   "fred_unit": "U.S. Dollars",
+   "fred_title": "Average Price: Bread, White, Pan (Cost per Pound/453.6 Grams) in U.S. City Average",
    "points": [
     [
      1999,
@@ -2321,8 +2329,10 @@
    "source_url": "https://fred.stlouisfed.org/series/APU0000702111"
   },
   "fred:APU0000703112": {
-   "label": "Ground beef prices",
-   "unit": "$ per lb",
+   "label": "Ground beef prices (per lb)",
+   "unit": "U.S. Dollars",
+   "fred_unit": "U.S. Dollars",
+   "fred_title": "Average Price: Ground Beef, 100% Beef (Cost per Pound/453.6 Grams) in U.S. City Average",
    "points": [
     [
      1999,
@@ -2438,8 +2448,10 @@
    "source_url": "https://fred.stlouisfed.org/series/APU0000703112"
   },
   "fred:APU0000709112": {
-   "label": "Milk prices",
-   "unit": "$ per gallon",
+   "label": "Milk prices (per gallon)",
+   "unit": "U.S. Dollars",
+   "fred_unit": "U.S. Dollars",
+   "fred_title": "Average Price: Milk, Fresh, Whole, Fortified (Cost per Gallon/3.8 Liters) in U.S. City Average",
    "points": [
     [
      1999,
@@ -2555,8 +2567,10 @@
    "source_url": "https://fred.stlouisfed.org/series/APU0000709112"
   },
   "fred:APU0000706111": {
-   "label": "Whole chicken prices",
-   "unit": "$ per lb",
+   "label": "Whole chicken prices (per lb)",
+   "unit": "U.S. Dollars",
+   "fred_unit": "U.S. Dollars",
+   "fred_title": "Average Price: Chicken, Fresh, Whole (Cost per Pound/453.6 Grams) in U.S. City Average",
    "points": [
     [
      1999,
@@ -2672,8 +2686,10 @@
    "source_url": "https://fred.stlouisfed.org/series/APU0000706111"
   },
   "fred:APU0000712311": {
-   "label": "Tomato prices",
-   "unit": "$ per lb",
+   "label": "Tomato prices (per lb)",
+   "unit": "U.S. Dollars",
+   "fred_unit": "U.S. Dollars",
+   "fred_title": "Average Price: Tomatoes, Field Grown (Cost per Pound/453.6 Grams) in U.S. City Average",
    "points": [
     [
      1999,
@@ -2785,8 +2801,10 @@
    "source_url": "https://fred.stlouisfed.org/series/APU0000712311"
   },
   "fred:APU0000711311": {
-   "label": "Orange prices",
-   "unit": "$ per lb",
+   "label": "Navel orange prices (per lb)",
+   "unit": "U.S. Dollars",
+   "fred_unit": "U.S. Dollars",
+   "fred_title": "Average Price: Oranges, Navel (Cost per Pound/453.6 Grams) in U.S. City Average",
    "points": [
     [
      2006,
@@ -2862,8 +2880,10 @@
    "source_url": "https://fred.stlouisfed.org/series/APU0000711311"
   },
   "fred:APU0000711415": {
-   "label": "Lemon prices",
-   "unit": "$ per lb",
+   "label": "Strawberry prices (per 12 oz pint)",
+   "unit": "U.S. Dollars",
+   "fred_unit": "U.S. Dollars",
+   "fred_title": "Average Price: Strawberries, Dry Pint (Cost per 12 Ounces/340.2 Grams) in U.S. City Average",
    "points": [
     [
      2001,
@@ -2963,8 +2983,10 @@
    "source_url": "https://fred.stlouisfed.org/series/APU0000711415"
   },
   "fred:APU0000704111": {
-   "label": "Bacon prices",
-   "unit": "$ per lb",
+   "label": "Bacon prices (per lb)",
+   "unit": "U.S. Dollars",
+   "fred_unit": "U.S. Dollars",
+   "fred_title": "Average Price: Bacon, Sliced (Cost per Pound/453.6 Grams) in U.S. City Average",
    "points": [
     [
      1999,
@@ -3080,8 +3102,10 @@
    "source_url": "https://fred.stlouisfed.org/series/APU0000704111"
   },
   "fred:APU0000712112": {
-   "label": "Potato prices",
-   "unit": "$ per lb",
+   "label": "Potato prices (per lb)",
+   "unit": "U.S. Dollars",
+   "fred_unit": "U.S. Dollars",
+   "fred_title": "Average Price: Potatoes, White (Cost per Pound/453.6 Grams) in U.S. City Average",
    "points": [
     [
      1999,
@@ -3189,8 +3213,10 @@
    "source_url": "https://fred.stlouisfed.org/series/APU0000712112"
   },
   "fred:APU0000720111": {
-   "label": "Malt beverage prices",
-   "unit": "$ per 16 oz",
+   "label": "Malt beverage prices (per 16 oz)",
+   "unit": "U.S. Dollars",
+   "fred_unit": "U.S. Dollars",
+   "fred_title": "Average Price: Malt Beverages, All Types, All Sizes, Any Origin (Cost per 16 Ounces/473.2 Milliliters) in U.S. City Average",
    "points": [
     [
      1999,
@@ -3306,8 +3332,10 @@
    "source_url": "https://fred.stlouisfed.org/series/APU0000720111"
   },
   "fred:APU000072610": {
-   "label": "Electricity price",
-   "unit": "$ per kWh",
+   "label": "Electricity price (per kWh)",
+   "unit": "U.S. Dollars",
+   "fred_unit": "U.S. Dollars",
+   "fred_title": "Average Price: Electricity per Kilowatt-Hour in U.S. City Average",
    "points": [
     [
      1999,
@@ -3423,8 +3451,10 @@
    "source_url": "https://fred.stlouisfed.org/series/APU000072610"
   },
   "fred:APU000074714": {
-   "label": "Gasoline price",
-   "unit": "$ per gallon",
+   "label": "Gasoline price (per gallon)",
+   "unit": "U.S. Dollars",
+   "fred_unit": "U.S. Dollars",
+   "fred_title": "Average Price: Gasoline, Unleaded Regular (Cost per Gallon/3.785 Liters) in U.S. City Average",
    "points": [
     [
      1999,
@@ -3541,7 +3571,9 @@
   },
   "fred:HOUST": {
    "label": "New US homes started",
-   "unit": "thousands per year (monthly average, annualized)",
+   "unit": "Thousands of Units",
+   "fred_unit": "Thousands of Units",
+   "fred_title": "New Privately-Owned Housing Units Started: Total Units",
    "points": [
     [
      1999,
@@ -3658,7 +3690,9 @@
   },
   "fred:TOTALSA": {
    "label": "New vehicle sales",
-   "unit": "millions per year (annualized monthly average)",
+   "unit": "Millions of Units",
+   "fred_unit": "Millions of Units",
+   "fred_title": "Total Vehicle Sales",
    "points": [
     [
      1999,
@@ -3775,7 +3809,9 @@
   },
   "fred:PAYEMS": {
    "label": "US jobs on payrolls",
-   "unit": "thousands",
+   "unit": "Thousands of Persons",
+   "fred_unit": "Thousands of Persons",
+   "fred_title": "All Employees, Total Nonfarm",
    "points": [
     [
      1999,
@@ -3892,7 +3928,9 @@
   },
   "fred:UNRATE": {
    "label": "US unemployment rate",
-   "unit": "%",
+   "unit": "Percent",
+   "fred_unit": "Percent",
+   "fred_title": "Unemployment Rate",
    "points": [
     [
      1999,
@@ -4009,7 +4047,9 @@
   },
   "fred:CPIAUCSL": {
    "label": "Consumer price index",
-   "unit": "index",
+   "unit": "Index 1982-1984=100",
+   "fred_unit": "Index 1982-1984=100",
+   "fred_title": "Consumer Price Index for All Urban Consumers: All Items in U.S. City Average",
    "points": [
     [
      1999,
@@ -4126,7 +4166,9 @@
   },
   "fred:FEDFUNDS": {
    "label": "Federal funds interest rate",
-   "unit": "%",
+   "unit": "Percent",
+   "fred_unit": "Percent",
+   "fred_title": "Federal Funds Effective Rate",
    "points": [
     [
      1999,
@@ -4243,7 +4285,9 @@
   },
   "fred:GS10": {
    "label": "10-year Treasury yield",
-   "unit": "%",
+   "unit": "Percent",
+   "fred_unit": "Percent",
+   "fred_title": "Market Yield on U.S. Treasury Securities at 10-Year Constant Maturity, Quoted on an Investment Basis",
    "points": [
     [
      1999,
@@ -4360,7 +4404,9 @@
   },
   "fred:MSPUS": {
    "label": "Median new house price",
-   "unit": "$",
+   "unit": "Dollars",
+   "fred_unit": "Dollars",
+   "fred_title": "Median Sales Price of New Houses Sold for the United States",
    "points": [
     [
      1999,
@@ -4477,7 +4523,9 @@
   },
   "fred:MEHOINUSA672N": {
    "label": "Median household income",
-   "unit": "2024 $",
+   "unit": "2025 C-CPI-U Dollars",
+   "fred_unit": "2025 C-CPI-U Dollars",
+   "fred_title": "Real Median Household Income in the United States",
    "points": [
     [
      1999,
@@ -4594,7 +4642,9 @@
   },
   "fred:POPTHM": {
    "label": "US population",
-   "unit": "thousands",
+   "unit": "Thousands",
+   "fred_unit": "Thousands",
+   "fred_title": "Population",
    "points": [
     [
      1999,
@@ -4711,7 +4761,9 @@
   },
   "fred:GDPC1": {
    "label": "Real US GDP",
-   "unit": "billions of 2017 $",
+   "unit": "Billions of Chained 2017 Dollars",
+   "fred_unit": "Billions of Chained 2017 Dollars",
+   "fred_title": "Real Gross Domestic Product",
    "points": [
     [
      1999,
@@ -4828,7 +4880,9 @@
   },
   "fred:RSSGHBMS": {
    "label": "Sporting goods, hobby, book store sales",
-   "unit": "millions of $ per month",
+   "unit": "Millions of Dollars",
+   "fred_unit": "Millions of Dollars",
+   "fred_title": "Advance Retail Sales: Sporting Goods, Hobby, Musical Instrument, and Book Stores",
    "points": [
     [
      1999,
@@ -4945,7 +4999,9 @@
   },
   "fred:RSFSDP": {
    "label": "Restaurant and bar sales",
-   "unit": "millions of $ per month",
+   "unit": "Millions of Dollars",
+   "fred_unit": "Millions of Dollars",
+   "fred_title": "Advance Retail Sales: Food Services and Drinking Places",
    "points": [
     [
      1999,
@@ -5062,7 +5118,9 @@
   },
   "fred:MHHNGSP": {
    "label": "Natural gas price",
-   "unit": "$ per million BTU",
+   "unit": "Dollars per Million BTU",
+   "fred_unit": "Dollars per Million BTU",
+   "fred_title": "Henry Hub Natural Gas Spot Price",
    "points": [
     [
      1999,
@@ -5179,7 +5237,9 @@
   },
   "fred:DCOILWTICO": {
    "label": "Crude oil price",
-   "unit": "$ per barrel",
+   "unit": "Dollars per Barrel",
+   "fred_unit": "Dollars per Barrel",
+   "fred_title": "Crude Oil Prices: West Texas Intermediate (WTI) - Cushing, Oklahoma",
    "points": [
     [
      2001,
@@ -5272,7 +5332,9 @@
   },
   "fred:MCOILBRENTEU": {
    "label": "Brent crude oil price",
-   "unit": "$ per barrel",
+   "unit": "Dollars per Barrel",
+   "fred_unit": "Dollars per Barrel",
+   "fred_title": "Crude Oil Prices: Brent - Europe",
    "points": [
     [
      1999,
@@ -5389,7 +5451,9 @@
   },
   "fred:INDPRO": {
    "label": "Industrial production",
-   "unit": "index",
+   "unit": "Index 2022=100",
+   "fred_unit": "Index 2022=100",
+   "fred_title": "Industrial Production: Total Index",
    "points": [
     [
      1999,
@@ -5506,7 +5570,9 @@
   },
   "fred:CES0500000003": {
    "label": "Average hourly earnings",
-   "unit": "$ per hour",
+   "unit": "Dollars per Hour",
+   "fred_unit": "Dollars per Hour",
+   "fred_title": "Average Hourly Earnings of All Employees, Total Private",
    "points": [
     [
      2007,
@@ -5591,7 +5657,9 @@
   },
   "fred:DEXUSEU": {
    "label": "Dollars per euro",
-   "unit": "$ per euro",
+   "unit": "U.S. Dollars to One Euro",
+   "fred_unit": "U.S. Dollars to One Euro",
+   "fred_title": "U.S. Dollars to Euro Spot Exchange Rate",
    "points": [
     [
      1999,
@@ -5708,7 +5776,9 @@
   },
   "fred:DEXJPUS": {
    "label": "Yen per dollar",
-   "unit": "yen per $",
+   "unit": "Japanese Yen to One U.S. Dollar",
+   "fred_unit": "Japanese Yen to One U.S. Dollar",
+   "fred_title": "Japanese Yen to U.S. Dollar Spot Exchange Rate",
    "points": [
     [
      1999,
@@ -5825,7 +5895,9 @@
   },
   "fred:DEXCAUS": {
    "label": "Canadian dollars per US dollar",
-   "unit": "C$ per $",
+   "unit": "Canadian Dollars to One U.S. Dollar",
+   "fred_unit": "Canadian Dollars to One U.S. Dollar",
+   "fred_title": "Canadian Dollars to U.S. Dollar Spot Exchange Rate",
    "points": [
     [
      1999,
@@ -5942,7 +6014,9 @@
   },
   "fred:DEXMXUS": {
    "label": "Pesos per US dollar",
-   "unit": "pesos per $",
+   "unit": "Mexican Pesos to One U.S. Dollar",
+   "fred_unit": "Mexican Pesos to One U.S. Dollar",
+   "fred_title": "Mexican Pesos to U.S. Dollar Spot Exchange Rate",
    "points": [
     [
      1999,
@@ -6059,7 +6133,9 @@
   },
   "fred:DEXUSUK": {
    "label": "Dollars per pound",
-   "unit": "$ per pound",
+   "unit": "U.S. Dollars to One U.K. Pound Sterling",
+   "fred_unit": "U.S. Dollars to One U.K. Pound Sterling",
+   "fred_title": "U.S. Dollars to U.K. Pound Sterling Spot Exchange Rate",
    "points": [
     [
      1999,
@@ -6176,7 +6252,9 @@
   },
   "fred:M2SL": {
    "label": "Money supply (M2)",
-   "unit": "billions of $",
+   "unit": "Billions of Dollars",
+   "fred_unit": "Billions of Dollars",
+   "fred_title": "M2",
    "points": [
     [
      1999,
@@ -6293,7 +6371,9 @@
   },
   "fred:TOTALSL": {
    "label": "Consumer credit outstanding",
-   "unit": "billions of $",
+   "unit": "Millions of U.S. Dollars",
+   "fred_unit": "Millions of U.S. Dollars",
+   "fred_title": "Total Consumer Credit Owned and Securitized",
    "points": [
     [
      1999,
@@ -6409,8 +6489,10 @@
    "source_url": "https://fred.stlouisfed.org/series/TOTALSL"
   },
   "fred:CUUR0000SERA02": {
-   "label": "CPI: admission to movies, theaters, concerts",
-   "unit": "index",
+   "label": "CPI: cable, satellite and streaming TV",
+   "unit": "Index Dec 1983=100",
+   "fred_unit": "Index Dec 1983=100",
+   "fred_title": "Consumer Price Index for All Urban Consumers: Cable, Satellite, and Live Streaming Television Service in U.S. City Average",
    "points": [
     [
      1999,
@@ -6526,8 +6608,10 @@
    "source_url": "https://fred.stlouisfed.org/series/CUUR0000SERA02"
   },
   "fred:CUUR0000SEFW": {
-   "label": "CPI: alcoholic beverages away from home",
-   "unit": "index",
+   "label": "CPI: alcoholic beverages at home",
+   "unit": "Index 1982-1984=100",
+   "fred_unit": "Index 1982-1984=100",
+   "fred_title": "Consumer Price Index for All Urban Consumers: Alcoholic Beverages at Home in U.S. City Average",
    "points": [
     [
      1999,
@@ -6644,7 +6728,9 @@
   },
   "fred:CUSR0000SEFR": {
    "label": "CPI: sugar and sweets",
-   "unit": "index",
+   "unit": "Index 1982-1984=100",
+   "fred_unit": "Index 1982-1984=100",
+   "fred_title": "Consumer Price Index for All Urban Consumers: Sugar and Sweets in U.S. City Average",
    "points": [
     [
      1999,
@@ -6761,7 +6847,9 @@
   },
   "fred:CUUR0000SAE2": {
    "label": "CPI: communication",
-   "unit": "index",
+   "unit": "Index Dec 1997=100",
+   "fred_unit": "Index Dec 1997=100",
+   "fred_title": "Consumer Price Index for All Urban Consumers: Communication in U.S. City Average",
    "points": [
     [
      1999,
@@ -6878,7 +6966,9 @@
   },
   "fred:CUUR0000SEFV": {
    "label": "CPI: food away from home",
-   "unit": "index",
+   "unit": "Index 1982-1984=100",
+   "fred_unit": "Index 1982-1984=100",
+   "fred_title": "Consumer Price Index for All Urban Consumers: Food Away from Home in U.S. City Average",
    "points": [
     [
      1999,
@@ -6995,7 +7085,9 @@
   },
   "fred:CUUR0000SETA01": {
    "label": "CPI: new vehicles",
-   "unit": "index",
+   "unit": "Index 1982-1984=100",
+   "fred_unit": "Index 1982-1984=100",
+   "fred_title": "Consumer Price Index for All Urban Consumers: New Vehicles in U.S. City Average",
    "points": [
     [
      1999,
@@ -7112,7 +7204,9 @@
   },
   "fred:CUUR0000SEHF01": {
    "label": "CPI: electricity",
-   "unit": "index",
+   "unit": "Index 1982-1984=100",
+   "fred_unit": "Index 1982-1984=100",
+   "fred_title": "Consumer Price Index for All Urban Consumers: Electricity in U.S. City Average",
    "points": [
     [
      1999,
@@ -7228,8 +7322,10 @@
    "source_url": "https://fred.stlouisfed.org/series/CUUR0000SEHF01"
   },
   "fred:CUUR0000SS62031": {
-   "label": "CPI: pet services",
-   "unit": "index",
+   "label": "CPI: movie, theater and concert admission",
+   "unit": "Index Dec 1997=100",
+   "fred_unit": "Index Dec 1997=100",
+   "fred_title": "Consumer Price Index for All Urban Consumers: Admission to Movies, Theaters, and Concerts in U.S. City Average",
    "points": [
     [
      1999,
@@ -7346,7 +7442,9 @@
   },
   "fred:CUUR0000SEFJ": {
    "label": "CPI: dairy products",
-   "unit": "index",
+   "unit": "Index 1982-1984=100",
+   "fred_unit": "Index 1982-1984=100",
+   "fred_title": "Consumer Price Index for All Urban Consumers: Dairy and Related Products in U.S. City Average",
    "points": [
     [
      1999,
@@ -7463,7 +7561,9 @@
   },
   "fred:PCU311811311811": {
    "label": "Producer price: retail bakeries",
-   "unit": "index",
+   "unit": "Index Dec 2003=100",
+   "fred_unit": "Index Dec 2003=100",
+   "fred_title": "Producer Price Index by Industry: Retail Bakeries",
    "points": [
     [
      2004,
@@ -7559,8 +7659,10 @@
    "source_url": "https://fred.stlouisfed.org/series/PCU311811311811"
   },
   "fred:IPG3112S": {
-   "label": "Industrial production: electronics",
-   "unit": "index",
+   "label": "Grain and oilseed milling output",
+   "unit": "Index 2022=100",
+   "fred_unit": "Index 2022=100",
+   "fred_title": "Industrial Production: Manufacturing: Nondurable Goods: Grain and Oilseed Milling (NAICS = 3112)",
    "points": [
     [
      1999,
@@ -7677,7 +7779,9 @@
   },
   "fred:CES7071000001": {
    "label": "Arts, entertainment and recreation jobs",
-   "unit": "thousands",
+   "unit": "Thousands of Persons",
+   "fred_unit": "Thousands of Persons",
+   "fred_title": "All Employees, Arts, Entertainment, and Recreation",
    "points": [
     [
      1999,
@@ -7794,7 +7898,9 @@
   },
   "fred:CES7072200001": {
    "label": "Restaurant and bar jobs",
-   "unit": "thousands",
+   "unit": "Thousands of Persons",
+   "fred_unit": "Thousands of Persons",
+   "fred_title": "All Employees, Food Services and Drinking Places",
    "points": [
     [
      1999,
@@ -7910,8 +8016,10 @@
    "source_url": "https://fred.stlouisfed.org/series/CES7072200001"
   },
   "fred:CES4244500001": {
-   "label": "Sporting goods, hobby, book store jobs",
-   "unit": "thousands",
+   "label": "Food and beverage store jobs",
+   "unit": "Thousands of Persons",
+   "fred_unit": "Thousands of Persons",
+   "fred_title": "All Employees, Food and Beverage Retailers",
    "points": [
     [
      1999,
@@ -8028,7 +8136,9 @@
   },
   "fred:CES5051200001": {
    "label": "Movie and sound recording jobs",
-   "unit": "thousands",
+   "unit": "Thousands of Persons",
+   "fred_unit": "Thousands of Persons",
+   "fred_title": "All Employees, Motion Picture and Sound Recording Industries",
    "points": [
     [
      1999,
@@ -8144,8 +8254,10 @@
    "source_url": "https://fred.stlouisfed.org/series/CES5051200001"
   },
   "fred:CES3231100001": {
-   "label": "Printing jobs",
-   "unit": "thousands",
+   "label": "Food manufacturing jobs",
+   "unit": "Thousands of Persons",
+   "fred_unit": "Thousands of Persons",
+   "fred_title": "All Employees, Food Manufacturing",
    "points": [
     [
      1999,
@@ -8262,7 +8374,9 @@
   },
   "fred:A939RX0Q048SBEA": {
    "label": "Real GDP per person",
-   "unit": "2017 $",
+   "unit": "Chained 2017 Dollars",
+   "fred_unit": "Chained 2017 Dollars",
+   "fred_title": "Real gross domestic product per capita",
    "points": [
     [
      1999,
@@ -8379,7 +8493,9 @@
   },
   "fred:TTLHH": {
    "label": "US households",
-   "unit": "thousands",
+   "unit": "Thousands",
+   "fred_unit": "Thousands",
+   "fred_title": "Total Households",
    "points": [
     [
      1999,
@@ -8495,8 +8611,10 @@
    "source_url": "https://fred.stlouisfed.org/series/TTLHH"
   },
   "fred:LES1252881600Q": {
-   "label": "Median weekly earnings",
-   "unit": "2025 $",
+   "label": "Median weekly earnings (1982-84 dollars)",
+   "unit": "1982-84 CPI Adjusted Dollars",
+   "fred_unit": "1982-84 CPI Adjusted Dollars",
+   "fred_title": "Employed full time: Median usual weekly real earnings: Wage and salary workers: 16 years and over",
    "points": [
     [
      1999,
@@ -8609,7 +8727,9 @@
   },
   "fred:RHORUSQ156N": {
    "label": "Homeownership rate",
-   "unit": "%",
+   "unit": "Percent",
+   "fred_unit": "Percent",
+   "fred_title": "Homeownership Rate in the United States",
    "points": [
     [
      1999,
@@ -8726,7 +8846,9 @@
   },
   "fred:RRVRUSQ156N": {
    "label": "Rental vacancy rate",
-   "unit": "%",
+   "unit": "Percent",
+   "fred_unit": "Percent",
+   "fred_title": "Rental Vacancy Rate in the United States",
    "points": [
     [
      1999,
@@ -8843,7 +8965,9 @@
   },
   "fred:TRFVOLUSM227NFWA": {
    "label": "Miles of vehicle travel",
-   "unit": "millions of miles",
+   "unit": "Millions of Miles",
+   "fred_unit": "Millions of Miles",
+   "fred_title": "Vehicle Miles Traveled",
    "points": [
     [
      1999,
@@ -8960,7 +9084,9 @@
   },
   "fred:AIRRPMTSI": {
    "label": "Air travel, passenger miles",
-   "unit": "millions of miles",
+   "unit": "Thousands",
+   "fred_unit": "Thousands",
+   "fred_title": "Air Revenue Passenger Miles",
    "points": [
     [
      2000,

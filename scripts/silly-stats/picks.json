@@ -43,7 +43,7 @@
   "x": "nfl:home_fav_line",
   "y": "fred:APU0000711311",
   "category": "sports",
-  "headline": "Smaller home-team spreads, pricier oranges",
+  "headline": "Smaller home-team spreads, pricier navel oranges",
   "why_bogus": "Only 17 aligned years, which is a small sample, and both lines move one way. Pick enough fruit and one will match.",
   "id": "silly-06"
  },
@@ -60,7 +60,7 @@
   "y": "fred:DEXMXUS",
   "category": "sports",
   "headline": "Over/under lines climb with the peso exchange rate",
-  "why_bogus": "The exchange rate and the betting totals both trend up over the span. With about 3,000 pairs searched, strong matches like this are expected by comparison count alone.",
+  "why_bogus": "The exchange rate and the betting totals both trend up over the span (shared trend). It was picked as one of the best fits out of about 3,000 pairs compared.",
   "id": "silly-08"
  },
  {
@@ -92,7 +92,7 @@
   "y": "fred:CUUR0000SAE2",
   "category": "sports",
   "headline": "Shootouts rise as the price of communication falls",
-  "why_bogus": "One line trends up, the other down, and any such pair gets a strong negative r (shared trend). Rule changes favoring passing are a likelier hidden cause of the football side.",
+  "why_bogus": "One line trends up and the other down, which always gives a strong negative r (shared trend). It was also the best of many comparisons.",
   "id": "silly-12"
  },
  {
@@ -100,7 +100,7 @@
   "y": "fred:TTLHH",
   "category": "sports",
   "headline": "Teams score more as American households multiply",
-  "why_bogus": "Points per game and the household count both rose across these years, a shared trend. Rule changes are a hidden cause for scoring, unrelated to housing.",
+  "why_bogus": "Points per game and the household count both rose across these years, a shared trend. The household count has no way to put points on a scoreboard.",
   "id": "silly-13"
  },
  {
@@ -124,7 +124,7 @@
   "y": "fred:TOTALSA",
   "category": "sports",
   "headline": "Fewer lopsided games when car sales are up",
-  "why_bogus": "The r is only about -0.5 and was the best of many comparisons against this series. Both sides swing with year-to-year noise, so a hidden cause such as the economy cycle or the schedule is just as likely.",
+  "why_bogus": "The r is only about -0.5, a small sample of 27 years, and it was the best of many comparisons against this series. Nothing here shows either side affecting the other.",
   "id": "silly-16"
  },
  {
@@ -140,7 +140,7 @@
   "y": "fred:DEXUSUK",
   "category": "sports",
   "headline": "Close games happen less when the pound gets stronger",
-  "why_bogus": "The r is -0.6 on 27 points, a small sample. Searched against dozens of series, one was bound to fit by comparison luck.",
+  "why_bogus": "The r is -0.6 on 27 points, a small sample. It was the best fit found for this series among dozens of comparisons, and the football side barely moves (50% to 53%).",
   "id": "silly-18"
  },
  {
@@ -148,7 +148,7 @@
   "y": "fred:INDPRO",
   "category": "sports",
   "headline": "More rest for home teams, less US factory output",
-  "why_bogus": "Both series trend over the years, a shared trend. Scheduling rules are the hidden cause on the football side, and factories are unrelated.",
+  "why_bogus": "Home rest days slipped while factory output rose, so two opposite drifts give a strong negative r (shared trend). The factories have no say in the football schedule.",
   "id": "silly-19"
  },
  {
@@ -160,83 +160,83 @@
   "id": "silly-20"
  },
  {
-  "x": "fred:POPTHM",
-  "y": "fred:CUUR0000SAE2",
+  "x": "fred:APU0000704111",
+  "y": "fred:CUUR0000SERA02",
   "category": "random",
-  "headline": "As America grows, communication gets cheaper",
-  "why_bogus": "Population rose while communication prices fell across these years, so almost any such up-and-down pair shows a huge correlation (shared trend).",
+  "headline": "Bacon gets pricier right alongside cable and streaming TV",
+  "why_bogus": "Both are dollar prices that drift up over the years (shared trend), and this pair was picked as one of the best of about 3,000 compared.",
   "id": "silly-21"
+ },
+ {
+  "x": "fred:APU0000711415",
+  "y": "fred:MSPUS",
+  "category": "random",
+  "headline": "Strawberry pints and new houses: pricier together",
+  "why_bogus": "Both are measured in nominal dollars that rise with inflation (shared trend). It was one of the strongest of 3,068 pairs searched, and there are only 23 years (small sample).",
+  "id": "silly-22"
+ },
+ {
+  "x": "fred:CES3231100001",
+  "y": "fred:MEHOINUSA672N",
+  "category": "random",
+  "headline": "More food-factory jobs, fatter household incomes",
+  "why_bogus": "Both series climbed across 1999-2025 (shared trend). The pair was picked from 3,068 compared (many comparisons).",
+  "id": "silly-23"
  },
  {
   "x": "fred:CES4244500001",
   "y": "fred:RRVRUSQ156N",
   "category": "random",
-  "headline": "Sporting-goods store jobs edge up as rental vacancies fall",
-  "why_bogus": "Store jobs drifted up while the rental vacancy rate drifted down, and two slow drifts in opposite directions give a strong negative r (shared trend). Stores and apartments have nothing to do with each other.",
-  "id": "silly-22"
- },
- {
-  "x": "fred:APU0000720111",
-  "y": "fred:APU0000712112",
-  "category": "random",
-  "headline": "Malt beverage prices and potato prices are best friends",
-  "why_bogus": "Prices of nearly everything drift up with inflation, so any two will move together. That is a hidden cause shared by both.",
-  "id": "silly-23"
- },
- {
-  "x": "fred:TOTALSL",
-  "y": "fred:CUUR0000SERA02",
-  "category": "random",
-  "headline": "Consumer debt and concert ticket prices rise as one",
-  "why_bogus": "Debt and ticket prices both climb with inflation and growth over the years, a shared trend. Neither pays the other's bills.",
+  "headline": "Grocery-store jobs creep up as empty rentals dwindle",
+  "why_bogus": "Food and beverage store jobs drifted up while the rental vacancy rate drifted down, so the opposite slopes give a strong negative r (shared trend). Groceries and apartments are not connected here.",
   "id": "silly-24"
  },
  {
-  "x": "fred:APU0000712311",
-  "y": "fred:TRFVOLUSM227NFWA",
+  "x": "fred:RSSGHBMS",
+  "y": "fred:CUUR0000SEFJ",
   "category": "random",
-  "headline": "Pricier tomatoes, more miles driven",
-  "why_bogus": "Tomato prices and total driving both trend upward across these years (shared trend). With about 3,000 pairs searched, this one made the list by comparison luck alone.",
+  "headline": "Sporting-goods sales and dairy prices rise as one",
+  "why_bogus": "Store sales and dairy prices are both in nominal dollars, so both climb with inflation (shared trend). Picked as one of the best fits among 3,068 pairs (many comparisons).",
   "id": "silly-25"
  },
  {
-  "x": "fred:MSPUS",
-  "y": "fred:APU0000711311",
+  "x": "fred:APU0000711311",
+  "y": "fred:AIRRPMTSI",
   "category": "random",
-  "headline": "New house prices and orange prices: a love story",
-  "why_bogus": "Only 17 aligned years, a small sample, and both go up with inflation. Nobody builds houses because of oranges.",
+  "headline": "Pricier navel oranges, more airline passenger miles",
+  "why_bogus": "Only 17 years overlap (small sample) and both lines climb. A pair like this turns up easily when 3,068 pairs are searched (many comparisons).",
   "id": "silly-26"
  },
  {
-  "x": "fred:CES0500000003",
-  "y": "fred:CUUR0000SS62031",
+  "x": "fred:CES7071000001",
+  "y": "fred:TRFVOLUSM227NFWA",
   "category": "random",
-  "headline": "Higher hourly pay, pricier pet services",
-  "why_bogus": "Wages and pet-service prices both rise with inflation (shared trend), and 19 years is a small sample. Wages feeding prices is a plausible hidden cause shared with every other price.",
+  "headline": "Arts and recreation jobs follow total miles driven",
+  "why_bogus": "Both series trend upward over the period (shared trend), which is enough to give a high r with no link between them.",
   "id": "silly-27"
  },
  {
-  "x": "fred:GDPC1",
-  "y": "fred:CUUR0000SEFW",
+  "x": "fred:APU0000711211",
+  "y": "fred:APU000072610",
   "category": "random",
-  "headline": "A bigger economy means pricier drinks out",
-  "why_bogus": "Real GDP and bar prices only go up over these years, a shared trend. Any growing series would match.",
+  "headline": "Bananas and household electricity get pricier together",
+  "why_bogus": "Two dollar prices that rise with inflation will correlate (shared trend). It stands out only because it was picked from thousands of pairs (many comparisons).",
   "id": "silly-28"
  },
  {
-  "x": "fred:APU0000706111",
-  "y": "fred:CUSR0000SEFR",
+  "x": "fred:APU0000712311",
+  "y": "fred:CUUR0000SAE2",
   "category": "random",
-  "headline": "Whole chicken and sweets prices march together",
-  "why_bogus": "Food prices share inflation as a hidden cause, so they rise together. Out of about 3,000 pairs, many look this good by comparison.",
+  "headline": "Tomatoes get pricier while communication gets cheaper",
+  "why_bogus": "One line trends up and the other down, which always gives a strong negative r (shared trend). It was one of the best fits in a search of 3,068 pairs (many comparisons).",
   "id": "silly-29"
  },
  {
-  "x": "fred:RSFSDP",
-  "y": "fred:MSPUS",
+  "x": "fred:APU0000717311",
+  "y": "fred:APU000072610",
   "category": "random",
-  "headline": "Restaurant sales and new house prices are inseparable",
-  "why_bogus": "Both are measured in dollars and grow with inflation and population, a shared trend. Cherry-picked from thousands of pairs (many comparisons).",
+  "headline": "Coffee and electricity prices: a perfect match",
+  "why_bogus": "Both prices trend up across the years (shared trend), and only 22 of them line up (small sample). It was picked as one of the best of 3,068 pairs searched.",
   "id": "silly-30"
  }
 ]
