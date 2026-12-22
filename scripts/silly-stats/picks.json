@@ -12,7 +12,7 @@
   "y": "fred:RHORUSQ156N",
   "category": "sports",
   "headline": "Thursday football up, homeownership down",
-  "why_bogus": "Thursday games only grew over time while homeownership fell after the 2000s, so the shared trend makes them look linked. Many pairs were searched (3,068), so some matches are expected by chance (many comparisons).",
+  "why_bogus": "Thursday games grew over time while homeownership fell after the 2000s, so the shared trend makes them look linked. Many pairs were searched (3,068), so some matches are expected by chance (many comparisons).",
   "id": "silly-02"
  },
  {
@@ -44,7 +44,7 @@
   "y": "fred:APU0000711311",
   "category": "sports",
   "headline": "Smaller home-team spreads, pricier navel oranges",
-  "why_bogus": "Only 17 aligned years, which is a small sample, and both lines move one way. Pick enough fruit and one will match.",
+  "why_bogus": "Only 17 aligned years, which is a small sample, and the spread fell while orange prices rose, so the slopes oppose. Pick enough fruit and one will match.",
   "id": "silly-06"
  },
  {
@@ -76,7 +76,7 @@
   "y": "fred:APU0000712112",
   "category": "sports",
   "headline": "Indoor football and potato prices go up together",
-  "why_bogus": "Both rise year after year, so the correlation is mostly shared trend. With 3,068 pairs searched, some potatoes-and-roofs matches are expected by chance (many comparisons).",
+  "why_bogus": "Both trend upward, so the correlation is mostly shared trend. With 3,068 pairs searched, some potatoes-and-roofs matches are expected by chance (many comparisons).",
   "id": "silly-10"
  },
  {
