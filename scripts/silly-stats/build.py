@@ -19,7 +19,6 @@ import re
 import sys
 import subprocess
 import time
-from concurrent.futures import ThreadPoolExecutor
 from collections import Counter, defaultdict
 from pathlib import Path
 
@@ -77,10 +76,10 @@ class Output(BaseModel):
     entries: list[Entry]
 
 
-def get(url: str, tries: int = 4) -> str:
+def get(url: str, tries: int = 2) -> str:
     """Download text with curl (python's urllib stalls behind the sandbox proxy); retry, then raise."""
     for attempt in range(tries):
-        r = subprocess.run(["curl", "-sSL", "--http1.1", "-m", "60", "-A", "silly-stats-build/1.0", "--fail", url],
+        r = subprocess.run(["curl", "-sSL", "--http1.1", "-m", "25", "--fail", url],
                            capture_output=True, text=True)
         if r.returncode == 0:
             return r.stdout
@@ -259,32 +258,33 @@ def fetch_one_fred(sid: str, label: str, unit: str, lo: int, hi: int) -> tuple[s
                      source_url=f"https://fred.stlouisfed.org/series/{sid}"), ""
 
 
-def fetch_fred(lo: int, hi: int, catalog: list[list[str]]) -> tuple[dict, list[str]]:
-    out, dropped = {}, []
-    with ThreadPoolExecutor(max_workers=2) as pool:
-        for sid, s, why in pool.map(lambda c: fetch_one_fred(*c, lo, hi), catalog):
-            if s:
-                out[f"fred:{sid}"] = s
-            else:
-                dropped.append(f"{sid}: {why}")
-    return out, dropped
+def save(series: dict) -> None:
+    SERIES_FILE.write_text(json.dumps({"series": series}, indent=1) + "\n")
 
 
 def fetch() -> None:
+    """Serial and resumable: series already in series.json are kept, each new one is saved as it arrives."""
     catalog = json.loads(CATALOG_FILE.read_text())
     lo, hi = catalog["years"]
-    series = fetch_nfl(lo, hi)
-    print("nfl done", len(series), flush=True)
-    fred, dropped = fetch_fred(lo, hi, catalog["fred"])
-    series |= fred
+    series = json.loads(SERIES_FILE.read_text())["series"] if SERIES_FILE.exists() else {}
+    if not any(k.startswith("nfl:") for k in series):
+        series |= fetch_nfl(lo, hi)
+        save(series)
+    print("nfl series:", sum(k.startswith("nfl:") for k in series), flush=True)
+    for sid, label, unit in catalog["fred"]:
+        if f"fred:{sid}" in series:
+            continue
+        _, s, why = fetch_one_fred(sid, label, unit, lo, hi)
+        if s:
+            series[f"fred:{sid}"] = s
+            save(series)
+            print("saved  ", sid, len(s["points"]), "years", flush=True)
+        else:
+            print("dropped", sid, why[:150], flush=True)
+        time.sleep(1)
     labels = [s["label"] for s in series.values()]
     assert len(labels) == len(set(labels)), "duplicate labels"
-    SERIES_FILE.write_text(json.dumps({"series": series}, indent=1) + "\n")
-    print(
-        f"saved {len(series)} series ({len(fred)} FRED, {len(series) - len(fred)} NFL)"
-    )
-    for d in dropped:
-        print("dropped", d)
+    print(f"total {len(series)} series", flush=True)
 
 
 # ---------- search ----------
