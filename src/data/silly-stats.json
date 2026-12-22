@@ -723,8 +723,8 @@
   },
   {
    "id": "silly-04",
-   "headline": "Every extra London game comes with pricier ground beef",
-   "why_bogus": "Overseas games started small and grew, and beef prices crept up the same years (shared trend). Only a handful of games per year in the early data is also a small sample.",
+   "headline": "Each new neutral-site game comes with pricier ground beef",
+   "why_bogus": "Neutral-site games went from none to a handful a year while beef prices rose (shared trend). Counts that small are also a small sample.",
    "category": "sports",
    "r": 0.921,
    "n": 27,
@@ -1195,7 +1195,7 @@
   },
   {
    "id": "silly-06",
-   "headline": "Fewer points for home teams, pricier oranges",
+   "headline": "Smaller home-team spreads, pricier oranges",
    "why_bogus": "Only 17 aligned years, which is a small sample, and both lines move one way. Pick enough fruit and one will match.",
    "category": "sports",
    "r": -0.859,
@@ -3260,7 +3260,7 @@
   {
    "id": "silly-15",
    "headline": "Football blowouts follow the euro",
-   "why_bogus": "The correlation is moderate and rests on 27 points, a small sample, and both wiggle around slow drifts. It surfaced only because many pairs were compared.",
+   "why_bogus": "The correlation is moderate and rests on 27 points, a small sample. It surfaced only because many pairs were compared.",
    "category": "sports",
    "r": 0.649,
    "n": 27,
@@ -4692,7 +4692,7 @@
   {
    "id": "silly-21",
    "headline": "As America grows, communication gets cheaper",
-   "why_bogus": "Population rose and communication prices fell for 27 straight years, so almost any such pair shows a huge correlation (shared trend).",
+   "why_bogus": "Population rose while communication prices fell across these years, so almost any such up-and-down pair shows a huge correlation (shared trend).",
    "category": "random",
    "r": -0.963,
    "n": 27,
@@ -4931,8 +4931,8 @@
   },
   {
    "id": "silly-22",
-   "headline": "Sporting-goods store jobs vanish as rental vacancies rise",
-   "why_bogus": "Retail jobs fell and vacancies rose over the same era, a shared trend. Online shopping is a hidden cause behind the job side.",
+   "headline": "Sporting-goods store jobs edge up as rental vacancies fall",
+   "why_bogus": "Store jobs drifted up while the rental vacancy rate drifted down, and two slow drifts in opposite directions give a strong negative r (shared trend). Stores and apartments have nothing to do with each other.",
    "category": "random",
    "r": -0.944,
    "n": 27,
