@@ -140,7 +140,7 @@
   "y": "fred:DEXUSUK",
   "category": "sports",
   "headline": "Close games happen less when the pound gets stronger",
-  "why_bogus": "The r is -0.6 on 27 points, a small sample. It was the best fit found for this series among dozens of comparisons, and the football side barely moves (50% to 53%).",
+  "why_bogus": "The r is -0.6 on 27 points, a small sample. It was the best fit found for this series among dozens of comparisons, and the share of close games swings between about 43% and 58% from year to year on its own.",
   "id": "silly-18"
  },
  {
@@ -164,7 +164,7 @@
   "y": "fred:CUUR0000SERA02",
   "category": "random",
   "headline": "Bacon gets pricier right alongside cable and streaming TV",
-  "why_bogus": "Both are dollar prices that drift up over the years (shared trend), and this pair was picked as one of the best of about 3,000 compared.",
+  "why_bogus": "Bacon is priced in dollars and the TV line is a price index, but both drift up over the years (shared trend), and this pair was picked as one of the best of about 3,000 compared (many comparisons).",
   "id": "silly-21"
  },
  {
@@ -196,7 +196,7 @@
   "y": "fred:CUUR0000SEFJ",
   "category": "random",
   "headline": "Sporting-goods sales and dairy prices rise as one",
-  "why_bogus": "Store sales and dairy prices are both in nominal dollars, so both climb with inflation (shared trend). Picked as one of the best fits among 3,068 pairs (many comparisons).",
+  "why_bogus": "Store sales in dollars and a dairy price index both climb with inflation and a growing economy (shared trend). Picked as one of the best fits among 3,068 pairs (many comparisons).",
   "id": "silly-25"
  },
  {
@@ -216,11 +216,11 @@
   "id": "silly-27"
  },
  {
-  "x": "fred:APU0000711211",
-  "y": "fred:APU000072610",
+  "x": "fred:CES7072200001",
+  "y": "fred:TRFVOLUSM227NFWA",
   "category": "random",
-  "headline": "Bananas and household electricity get pricier together",
-  "why_bogus": "Two dollar prices that rise with inflation will correlate (shared trend). It stands out only because it was picked from thousands of pairs (many comparisons).",
+  "headline": "More bar and restaurant jobs, more miles on the road",
+  "why_bogus": "Both series trend upward as the population and economy grow (shared trend), which is enough to give a high r with no link between them. It was one of the best of 3,068 pairs searched (many comparisons).",
   "id": "silly-28"
  },
  {
@@ -232,11 +232,11 @@
   "id": "silly-29"
  },
  {
-  "x": "fred:APU0000717311",
-  "y": "fred:APU000072610",
+  "x": "fred:RSSGHBMS",
+  "y": "fred:CUUR0000SS62031",
   "category": "random",
-  "headline": "Coffee and electricity prices: a perfect match",
-  "why_bogus": "Both prices trend up across the years (shared trend), and only 22 of them line up (small sample). It was picked as one of the best of 3,068 pairs searched.",
+  "headline": "Sporting-goods sales and movie-ticket prices climb in step",
+  "why_bogus": "Store sales in dollars and a price index for admissions both rise with inflation and a growing economy (shared trend). It was one of the best fits among 3,068 pairs searched (many comparisons).",
   "id": "silly-30"
  }
 ]

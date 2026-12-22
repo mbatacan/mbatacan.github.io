@@ -1,4 +1,4 @@
-"""Run: uv run --with pytest --with numpy --with pydantic --with certifi pytest scripts/silly-stats"""
+"""Run: uv run --python 3.12 --with pytest --with numpy --with pydantic pytest scripts/silly-stats"""
 
 import copy
 import importlib.util
@@ -106,13 +106,17 @@ def test_unit_differing_from_fred_unit_fails(tmp_path: Path) -> None:
     assert any("FRED unit" in e for e in problems(tmp_path, m))
 
 
-def test_series_unit_edited_away_from_fred_unit_fails(tmp_path: Path) -> None:
+def test_same_wrong_unit_in_series_and_entry_fails(tmp_path: Path) -> None:
+    """A hand-typed unit copied into both files must still be caught against the FRED unit."""
     data = json.loads(SERIES.read_text())
-    label = json.loads(OUT.read_text())["entries"][0]["y"]["label"]
+    out = json.loads(OUT.read_text())
+    label = out["entries"][0]["y"]["label"]
     for s in data["series"].values():
         if s["label"] == label:
             s["unit"] = "billions of $"
-    f = tmp_path / "series.json"
-    f.write_text(json.dumps(data))
-    errors = build.check(OUT, f)
-    assert any("unit" in e for e in errors)
+    out["entries"][0]["y"]["unit"] = "billions of $"
+    series_f, out_f = tmp_path / "series.json", tmp_path / "out.json"
+    series_f.write_text(json.dumps(data))
+    out_f.write_text(json.dumps(out))
+    errors = build.check(out_f, series_f)
+    assert any("FRED unit" in e for e in errors)
