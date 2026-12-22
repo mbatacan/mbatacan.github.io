@@ -1168,3 +1168,26 @@ a.af-tab {
   height: auto;
   margin: 1rem 0;
 }
+
+/* ── Lab: Silly Stat of the Day ─────────────────── */
+.silly { --silly-x: #7fd1ff; --silly-y: #ffb86b; }
+.silly-x { color: var(--silly-x); }
+.silly-y { color: var(--silly-y); }
+.silly-label { margin: 1.5rem 0 0.5rem; opacity: 0.8; }
+.silly button { font: inherit; color: white; background: none; border: 1px solid white; padding: 4px 10px; cursor: pointer; text-align: left; }
+.silly button:hover { opacity: 0.8; }
+.silly-entry h2 { margin: 0.5rem 0 1rem; }
+.silly-legend { list-style: none; display: flex; flex-direction: column; gap: 4px; margin-bottom: 0.5rem; font-size: 0.9rem; }
+.silly-swatch { display: inline-block; width: 18px; height: 3px; margin-right: 8px; vertical-align: middle; background: currentColor; }
+.silly-chart { width: 100%; height: auto; display: block; margin-bottom: 1rem; }
+.silly-chart text { fill: currentColor; font-size: 11px; font-family: inherit; }
+.silly-chart .silly-tick:not(.silly-x):not(.silly-y) { fill: white; }
+.silly-grid { stroke: white; stroke-opacity: 0.12; }
+.silly-line { fill: none; stroke: currentColor; stroke-width: 2; }
+.silly-dot { fill: currentColor; }
+.silly-bogus, .silly-stats, .silly-sources { margin-bottom: 0.75rem; }
+.silly-stats { opacity: 0.8; }
+.silly-sources { font-size: 0.85rem; overflow-wrap: anywhere; }
+#silly-archive { margin-top: 2rem; }
+.silly-archive-list { list-style: none; display: flex; flex-direction: column; gap: 6px; }
+.silly-archive-list button { width: 100%; }

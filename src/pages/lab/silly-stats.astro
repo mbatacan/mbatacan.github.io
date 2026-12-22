@@ -1,0 +1,141 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import SiteHeader from '../../components/SiteHeader.astro';
+import Footer from '../../components/Footer.astro';
+import raw from '../../data/silly-stats.json';
+import { parseSillyStats } from '../../lib/silly-stats/schema';
+import { H, PAD, W, buildScale, formatTick, yearAxis } from '../../lib/silly-stats/chart';
+
+const { pairs_searched, entries } = parseSillyStats(raw);
+const fmt = new Intl.NumberFormat('en-US');
+
+const charts = entries.map((e) => {
+  const { px, ticks: yearTicks } = yearAxis(e.x, e.y);
+  return { px, yearTicks, x: buildScale(e.x, px), y: buildScale(e.y, px) };
+});
+---
+
+<BaseLayout
+  title="Silly Stat of the Day — Matthew Batacan"
+  description="One spurious correlation a day, picked from thousands of searched pairs, with a note on why it is bogus."
+>
+  <SiteHeader />
+
+  <div class="post-content silly">
+    <p>
+      One silly statistic a day. Each pair of series below was found by searching
+      {fmt.format(pairs_searched)} pairs and keeping the ones that line up best, so a strong
+      correlation is what you would expect to find. None of them means anything.
+    </p>
+    <noscript><p>Turn on JavaScript to see today's stat; it is picked by your local date.</p></noscript>
+
+    <div id="silly-today-label" class="silly-label" hidden></div>
+
+    {entries.map((e, i) => (
+      <article class="silly-entry" data-index={i} hidden>
+        <h2>{e.headline}</h2>
+
+        <ul class="silly-legend">
+          <li class="silly-x"><span class="silly-swatch"></span>{e.x.label} ({e.x.unit}), left axis</li>
+          <li class="silly-y"><span class="silly-swatch"></span>{e.y.label} ({e.y.unit}), right axis</li>
+        </ul>
+
+        <svg
+          class="silly-chart"
+          viewBox={`0 0 ${W} ${H}`}
+          role="img"
+          aria-label={`${e.x.label} (${e.x.unit}) and ${e.y.label} (${e.y.unit}) by year, each on its own axis. r = ${e.r}.`}
+        >
+          {charts[i].x.ticks.map((t) => (
+            <g>
+              <line class="silly-grid" x1={PAD.left} x2={W - PAD.right} y1={t.y} y2={t.y} />
+              <text class="silly-tick silly-x" x={PAD.left - 6} y={t.y + 4} text-anchor="end">{formatTick(t.value)}</text>
+            </g>
+          ))}
+          {charts[i].y.ticks.map((t) => (
+            <text class="silly-tick silly-y" x={W - PAD.right + 6} y={t.y + 4}>{formatTick(t.value)}</text>
+          ))}
+          {charts[i].yearTicks.map((yr) => (
+            <text class="silly-tick" x={charts[i].px(yr)} y={H - 10} text-anchor="middle">{yr}</text>
+          ))}
+          <path class="silly-line silly-x" d={charts[i].x.path} />
+          <path class="silly-line silly-y" d={charts[i].y.path} />
+          {charts[i].x.dots.map((d) => (
+            <circle class="silly-dot silly-x" cx={d.cx} cy={d.cy} r="2.5"><title>{d.year}: {d.value} {e.x.unit}</title></circle>
+          ))}
+          {charts[i].y.dots.map((d) => (
+            <circle class="silly-dot silly-y" cx={d.cx} cy={d.cy} r="2.5"><title>{d.year}: {d.value} {e.y.unit}</title></circle>
+          ))}
+        </svg>
+
+        <p class="silly-bogus"><strong>Why this is bogus:</strong> {e.why_bogus}</p>
+
+        <p class="silly-stats">
+          r = {e.r} · {e.n} yearly points · best of {fmt.format(pairs_searched)} pairs searched
+        </p>
+
+        <p class="silly-sources">
+          Sources:
+          <a href={e.x.source_url}>{e.x.label}: {e.x.source}</a>;
+          <a href={e.y.source_url}>{e.y.label}: {e.y.source}</a>.
+          {[e.x, e.y].some((s) => s.source.includes('nflverse')) && (
+            <span> NFL data: <a href="https://github.com/nflverse/nflverse-data">nflverse</a>, licensed <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</span>
+          )}
+        </p>
+      </article>
+    ))}
+
+    <section id="silly-archive" hidden>
+      <h2>Archive</h2>
+      <ul class="silly-archive-list">
+        {entries.map((e, i) => (
+          <li data-index={i} hidden>
+            <button type="button" data-index={i}>{e.headline}</button>
+          </li>
+        ))}
+      </ul>
+    </section>
+  </div>
+
+  <Footer />
+</BaseLayout>
+
+<script>
+  import { archiveIndices, entryIndex } from '../../lib/silly-stats/pick';
+
+  const today = new Date();
+  const todayIndex = entryIndex(today);
+  const label = document.getElementById('silly-today-label')!;
+  const articles = document.querySelectorAll<HTMLElement>('article.silly-entry');
+
+  function show(index: number): void {
+    articles.forEach((a) => (a.hidden = Number(a.dataset.index) !== index));
+    label.hidden = false;
+    label.innerHTML = '';
+    if (index === todayIndex) {
+      label.textContent = "Today's stat";
+    } else {
+      const back = document.createElement('button');
+      back.type = 'button';
+      back.textContent = '← Back to today';
+      back.addEventListener('click', () => show(todayIndex));
+      label.append('From the archive · ', back);
+    }
+  }
+
+  const past = archiveIndices(today);
+  document.querySelectorAll<HTMLElement>('.silly-archive-list li').forEach((li) => {
+    const pos = past.indexOf(Number(li.dataset.index));
+    li.hidden = pos === -1;
+    li.style.order = String(pos);
+  });
+  document.querySelector<HTMLElement>('#silly-archive')!.hidden = past.length === 0;
+  document.querySelectorAll<HTMLButtonElement>('.silly-archive-list button').forEach((b) =>
+    b.addEventListener('click', () => {
+      show(Number(b.dataset.index));
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }),
+  );
+
+  show(todayIndex);
+</script>
