@@ -7,12 +7,6 @@ export interface LabProject {
 
 export const LAB_PROJECTS: LabProject[] = [
   {
-    title: 'Fool the Classifier',
-    description: 'Draw something and see if a neural net can guess it.',
-    status: 'completed',
-    href: '/lab/fool-the-classifier',
-  },
-  {
     title: 'about-me',
     description: 'A Python/LangChain project — for when you\'re too lazy to talk about yourself.',
     status: 'completed',

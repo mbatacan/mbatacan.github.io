@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Static personal portfolio/blog site built with [Astro](https://astro.build) and hosted on GitHub Pages. Dark navy theme (`#161b33`), monospace (Courier Prime) font, no JavaScript framework.
 
-**This is a static site with no server.** Anything that needs a backend or a secret (a database, a hosted-LLM API call with your own key, etc.) doesn't belong here — it would either not work at all on GitHub Pages, or leak the secret into the public bundle. The `/lab` demos run entirely client-side for this reason: `fool-the-classifier` fetches its ONNX weights from a public CDN, and `rl-paddler` bundles small trained policies' weights directly (`src/data/ama-flow/policies/<id>.json`) plus a from-scratch TypeScript port of the physics they run on.
+**This is a static site with no server.** Anything that needs a backend or a secret (a database, a hosted-LLM API call with your own key, etc.) doesn't belong here — it would either not work at all on GitHub Pages, or leak the secret into the public bundle. The `/lab` demos run entirely client-side for this reason: `rl-paddler` bundles small trained policies' weights directly (`src/data/ama-flow/policies/<id>.json`) plus a from-scratch TypeScript port of the physics they run on.
 
 ## Commands
 
@@ -37,21 +37,16 @@ src/
       [slug].astro            # Dynamic blog post renderer
     lab/
       index.astro              # Lab gallery: Completed / In Progress / Ideas, from lab-projects.ts
-      fool-the-classifier.astro  # Client-side ONNX sketch-classifier demo/game
       rl-paddler.astro           # 3D outrigger canoe game: watch or race a client-side RL policy, with a model picker and per-model info panel
       kai.astro                  # KAI write-up: architecture diagram, models, feature engineering, leaderboard results (static, no JS)
       brolouge.astro             # brolouge write-up: pipeline diagram, privacy design, demo, tuning lessons (static, no JS)
     404.astro               # Custom not-found page
   scripts/
-    sketch-classifier.ts   # preprocess/loadSession/classify for the lab demo (browser-only)
-    game.ts                # Pure target-picking and win-check logic for the lab demo
     ama-flow/
       scene.ts             # three.js scene: ocean swell shader, sky, canoes, chase/top camera
       game.ts              # Duel: steps both boats one stroke at a time, scoring, RNG fairness
       minimap.ts           # Course minimap canvas drawing
   data/
-    quickdraw-labels.json      # The 345 QuickDraw class labels, in model output order
-    quickdraw-game-classes.ts  # Curated subset used as game targets
     lab-projects.ts            # Everything shown on /lab: title/description/status/href
     kai-latest.json            # Latest result per competition, written by scripts/fetch-kai-results.mjs from workspace.kai.latest_results -- never hand-edit
     kai-results.ts             # KAI's per-round history for the /lab/kai chart, hand-copied from the (private) KAI repo's results/submissions.jsonl
