@@ -244,7 +244,7 @@ footer {
   font-size: 0.95rem;
 }
 
-/* ── Lab: Fool the Classifier ───────────────────── */
+/* ── Lab: gallery ───────────────────────────────── */
 .lab-intro {
   line-height: 1.7;
 }
@@ -293,118 +293,6 @@ footer {
 .lab-card--in-progress {
   border-style: dashed;
   opacity: 0.7;
-}
-
-.lab-game {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 24px;
-  align-items: flex-start;
-}
-
-.lab-canvas-col {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-}
-
-.lab-canvas {
-  background-color: black;
-  border: 2px solid white;
-  border-radius: 8px;
-  touch-action: none;
-  cursor: crosshair;
-  width: 280px;
-  height: 280px;
-}
-
-.lab-tools {
-  display: flex;
-  gap: 10px;
-}
-
-.lab-tools button {
-  font-family: inherit;
-  font-size: 0.85rem;
-  color: white;
-  background: transparent;
-  border: 1px solid white;
-  border-radius: 4px;
-  padding: 6px 12px;
-  cursor: pointer;
-}
-
-.lab-tools button:hover {
-  opacity: 0.8;
-}
-
-.lab-status {
-  min-height: 1.4rem;
-  font-size: 0.9rem;
-}
-
-.lab-status.lab-status--error {
-  color: #ff8080;
-}
-
-.lab-results-col {
-  flex: 1;
-  min-width: 220px;
-  display: flex;
-  flex-direction: column;
-  gap: 16px;
-}
-
-.lab-target {
-  font-size: 1rem;
-}
-
-.lab-scoreboard {
-  display: flex;
-  gap: 20px;
-  font-size: 0.85rem;
-  opacity: 0.85;
-}
-
-.lab-bars {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-
-.lab-bar {
-  display: grid;
-  grid-template-columns: 7rem 1fr 2.6rem;
-  align-items: center;
-  gap: 8px;
-  font-size: 0.85rem;
-}
-
-.lab-bar-name {
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-}
-
-.lab-bar.lab-bar--top .lab-bar-name {
-  font-weight: 700;
-}
-
-.lab-bar-track {
-  height: 8px;
-  border-radius: 4px;
-  background: rgba(255, 255, 255, 0.15);
-  overflow: hidden;
-}
-
-.lab-bar-track > i {
-  display: block;
-  height: 100%;
-  background: white;
-}
-
-.lab-bar-pct {
-  text-align: right;
 }
 
 /* ── Lab: KAI ───────────────────────────────────── */
