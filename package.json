@@ -19,6 +19,7 @@
     "test": "vitest run"
   },
   "dependencies": {
+    "@astrojs/rss": "^4.0.20",
     "astro": "^7.5.2",
     "three": "^0.187.0",
     "zod": "^4.6.5"
