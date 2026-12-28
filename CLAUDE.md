@@ -38,8 +38,10 @@ src/
     lab/
       index.astro              # Lab gallery: Completed / In Progress / Ideas, from lab-projects.ts
       rl-paddler.astro           # 3D outrigger canoe game: watch or race a client-side RL policy, with a model picker and per-model info panel
+      silly-stats.astro          # Silly Stat of the Day, from data/silly-stats.json
       kai.astro                  # KAI write-up: architecture diagram, models, feature engineering, leaderboard results (static, no JS)
       brolouge.astro             # brolouge write-up: pipeline diagram, privacy design, demo, tuning lessons (static, no JS)
+    rss.xml.ts              # Blog feed at /rss.xml; the profile repo's latest-posts job reads it, so keep the URL
     404.astro               # Custom not-found page
   scripts/
     ama-flow/
